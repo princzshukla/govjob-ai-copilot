@@ -63,6 +63,13 @@ _JOB_TITLE_ALIASES: dict[str, str] = {
         cw.normalize_title("SCL Semi-Conductor Laboratory Recruitment 2026 — 83 posts (Advt SCL:DR:01/2026)"),
     cw.normalize_title("UP Anganwadi Bharti Online Form 2026 (Updated)"):
         cw.normalize_title("UP Anganwadi Worker & Helper Recruitment 2026 (District-wise)"),
+    # 2026-11-29: newly added jobs, each checked against its official notice.
+    cw.normalize_title("BPSC Agriculture Various Post Online Form 2026"):
+        cw.normalize_title("BPSC Agriculture Department Various Posts 2026 — 147 posts (Advt 17–21/2026)"),
+    cw.normalize_title("BPSC AEDO Online Form 2026"):
+        cw.normalize_title("BPSC Assistant District Education Officer (AEDO) 2026 — 935 posts (Advt 16/2026)"),
+    cw.normalize_title("ECIL Graduates / Diploma Apprentices Online Form 2026"):
+        cw.normalize_title("ECIL Graduate Engineer & Diploma Apprentices 2026 — 242 seats (Advt 12/2026)"),
 }
 
 _QUALIFICATION_PATTERNS: dict[str, tuple[str, ...]] = {
