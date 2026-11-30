@@ -3730,6 +3730,11 @@ def load_approved_job_discoveries() -> list[dict]:
 
 def record_approved_job_seed(item: dict) -> dict:
     """Append an approved job discovery to the overlay (id/URL dedup enforced)."""
+    # exam_notifications.id is varchar(36). A longer id passes the seed loader
+    # but upsert_seed_exams() fails on INSERT, so the job silently never lands
+    # in the database. Reject it at write time instead.
+    if len(item.get("id") or "") > 36:
+        raise ValueError("exam id must be <= 36 characters (exam_notifications.id)")
     existing = load_approved_job_discoveries()
     official_url = item.get("official_pdf_url") or item.get("source_url")
     if any(
