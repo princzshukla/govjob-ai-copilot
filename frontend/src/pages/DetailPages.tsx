@@ -35,6 +35,32 @@ function Fact({ label, value }: { label: string; value: string }) {
   );
 }
 
+function ShareJobButton() {
+  const [copied, setCopied] = useState(false);
+
+  const share = async () => {
+    // Tag the copied link so we can attribute visits back to job-page shares.
+    const url = `${window.location.origin}${window.location.pathname}?utm_source=share&utm_medium=copy_link&utm_campaign=job_detail_share`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2500);
+    } catch {
+      window.prompt("Copy this link", url);
+    }
+  };
+
+  return (
+    <button
+      type="button"
+      onClick={() => void share()}
+      className="mt-4 inline-flex h-10 items-center rounded-lg border-2 border-line px-4 text-[13px] font-bold text-ink hover:border-saffron"
+    >
+      {copied ? "✓ Link copied" : "Share this job"}
+    </button>
+  );
+}
+
 function Shell({ children }: { children: ReactNode }) {
   return (
     <main className="mx-auto max-w-[900px] px-4 py-8 sm:px-5">
@@ -115,6 +141,7 @@ export function JobPage() {
         Candidates need {exam.allowed_degrees?.join(", ") || "the required qualification"} and must be
         between {exam.min_age} and {exam.max_age_general} years old as of {formatDateIN(exam.age_cutoff_date)}.
       </p>
+      <ShareJobButton />
 
       <section className="mt-8">
         <h2 className="text-[21px] font-extrabold tracking-tight text-ink">Key facts</h2>
