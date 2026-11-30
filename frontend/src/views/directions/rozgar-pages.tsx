@@ -1,5 +1,10 @@
-import { useEffect, useState, type ChangeEvent, type FormEvent } from "react";
+import { useCallback, useEffect, useState, type ChangeEvent, type FormEvent } from "react";
 import * as api from "../../lib/api";
+import {
+  JobPicker,
+  toRoadmapJob,
+  type RoadmapJob,
+} from "../../components/rozgar/JobPicker";
 import { useAuth } from "../../lib/auth";
 import { toast } from "../../lib/toast";
 import {
@@ -552,7 +557,8 @@ export function EligibilityPage({
 
 export function RoadmapPage() {
   const { user, promptSignIn } = useAuth();
-  const [exams, setExams] = useState<{ id: string; title: string }[] | null>(null);
+  const [jobs, setJobs] = useState<RoadmapJob[] | null>(null);
+  const [refreshing, setRefreshing] = useState(false);
   const [examId, setExamId] = useState("");
   const [weeks, setWeeks] = useState(12);
   const [roadmap, setRoadmap] = useState<SavedRoadmap | null>(null);
@@ -562,24 +568,28 @@ export function RoadmapPage() {
   const [done, setDone] = useState<number[]>([]);
   const [mastery, setMastery] = useState<TopicMasteryItem[]>([]);
 
-  useEffect(() => {
-    api
+  const loadJobs = useCallback(async () => {
+    setRefreshing(true);
+    try {
       // The roadmap is for planning ahead, so include closed cycles too —
       // `getExams()` returns only currently-open windows and hides jobs that
       // can still be used as next-cycle reference.
-      .getAllExams()
-      .then((r) => {
-        const slim = r.exams
-          .filter((e) => e.is_active)
-          .map((e) => ({
-            id: e.id,
-            title: e.window_state === "closed" ? `${e.title} (closed)` : e.title,
-          }));
-        setExams(slim);
-        setExamId((cur) => cur || slim[0]?.id || "");
-      })
-      .catch(() => setExams([]));
+      const r = await api.getAllExams();
+      const loaded = r.exams.filter((e) => e.is_active).map(toRoadmapJob);
+      setJobs(loaded);
+      setExamId((cur) =>
+        cur && loaded.some((j) => j.id === cur) ? cur : loaded[0]?.id || "",
+      );
+    } catch {
+      setJobs([]);
+    } finally {
+      setRefreshing(false);
+    }
   }, []);
+
+  useEffect(() => {
+    void loadJobs();
+  }, [loadJobs]);
 
   useEffect(() => {
     if (!user || !examId) return;
@@ -648,7 +658,7 @@ export function RoadmapPage() {
       >
         <div className="flex flex-col items-center gap-4 py-10 text-center">
           <p className="max-w-md text-[14.5px] text-ink/65">
-            A week-by-week AI plan for your target exam — saved to your account,
+            A week-by-week AI plan for your target job — saved to your account,
             with progress tracking and mastery badges.
           </p>
           <button
@@ -674,26 +684,21 @@ export function RoadmapPage() {
       subtitle={
         roadmap
           ? `${done.length} of ${roadmap.roadmap.weekly_breakdown.length} weeks complete · ${roadmap.roadmap.exam_name}`
-          : "Pick your target exam — the plan is generated and saved to your account."
+          : "Pick any latest job — the plan is generated and saved to your account."
       }
     >
       {/* controls */}
       <div className="flex flex-wrap items-center gap-4">
-        <label className="flex items-center gap-2 text-[14px] font-semibold text-ink">
-          Target exam
-          <select
+        <div className="flex flex-col gap-1.5">
+          <span className="text-[14px] font-semibold text-ink">Target job</span>
+          <JobPicker
+            jobs={jobs}
             value={examId}
-            onChange={(e) => setExamId(e.target.value)}
-            className="h-11 max-w-[280px] rounded-lg border-2 border-line bg-white px-3 text-[13.5px] outline-none focus:border-saffron"
-          >
-            {exams === null && <option value="">Loading…</option>}
-            {exams?.map((e) => (
-              <option key={e.id} value={e.id}>
-                {e.title.length > 60 ? `${e.title.slice(0, 60)}…` : e.title}
-              </option>
-            ))}
-          </select>
-        </label>
+            onChange={setExamId}
+            onRefresh={loadJobs}
+            refreshing={refreshing}
+          />
+        </div>
 
         <div className="flex items-center gap-1.5" role="group" aria-label="Plan length">
           {[8, 12, 16, 24].map((w) => (
@@ -841,7 +846,7 @@ export function RoadmapPage() {
         <div className="mt-6 border border-dashed border-line-strong px-4 py-8 text-center">
           <p className="text-[15px] font-bold text-ink">No plan yet for this exam</p>
           <p className="mt-1 text-[13.5px] text-ink/60">
-            Pick a target exam and a length, then hit Generate. It's saved to your account.
+            Pick any latest job and a length, then hit Generate. It's saved to your account.
           </p>
         </div>
       )}
