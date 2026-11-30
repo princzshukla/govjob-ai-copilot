@@ -1,0 +1,29 @@
+name: Weekly acquisition report
+
+on:
+  schedule:
+    - cron: "0 7 * * 1" # Monday 07:00 UTC (12:30 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    environment: TELEGRAM_BOT_TOKEN
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Post aggregate report to Telegram
+        if: env.TELEGRAM_BOT_TOKEN != '' && (env.TELEGRAM_CHANNEL_ID != '' || env.TELEGRAM_ADMIN_CHAT_ID != '')
+        run: python backend/scripts/telegram_analytics_report.py
+      - name: Skip notice
+        if: env.TELEGRAM_BOT_TOKEN == '' || (env.TELEGRAM_CHANNEL_ID == '' && env.TELEGRAM_ADMIN_CHAT_ID == '')
+        run: echo "Telegram secrets not configured — report skipped."

@@ -341,6 +341,14 @@ function HeroBand({
           Every notification linked to its official PDF. Eligibility in seconds,
           one place to everything that's live.
         </p>
+        <a
+          href="https://t.me/+7BlJ9BrUVYo2ZTQ1"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-flex h-10 items-center rounded-lg border-2 border-govgreen px-3 text-[13px] font-bold text-govgreen transition-colors hover:bg-govgreen/10"
+        >
+          🔔 Free job alerts on Telegram →
+        </a>
         <div className="mt-5 hidden flex-wrap items-center gap-x-5 gap-y-2 border-t border-line pt-4 font-mono text-[12.5px] tabular-nums text-ink/70 sm:flex">
           <span>
             <span className="font-extrabold text-ink">{total}</span> notifications live

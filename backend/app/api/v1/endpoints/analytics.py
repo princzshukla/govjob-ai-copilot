@@ -1,4 +1,7 @@
-from fastapi import APIRouter, Depends, Request
+from datetime import datetime, timedelta, timezone
+
+from fastapi import APIRouter, Depends, Query, Request
+from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.v1.deps import optional_current_user
@@ -37,3 +40,35 @@ async def record_event(
     )
     await db.commit()
     return {"ok": True}
+
+
+@router.get("/summary")
+@limiter.limit("30/minute")
+async def summary(
+    request: Request,
+    days: int = Query(default=7, ge=1, le=90),
+    db: AsyncSession = Depends(get_db),
+) -> dict:
+    """Aggregate visit/signup counts per UTM campaign.
+
+    Counts only — no user ids, visit ids, IPs or paths are exposed. Useful for
+    deciding which acquisition channel is actually producing signups.
+    """
+    since = datetime.now(timezone.utc) - timedelta(days=days)
+    rows = (
+        await db.execute(
+            select(
+                AnalyticsEvent.utm_campaign,
+                AnalyticsEvent.event_type,
+                func.count(AnalyticsEvent.id),
+            )
+            .where(AnalyticsEvent.created_at >= since)
+            .group_by(AnalyticsEvent.utm_campaign, AnalyticsEvent.event_type)
+        )
+    ).all()
+
+    campaigns: dict[str, dict[str, int]] = {}
+    for campaign, event_type, count in rows:
+        bucket = campaigns.setdefault(campaign or "(none)", {"visits": 0, "signups": 0})
+        bucket["visits" if event_type == "visit" else "signups"] += count
+    return {"days": days, "campaigns": campaigns}

@@ -39,12 +39,22 @@ export function Footer() {
             <p className="mt-3 text-[14.5px] leading-snug text-ink/80">
               Get a Telegram message the moment a deadline you care about is close.
             </p>
-            <button
-              onClick={() => promptSignIn("login")}
-              className="mt-3 inline-flex h-11 items-center rounded-lg bg-saffron px-4 text-[13.5px] font-bold text-white transition-transform hover:-translate-y-0.5"
-            >
-              Get Telegram alerts →
-            </button>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <a
+                href="https://t.me/+7BlJ9BrUVYo2ZTQ1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 items-center rounded-lg bg-govgreen px-4 text-[13.5px] font-bold text-white transition-transform hover:-translate-y-0.5"
+              >
+                Join job alerts channel →
+              </a>
+              <button
+                onClick={() => promptSignIn("login")}
+                className="inline-flex h-11 items-center rounded-lg bg-saffron px-4 text-[13.5px] font-bold text-white transition-transform hover:-translate-y-0.5"
+              >
+                Get personal alerts →
+              </button>
+            </div>
             <p className="mt-5 text-[12px] text-ink/55">
               You can unlink any time from <span className="font-semibold">My account</span>.
             </p>
