@@ -68,6 +68,13 @@ CASES = [
     dict(id="diploma_fails_any_graduate", overrides={"highest_degree": "Diploma"}, verdict="ineligible"),
     dict(id="12th_fails_any_graduate", overrides={"highest_degree": "12th"}, verdict="ineligible"),
     dict(id="unrecognized_degree_needs_check", overrides={"highest_degree": "Advanced Certificate in Dental Radiology"}, verdict="check_manually"),
+    # --- Generic / vocational degree wordings ---
+    dict(id="iti_variant_matches_iti_requirement", overrides={"highest_degree": "ITI (Electrician)"}, exam_overrides={"allowed_degrees": ["ITI"]}, verdict="eligible"),
+    dict(id="llb_matches_ll_b_requirement", overrides={"highest_degree": "LLB"}, exam_overrides={"allowed_degrees": ["LL.B"]}, verdict="eligible"),
+    dict(id="higher_secondary_matches_12th", overrides={"highest_degree": "Higher Secondary"}, exam_overrides={"allowed_degrees": ["12th"]}, verdict="eligible"),
+    dict(id="bachelors_degree_matches_any_graduate", overrides={"highest_degree": "Bachelor's Degree"}, verdict="eligible"),
+    dict(id="masters_degree_satisfies_post_graduate", overrides={"highest_degree": "M.Tech"}, exam_overrides={"allowed_degrees": ["Master's Degree"]}, verdict="eligible"),
+    dict(id="btech_fails_post_graduate", overrides={"highest_degree": "B.Tech"}, exam_overrides={"allowed_degrees": ["Master's Degree"]}, verdict="ineligible"),
     # --- Final year / appearing tri-state ---
     dict(id="final_year_unstated_policy_check_manually", overrides={"graduation_status": "Final Year / Appearing"}, verdict="check_manually"),
     dict(id="final_year_allowed_eligible", overrides={"graduation_status": "Final Year / Appearing"}, exam_overrides={"allows_final_year": True}, verdict="eligible"),

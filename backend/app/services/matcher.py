@@ -14,6 +14,7 @@ DEGREE_RANK = {
     "10th": 1,
     "12th": 2,
     "Diploma": 2,
+    "ITI": 2,
     "B.Tech": 3,
     "BE": 3,
     "BCA": 3,
@@ -27,6 +28,8 @@ DEGREE_RANK = {
     "M.E": 4,
     "M.Sc": 4,
     "MBA": 4,
+    "LLB": 3,
+    "Any Post Graduate": 4,
 }
 
 _DEGREE_ALIASES = {
@@ -43,6 +46,21 @@ _DEGREE_ALIASES = {
     "plus two": "12th",
     "diploma": "Diploma",
     "polytechnic diploma": "Diploma",
+    "iti": "ITI",
+    "industrial training institute": "ITI",
+    "ll.b": "LLB",
+    "ll.b.": "LLB",
+    "llb": "LLB",
+    "bachelor of laws": "LLB",
+    "higher secondary": "12th",
+    "higher secondary certificate": "12th",
+    "bachelor's degree": "Any Graduate",
+    "bachelors degree": "Any Graduate",
+    "bachelor degree": "Any Graduate",
+    "master's degree": "Any Post Graduate",
+    "masters degree": "Any Post Graduate",
+    "master degree": "Any Post Graduate",
+    "post graduate degree": "Any Post Graduate",
     "btech": "B.Tech",
     "b.tech": "B.Tech",
     "bachelor of technology": "B.Tech",
@@ -215,6 +233,8 @@ def degree_satisfies(required_degree: str, candidate_degree: str) -> bool:
         return DEGREE_RANK.get(candidate, 1) >= DEGREE_RANK.get(required, 1)
     if required == "Any Graduate":
         return DEGREE_RANK.get(candidate, 1) >= 3
+    if required == "Any Post Graduate":
+        return DEGREE_RANK.get(candidate, 1) >= 4
     return _degrees_equivalent(candidate, required)
 
 
