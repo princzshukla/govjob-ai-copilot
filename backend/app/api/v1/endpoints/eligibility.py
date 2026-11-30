@@ -89,7 +89,14 @@ async def _seed_and_backfill(db: AsyncSession) -> None:
 
 
 async def _ensure_seed_exams(db: AsyncSession) -> list[ExamNotification]:
-    """Seeds SEED_EXAMS into PostgreSQL on first run, then returns open exams."""
+    """Seeds SEED_EXAMS into PostgreSQL on first run, then returns open,
+    officially verified exams for eligibility evaluation.
+
+    Unverified jobs (aggregator discoveries with `check_required`/NULL status)
+    are excluded: the eligibility engine must never publish a verdict — not
+    even "check manually" — from fields that were never confirmed against an
+    official notification. They remain visible in the jobs listing API.
+    """
     await _seed_and_backfill(db)
 
     # Query-time backstop: even if the scheduled expiry job misses a run,
@@ -99,6 +106,7 @@ async def _ensure_seed_exams(db: AsyncSession) -> list[ExamNotification]:
     result = await db.execute(
         select(ExamNotification).where(
             ExamNotification.is_active.is_(True),
+            ExamNotification.verification_status == "verified",
             or_(
                 ExamNotification.application_deadline.is_(None),
                 ExamNotification.application_deadline >= today_ist(),

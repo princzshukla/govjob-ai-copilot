@@ -213,6 +213,7 @@ async def test_final_year_appearing_policy(client):
         allows_final_year=True,
         topics=["Test"],
         source_url="https://example.gov.in/test-fyt-allowed",
+        verification_status="verified",
         is_active=True,
     )
     fyt_no = ExamNotification(
@@ -230,6 +231,7 @@ async def test_final_year_appearing_policy(client):
         allows_final_year=False,
         topics=["Test"],
         source_url="https://example.gov.in/test-fyt-denied",
+        verification_status="verified",
         is_active=True,
     )
     async with AsyncSessionLocal() as db:
@@ -254,9 +256,10 @@ async def test_final_year_appearing_policy(client):
         assert fyt_yes.id in eligible_now
         # Policy explicitly denied → ineligible.
         assert fyt_no.id in ineligible
-        # Seed exams (policy unstated) → check_manually, NEVER "eligible".
+        # Unverified seed exams are excluded from eligibility entirely;
+        # they stay visible in the jobs listing API only.
         assert "ssc-cgl-general" not in eligible_now
-        assert "ssc-cgl-general" in check_manually
+        assert "ssc-cgl-general" not in check_manually
     finally:
         async with AsyncSessionLocal() as db:
             await db.execute(delete(ExamNotification).where(ExamNotification.id.in_([fyt_yes.id, fyt_no.id])))
