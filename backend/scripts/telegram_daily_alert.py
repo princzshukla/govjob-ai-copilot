@@ -1,7 +1,7 @@
 """Send a daily "closing soon" job alert to the configured Telegram chat.
 
 Credentials come only from the environment (TELEGRAM_BOT_TOKEN,
-TELEGRAM_ADMIN_CHAT_ID) — never from the repo. The message is stripped of any
+TELEGRAM_CHANNEL_ID or TELEGRAM_ADMIN_CHAT_ID) — never from the repo. The message is stripped of any
 aggregator URL/name before delivery, the same rule as user-facing digests in
 ``app.services.alerts``.
 
@@ -86,9 +86,14 @@ def main() -> None:
         return
 
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-    chat = os.environ.get("TELEGRAM_ADMIN_CHAT_ID", "")
+    # A public channel takes priority; fall back to the admin chat if unset.
+    chat = os.environ.get("TELEGRAM_CHANNEL_ID", "") or os.environ.get(
+        "TELEGRAM_ADMIN_CHAT_ID", ""
+    )
     if not token or not chat:
-        raise SystemExit("TELEGRAM_BOT_TOKEN and TELEGRAM_ADMIN_CHAT_ID must be set")
+        raise SystemExit(
+            "TELEGRAM_BOT_TOKEN and TELEGRAM_CHANNEL_ID (or TELEGRAM_ADMIN_CHAT_ID) must be set"
+        )
     url = f"https://api.telegram.org/bot{token}/sendMessage"
     data = urllib.parse.urlencode({"chat_id": chat, "text": message}).encode()
     with urllib.request.urlopen(url, data=data, timeout=30) as resp:

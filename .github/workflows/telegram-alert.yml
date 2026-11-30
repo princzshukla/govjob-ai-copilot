@@ -17,6 +17,7 @@ jobs:
     environment: TELEGRAM_BOT_TOKEN
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
       TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
@@ -24,8 +25,8 @@ jobs:
         with:
           python-version: "3.13"
       - name: Send closing-soon alert
-        if: env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_ADMIN_CHAT_ID != ''
+        if: env.TELEGRAM_BOT_TOKEN != '' && (env.TELEGRAM_CHANNEL_ID != '' || env.TELEGRAM_ADMIN_CHAT_ID != '')
         run: python backend/scripts/telegram_daily_alert.py
       - name: Skip notice
-        if: env.TELEGRAM_BOT_TOKEN == '' || env.TELEGRAM_ADMIN_CHAT_ID == ''
+        if: env.TELEGRAM_BOT_TOKEN == '' || (env.TELEGRAM_CHANNEL_ID == '' && env.TELEGRAM_ADMIN_CHAT_ID == '')
         run: echo "Telegram secrets not configured — alert skipped."
