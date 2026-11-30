@@ -19,6 +19,7 @@ import {
   type ReactNode,
 } from "react";
 import * as api from "./api";
+import { trackSignup, trackVisitOnce } from "./attribution";
 import { toast } from "./toast";
 import { clearSessionUserData, loadDraftProfile, clearDraftProfile } from "./draft";
 import type { UserOut } from "../types";
@@ -113,6 +114,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
   }, []);
 
+  // Acquisition tracking is browser-only; SSR never runs effects.
+  useEffect(() => {
+    trackVisitOnce();
+  }, []);
+
   // Any 401 anywhere in the app -> drop the local user; the masthead flips
   // back to signed-out state. Personal sessionStorage is wiped too.
   useEffect(() => {
@@ -197,6 +203,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         phone: phone?.replace(/\D/g, "") ? phone.replace(/\D/g, "") : null,
       });
       setUser(u);
+      trackSignup();
       await claimGuestDraft();
       toast("success", "Account created", "Welcome aboard.");
     },

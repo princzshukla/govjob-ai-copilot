@@ -211,6 +211,16 @@ export interface RegisterPayload {
   phone?: string | null;
 }
 
+/** First-party acquisition event (no IP or user agent is collected). */
+export interface AnalyticsEventIn {
+  event_type: "visit" | "signup";
+  visit_id: string;
+  utm_source?: string | null;
+  utm_medium?: string | null;
+  utm_campaign?: string | null;
+  path?: string | null;
+}
+
 /* ---------- telegram ---------- */
 
 export interface TelegramLinkStartResponse {

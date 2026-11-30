@@ -10,6 +10,7 @@ from app.models.exam import Base
 # Model imports so metadata knows about all tables
 import app.models.adaptive  # noqa: F401
 import app.models.admit_card  # noqa: F401
+import app.models.analytics  # noqa: F401
 import app.models.auth  # noqa: F401
 import app.models.candidate  # noqa: F401
 import app.models.discovery  # noqa: F401

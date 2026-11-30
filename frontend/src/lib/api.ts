@@ -4,6 +4,7 @@
  */
 
 import type {
+  AnalyticsEventIn,
   AuthProviders,
   CandidateProfile,
   ClaimDraftResponse,
@@ -299,6 +300,17 @@ export function getAllExams(): Promise<ExamsListResponse> {
 
 export function getAdmitCards(): Promise<AdmitCardsListResponse> {
   return callApi<AdmitCardsListResponse>("/admit-cards");
+}
+
+/* ---------------- analytics ---------------- */
+
+/** Best-effort acquisition event; callers must not let this break the UI. */
+export function postAnalyticsEvent(payload: AnalyticsEventIn): Promise<unknown> {
+  return callApi<{ ok: boolean }>("/analytics/events", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
 }
 
 /* ---------------- auth ---------------- */
