@@ -1,0 +1,29 @@
+name: Telegram daily job alert
+
+# Runs at 06:00 UTC (11:30 IST) every day. Secrets are set in the GitHub repo
+# settings; when they are absent the job is skipped instead of failing.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_ADMIN_CHAT_ID: ${{ secrets.TELEGRAM_ADMIN_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Send closing-soon alert
+        if: env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_ADMIN_CHAT_ID != ''
+        run: python backend/scripts/telegram_daily_alert.py
+      - name: Skip notice
+        if: env.TELEGRAM_BOT_TOKEN == '' || env.TELEGRAM_ADMIN_CHAT_ID == ''
+        run: echo "Telegram secrets not configured — alert skipped."
