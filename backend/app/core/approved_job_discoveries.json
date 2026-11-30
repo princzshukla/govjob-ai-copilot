@@ -16,8 +16,12 @@
     "min_age": 18,
     "max_age_general": 30,
     "age_cutoff_date": "2025-04-30",
-    "allowed_degrees": ["Any Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -40,8 +44,12 @@
     "min_age": 18,
     "max_age_general": 35,
     "age_cutoff_date": "2025-03-27",
-    "allowed_degrees": ["Specialist / Post-Wise"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -64,8 +72,12 @@
     "min_age": 20,
     "max_age_general": 28,
     "age_cutoff_date": "2025-02-01",
-    "allowed_degrees": ["Any Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -88,8 +100,12 @@
     "min_age": 20,
     "max_age_general": 28,
     "age_cutoff_date": "2025-03-01",
-    "allowed_degrees": ["Any Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -112,8 +128,14 @@
     "min_age": 18,
     "max_age_general": 28,
     "age_cutoff_date": "2025-03-03",
-    "allowed_degrees": ["12th", "12th Pass", "Intermediate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "12th",
+      "12th Pass",
+      "Intermediate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -136,8 +158,14 @@
     "min_age": 18,
     "max_age_general": 25,
     "age_cutoff_date": "2026-01-01",
-    "allowed_degrees": ["12th", "12th Pass", "Intermediate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "12th",
+      "12th Pass",
+      "Intermediate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -160,8 +188,14 @@
     "min_age": 18,
     "max_age_general": 27,
     "age_cutoff_date": "2025-01-01",
-    "allowed_degrees": ["B.Tech", "BE", "Diploma"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -184,8 +218,15 @@
     "min_age": 18,
     "max_age_general": 40,
     "age_cutoff_date": "2026-12-21",
-    "allowed_degrees": ["Higher Secondary", "Bachelor's Degree", "Master's Degree", "B.Tech / Diploma"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Higher Secondary",
+      "Bachelor's Degree",
+      "Master's Degree",
+      "B.Tech / Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -208,8 +249,12 @@
     "min_age": 21,
     "max_age_general": 28,
     "age_cutoff_date": "2024-01-01",
-    "allowed_degrees": ["Any Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": "Chhattisgarh",
     "topics": [],
@@ -232,8 +277,14 @@
     "min_age": 18,
     "max_age_general": 45,
     "age_cutoff_date": "2024-01-01",
-    "allowed_degrees": ["10th", "12th", "Any Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
@@ -256,8 +307,13 @@
     "min_age": 18,
     "max_age_general": 28,
     "age_cutoff_date": "2024-12-11",
-    "allowed_degrees": ["B.Tech", "BE"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 60.0,
     "state_restriction": null,
     "topics": [],
@@ -280,8 +336,14 @@
     "min_age": 15,
     "max_age_general": 24,
     "age_cutoff_date": "2024-12-03",
-    "allowed_degrees": ["10th", "10th Pass", "ITI"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "10th",
+      "10th Pass",
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 50.0,
     "state_restriction": null,
     "topics": [],
@@ -304,8 +366,14 @@
     "min_age": 18,
     "max_age_general": 40,
     "age_cutoff_date": "2024-01-01",
-    "allowed_degrees": ["8th Pass", "10th", "10th Pass"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "8th Pass",
+      "10th",
+      "10th Pass"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": "Rajasthan",
     "topics": [],
@@ -328,8 +396,12 @@
     "min_age": 18,
     "max_age_general": 30,
     "age_cutoff_date": "2026-10-31",
-    "allowed_degrees": ["Master's Degree"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Master's Degree"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 55.0,
     "state_restriction": null,
     "topics": [],
@@ -352,8 +424,12 @@
     "min_age": 21,
     "max_age_general": 37,
     "age_cutoff_date": "2026-08-01",
-    "allowed_degrees": ["Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": "Bihar",
     "topics": [],
@@ -376,8 +452,12 @@
     "min_age": 21,
     "max_age_general": 37,
     "age_cutoff_date": "2026-08-01",
-    "allowed_degrees": ["Any Graduate"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": "Bihar",
     "topics": [],
@@ -400,11 +480,1706 @@
     "min_age": 18,
     "max_age_general": 25,
     "age_cutoff_date": "2026-12-31",
-    "allowed_degrees": ["B.Tech", "BE", "Diploma"],
-    "allowed_streams": ["Any"],
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-11-29"
+  },
+  {
+    "id": "ssc-grade-c-stenographer-ldce-cc1e28",
+    "title": "SSC Grade C Stenographer (LDCE) Online Form 2026 (320 Vacancy) (SSC)",
+    "organizing_body": "Staff Selection Commission",
+    "post_type": "SSC",
+    "notification_date": "2026-11-17",
+    "application_start_date": null,
+    "application_deadline": "2026-12-08",
+    "exam_date": null,
+    "official_pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+    "apply_url": "https://ssc.gov.in/",
+    "source_url": "https://www.freejobalert.com/articles/ssc-grade-c-stenographer-ldce-recruitment-2026-3081916",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-08",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "csir-igib-technician-online-f-1be40a",
+    "title": "CSIR IGIB Technician Online Form 2026 (CSIR IGIB)",
+    "organizing_body": "Institute of Genomics & Integrative Biology",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-30",
+    "application_start_date": null,
+    "application_deadline": "2026-12-20",
+    "exam_date": null,
+    "official_pdf_url": "https://www.igib.res.in/adv/Technician_1_Final_Advertisement.pdf",
+    "apply_url": "https://www.igib.res.in/",
+    "source_url": "https://www.freejobalert.com/articles/csir-igib-technician-gr-ii-recruitment-2026-3084038",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-12-20",
+    "allowed_degrees": [
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "rcf-various-posts-online-form-47ef06",
+    "title": "RCF Various Posts Online Form 2026 (81 Vacancy) (RCF)",
+    "organizing_body": "Rashtriya Chemicals and Fertilizers Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-28",
+    "application_start_date": null,
+    "application_deadline": "2026-12-19",
+    "exam_date": null,
+    "official_pdf_url": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20technician%2027_11_2026.pdf",
+    "apply_url": "https://www.rcfltd.com/",
+    "source_url": "https://www.freejobalert.com/articles/rcf-recruitment-2026-technician-trainee-junior-fireman-3085618",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-19",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "ITI",
+      "Diploma",
+      "B.Sc"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bric-cdfd-various-posts-onlin-cbea12",
+    "title": "BRIC-CDFD Various Posts Online Form 2027 (4 Vacancy) (BRIC-CDFD)",
+    "organizing_body": "Centre for DNA Fingerprinting and Diagnostics",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-28",
+    "application_start_date": null,
+    "application_deadline": "2027-01-18",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/bric-cdfd-recruitment-2027-junior-managerial-assistant-3085621",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-18",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc",
+      "M.Sc",
+      "MBA"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "rrc-northern-railway-sports-q-51777c",
+    "title": "RRC Northern Railway Sports Quota Online Form 2026 (21 Vacancy) (RRC Northern Railway)",
+    "organizing_body": "RRC Northern Railway",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-28",
+    "application_start_date": null,
+    "application_deadline": "2026-12-30",
+    "exam_date": null,
+    "official_pdf_url": "https://www.rrcnr.org/downloads/Sports_QuotaNotification_2026.pdf",
+    "apply_url": "https://www.rrcnr.org/",
+    "source_url": "https://www.freejobalert.com/articles/rrc-northern-railway-sports-quota-recruitment-2026-3085560",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 25,
+    "age_cutoff_date": "2026-12-30",
+    "allowed_degrees": [
+      "12th",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "npc-technical-assistant-onlin-dfb0bd",
+    "title": "NPC Technical Assistant Online Form 2026 (15 Vacancy) (NPC)",
+    "organizing_body": "National Productivity Council",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-28",
+    "application_start_date": null,
+    "application_deadline": "2026-12-28",
+    "exam_date": null,
+    "official_pdf_url": "https://npcindia.gov.in/api/v1/careers/files/career_20261127172235_95722401f80343f69249971ab3ee7e85.pdf",
+    "apply_url": "https://npcrecruitments.in/",
+    "source_url": "https://www.freejobalert.com/articles/npc-recruitment-2026-technical-assistant-3085558",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-28",
+    "allowed_degrees": [
+      "B.Sc",
+      "B.A",
+      "B.Com",
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bhel-various-posts-online-for-3feaea",
+    "title": "BHEL Various Posts Online Form 2026 (33 Vacancy) (BHEL)",
+    "organizing_body": "Bharat Heavy Electricals Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-28",
+    "application_start_date": null,
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/bhel-recruitment-2026-medical-officer-gdmo-3085539",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 37,
+    "age_cutoff_date": "2026-12-31",
+    "allowed_degrees": [
+      "MBBS",
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "gbpnihe-field-assistant-onlin-142201",
+    "title": "GBPNIHE Field Assistant Online Form 2026 (1 Vacancy) (GBPNIHE)",
+    "organizing_body": "G. B. Pant National Institute of Himalayan Environment",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-27",
+    "application_start_date": null,
+    "application_deadline": "2026-12-02",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/gbpnihe-field-assistant-recruitment-2026-3085373",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2026-12-02",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "meity-scientist-b-online-form-69b066",
+    "title": "MeitY Scientist B Online Form 2026 (20 Vacancy) (MeitY)",
+    "organizing_body": "Ministry of Electronics and Information Technology",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-27",
+    "application_start_date": null,
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://img2.freejobalert.com/news/2026/11/852369-6b0665140d70713165560.pdf",
+    "apply_url": "https://img2.freejobalert.com/news/2026/11/852369-6b0665140d70713165560.pdf",
+    "source_url": "https://www.freejobalert.com/articles/meity-scientist-b-recruitment-2026-apply-online-for-20-posts-3084454",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-31",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "embassy-of-india-commercial-a-04386b",
+    "title": "Embassy of India Commercial Assistant Recruitment 2026 (1 Vacancy) (Embassy of India)",
+    "organizing_body": "Embassy of India, Brasilia",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-09",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "/cdn-cgi/l/email-protection#0d6c696063236f7f6c7e6461646c4d60686c236a627b236463",
+    "source_url": "https://www.freejobalert.com/articles/embassy-of-india-commercial-assistant-recruitment-2026-3084584",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-09",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nta-office-assistant-recruitm-525cd6",
+    "title": "NTA Office Assistant Recruitment 2026 (15 Vacancy) (NTA)",
+    "organizing_body": "National Testing Agency",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-09",
+    "exam_date": null,
+    "official_pdf_url": "https://nta.ac.in/Download/Notice/Notice_20261125163602.pdf",
+    "apply_url": "/cdn-cgi/l/email-protection#a5d7c0c6d7d0ccd1c8c0cbd1e5cbd1c48bc4c68bcccb",
+    "source_url": "https://www.freejobalert.com/articles/nta-office-assistant-recruitment-2026-3084543",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2026-12-09",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nmdc-various-apprentice-walk-53164b",
+    "title": "NMDC Various Apprentice Walk-in Form 2026 (247 Vacancy) (NMDC)",
+    "organizing_body": "NMDC Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-22",
+    "exam_date": null,
+    "official_pdf_url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/130d5f7347c2446d866105c3eeaa57b9_20261125154825855.pdf",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nmdc-recruitment-2026-trade-apprentice-graduate-apprentice-3084483",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-22",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "ITI",
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "eil-associate-engineer-online-4e639f",
+    "title": "EIL Associate Engineer Online Form 2026 (87 Vacancy) (EIL)",
+    "organizing_body": "Engineers India Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-09",
+    "exam_date": null,
+    "official_pdf_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
+    "apply_url": "https://recruitment.eil.co.in/",
+    "source_url": "https://www.freejobalert.com/articles/eil-associate-engineer-recruitment-2026-3084464",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 37,
+    "age_cutoff_date": "2026-12-09",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nhpc-trainee-engineer-and-off-97d208",
+    "title": "NHPC Trainee Engineer and Officer Online Form 2026 (47 Vacancy) (NHPC)",
+    "organizing_body": "National Hydroelectric Power Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-26",
+    "exam_date": null,
+    "official_pdf_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-and-officer-recruitment-2026-3084355",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-26",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc",
+      "M.Sc",
+      "M.Tech"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nhpc-trainee-officer-online-f-a59c20",
+    "title": "NHPC Trainee Officer Online Form 2026 (44 Vacancy) (NHPC)",
+    "organizing_body": "National Hydroelectric Power Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-26",
+    "exam_date": null,
+    "official_pdf_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nhpc-trainee-officer-recruitment-2026-3084348",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-26",
+    "allowed_degrees": [
+      "Diploma",
+      "MBA",
+      "LLB"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "thdcil-various-posts-online-f-f7af7b",
+    "title": "THDCIL Various Posts Online Form 2026 (13 Vacancy) (THDCIL)",
+    "organizing_body": "THDC India Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-24",
+    "exam_date": null,
+    "official_pdf_url": "https://thdc.co.in/sites/default/files/career/ENGAGEMENT_OF_FIELD_ENGINEER_FIELD%20OFFICER_VARIOUS_DISCIPLINE_ON_FIXED_TENURE.pdf",
+    "apply_url": "https://thdc.co.in",
+    "source_url": "https://www.freejobalert.com/articles/thdcil-recruitment-2026-3084313",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-12-24",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc",
+      "Ph.D",
+      "M.Tech",
+      "LLB"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bank-of-baroda-837-profession-e10d71",
+    "title": "Bank of Baroda 837 Professionals Online Form 2026 (BOB)",
+    "organizing_body": "Bank of Baroda",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-25",
+    "application_start_date": null,
+    "application_deadline": "2026-12-07",
+    "exam_date": null,
+    "official_pdf_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
+    "apply_url": "https://bankofbaroda.bank.in/career/current-opportunities",
+    "source_url": "https://www.freejobalert.com/articles/bob-recruitment-2026-senior-relationship-manager-3078340",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 24,
+    "max_age_general": 50,
+    "age_cutoff_date": "2026-12-07",
+    "allowed_degrees": [
+      "MBA",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nhpc-205-trainee-engineer-onl-30163e",
+    "title": "NHPC 205 Trainee Engineer Online Form 2026 (NHPC)",
+    "organizing_body": "National Hydroelectric Power Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2026-12-26",
+    "exam_date": null,
+    "official_pdf_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
+    "apply_url": "https://www.nhpcindia.com",
+    "source_url": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-recruitment-2026-3084247",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-26",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "iiidem-various-posts-recruitm-86803c",
+    "title": "IIIDEM Various Posts Recruitment 2026 (6 Vacancy) (IIIDEM)",
+    "organizing_body": "India International Institute of Democracy and Election Management",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2026-11-30",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/iiidem-recruitment-2026-apply-online-for-6-assistant-professor-and-professor-cum-dean-posts-3084212",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bel-various-posts-online-form-cc6d8a",
+    "title": "BEL Various Posts Online Form 2026 (23 Vacancy) (BEL)",
+    "organizing_body": "Bharat Electronics Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2027-01-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-23-field-operation-engineer-project-engineer-and-more-posts-3084034",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-01-22",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc",
+      "M.Sc"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "icar-iior-various-posts-walk-04fc1b",
+    "title": "ICAR-IIOR Various Posts Walk-in Form 2026 (3 Vacancy) (ICAR-IIOR)",
+    "organizing_body": "ICAR-Indian Institute of Oilseeds Research",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2026-12-09",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/icar-iior-recruitment-2026-young-professional-i-3083958",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-09",
+    "allowed_degrees": [
+      "B.A",
+      "B.Com",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bhel-415-engineer-and-supervi-3319ca",
+    "title": "BHEL 415 Engineer and Supervisor Trainee Online Form 2026 (BHEL)",
+    "organizing_body": "Bharat Heavy Electricals Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2026-12-28",
+    "exam_date": null,
+    "official_pdf_url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+    "apply_url": "https://careers.bhel.in/index.jsp",
+    "source_url": "https://www.freejobalert.com/articles/bhel-engineer-executive-supervisor-trainee-recruitment-2026-27-3083737",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-28",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "B.A",
+      "B.Com"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bhel-fta-grade-iii-online-for-e2cf20",
+    "title": "BHEL FTA Grade III Online Form 2026 (64 Vacancy) (BHEL)",
+    "organizing_body": "Bharat Heavy Electricals Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-23",
+    "application_start_date": null,
+    "application_deadline": "2026-12-07",
+    "exam_date": null,
+    "official_pdf_url": "https://ednnet.bhel.in/FTARecruitment/FTA2027.pdf",
+    "apply_url": "https://ednnet.bhel.in/FTARecruitment/home.jsp",
+    "source_url": "https://www.freejobalert.com/articles/bhel-fta-grade-iii-recruitment-2027-3083885",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 36,
+    "age_cutoff_date": "2026-12-07",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "M.A"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "ncpul-principal-publication-o-4ab55a",
+    "title": "NCPUL Principal Publication Officer (PPO) Offline Form 2026 (1 Vacancy) (NCPUL)",
+    "organizing_body": "National Council for Promotion of Urdu Language",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-21",
+    "application_start_date": null,
+    "application_deadline": "2026-12-20",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/ncpul-principal-publication-officer-ppo-recruitment-2026-3083545",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-20",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "beml-executive-online-form-2026-beml",
+    "title": "BEML Executive Online Form 2026 (BEML)",
+    "organizing_body": "Bharat Earth Movers",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-21",
+    "application_start_date": null,
+    "application_deadline": "2026-12-03",
+    "exam_date": null,
+    "official_pdf_url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/AdvtKP_S_18_%202026_FINAL.pdf",
+    "apply_url": "https://beml.registrationform.in/",
+    "source_url": "https://www.freejobalert.com/articles/beml-executive-recruitment-2026-3083386",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 29,
+    "max_age_general": 48,
+    "age_cutoff_date": "2026-12-03",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "M.Tech",
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nsic-various-posts-online-for-e414fd",
+    "title": "NSIC Various Posts Online Form 2026 (41 Vacancy) (NSIC)",
+    "organizing_body": "The National Small Industries Corporation Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-21",
+    "application_start_date": null,
+    "application_deadline": "2026-12-14",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nsic-recruitment-2026-chief-general-manager-manager-3083348",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 55,
+    "age_cutoff_date": "2026-12-14",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "MBA"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nsic-various-posts-online-for-e2cefe",
+    "title": "NSIC Various Posts Online Form 2026 (42 Vacancy) (NSIC)",
+    "organizing_body": "The National Small Industries Corporation Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-21",
+    "application_start_date": null,
+    "application_deadline": "2026-12-14",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nsic-recruitment-2026-general-manager-deputy-general-manager-3083346",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-14",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "MBA"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "icmr-scientist-d-non-medical-a6b5de",
+    "title": "ICMR Scientist-D (Non-Medical) Online Form 2026 (1 Vacancy) (ICMR)",
+    "organizing_body": "Indian Council of Medical Research, New Delhi",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-20",
+    "application_start_date": null,
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/icmr-scientist-d-non-medical-recruitment-2026-3083098",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-31",
+    "allowed_degrees": [
+      "Ph.D"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nlc-india-executive-posts-onl-88d2b2",
+    "title": "NLC India Executive Posts Online Form 2026 (145 Vacancy) (NLC India)",
+    "organizing_body": "Neyveli Lignite Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-20",
+    "application_start_date": null,
+    "application_deadline": "2026-12-19",
+    "exam_date": null,
+    "official_pdf_url": "https://img2.freejobalert.com/news/2026/11/3065584-6afbd7b8076b265839594.pdf",
+    "apply_url": "https://web.nlcindia.in/rec112026/index.php",
+    "source_url": "https://www.freejobalert.com/articles/nlc-india-executive-recruitment-2026-3081657",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-19",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "M.Sc",
+      "LLB"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "rites-various-posts-online-fo-5cf8f6",
+    "title": "RITES Various Posts Online Form 2026 (6 Vacancy) (RITES)",
+    "organizing_body": "RITES Limited (A Government of India Enterprise)",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-20",
+    "application_start_date": null,
+    "application_deadline": "2026-12-15",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/rites-recruitment-2026-senior-technical-assistant-draftsman-buildings-3082922",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "rites-various-posts-online-fo-4d8049",
+    "title": "RITES Various Posts Online Form 2026 (8 Vacancy) (RITES)",
+    "organizing_body": "Rail India Technical and Economic Service",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-20",
+    "application_start_date": null,
+    "application_deadline": "2026-12-15",
+    "exam_date": null,
+    "official_pdf_url": "https://rites.com/Upload/Career/Final_adv_of_RG_50-52_26_pdf-2026-Nov-16-13-3-13.pdf",
+    "apply_url": "https://rites.com/Upload/Career/Final_adv_of_RG_50-52_26_pdf-2026-Nov-16-13-3-13.pdf",
+    "source_url": "https://www.freejobalert.com/articles/rites-recruitment-2026-apply-online-for-8-technical-assistant-technician-posts-3082727",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 36,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "ITI",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "ntpc-various-posts-online-for-4bca0d",
+    "title": "NTPC Various Posts Online Form 2026 (40 Vacancy) (NTPC)",
+    "organizing_body": "NTPC Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-19",
+    "application_start_date": null,
+    "application_deadline": "2026-12-03",
+    "exam_date": null,
+    "official_pdf_url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=T0F2dHlHVWF3R3JwZEE2NFYxQTFKMU94NVNkdmNrelppbThFSzIybXNMQ0RLZk9nU2RuY0FsNjJFR1A4ZDNSY0dock1lUFc1SlZMTzkvZFU3V1RpbEk0RGpOT1Z5dmdubG5oYzBwWFR6WGc9Ojp2MVZqVmRJb0Uwa3E4ektqeTdBWHhnPT0%3D",
+    "apply_url": "https://careers.ntpc.co.in/recruitment/",
+    "source_url": "https://www.freejobalert.com/articles/ntpc-recruitment-2026-manager-finance-deputy-manager-finance-3082518",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-12-03",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "crpf-various-posts-walk-in-fo-003b58",
+    "title": "CRPF Various Posts Walk-in Form 2026 (19 Vacancy) (CRPF)",
+    "organizing_body": "Central Reserve Police Force",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-19",
+    "application_start_date": null,
+    "application_deadline": "2026-12-15",
+    "exam_date": null,
+    "official_pdf_url": "https://rect.crpf.gov.in/Upload/Recruitment/Walk-in-interview_for_19_Specialist_Medical_Officers_337112026-567.pdf",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/crpf-recruitment-2026-specialist-medical-officer-and-surgeon-3081799",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 70,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "Diploma",
+      "MBBS"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "gbpnihe-nursing-assistant-pha-782f90",
+    "title": "GBPNIHE Nursing Assistant/ Pharmacist Online Form 2026 (1 Vacancy) (GBPNIHE)",
+    "organizing_body": "G. B. Pant National Institute of Himalayan Environment",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-17",
+    "application_start_date": null,
+    "application_deadline": "2026-12-02",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/gbpnihe-nursing-assistant-pharmacist-recruitment-2026-3081741",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-02",
+    "allowed_degrees": [
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "wcl-clerk-jr-deo-more-online-010193",
+    "title": "WCL Clerk, Jr DEO & More Online Form 2026 (514 Vacancy) (WCL)",
+    "organizing_body": "Western Coalfields Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-17",
+    "application_start_date": null,
+    "application_deadline": "2026-12-01",
+    "exam_date": null,
+    "official_pdf_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
+    "apply_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
+    "source_url": "https://www.freejobalert.com/articles/wcl-recruitment-2026-clerk-jr-data-entry-operator-t-s-3081692",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "10th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "jnu-vice-chancellor-online-fo-94ae76",
+    "title": "JNU Vice-Chancellor Online Form 2026 (1 Vacancy) (JNU)",
+    "organizing_body": "Jawaharlal Nehru University",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-16",
+    "application_start_date": null,
+    "application_deadline": "2026-12-15",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/jnu-vice-chancellor-recruitment-2026-apply-online-3081557",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 65,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "csir-npl-multi-tasking-staff-04e8cc",
+    "title": "CSIR-NPL Multi Tasking Staff Offline Form 2026 (25 Vacancy) (CSIR-NPL)",
+    "organizing_body": "CSIR - National Physical Laboratory",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-13",
+    "application_start_date": null,
+    "application_deadline": "2026-12-23",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/csir-npl-multi-tasking-staff-recruitment-2026-3081095",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 25,
+    "age_cutoff_date": "2026-12-23",
+    "allowed_degrees": [
+      "10th",
+      "12th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "iocl-eastern-region-apprentic-61ecbd",
+    "title": "IOCL Eastern Region Apprentice Online Form 2026 (409 Vacancy) (IOCL)",
+    "organizing_body": "Indian Oil Corporation Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-13",
+    "application_start_date": null,
+    "application_deadline": "2026-12-12",
+    "exam_date": null,
+    "official_pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/63db2afaa13e47c28e10030d5da6b525.pdf",
+    "apply_url": "https://www.apprenticeshipindia.gov.in/",
+    "source_url": "https://www.freejobalert.com/articles/iocl-eastern-region-apprentice-recruitment-2026-3080655",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 24,
+    "age_cutoff_date": "2026-12-12",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "ITI",
+      "Diploma",
+      "B.Sc",
+      "B.A",
+      "B.Com"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "wdra-under-secretary-technica-e46f30",
+    "title": "WDRA Under Secretary (Technical) Offline Form 2026 (WDRA)",
+    "organizing_body": "WDRA",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-12",
+    "application_start_date": null,
+    "application_deadline": "2026-12-03",
+    "exam_date": null,
+    "official_pdf_url": "https://wdra.gov.in/documents/d/wdra/us-tech-vacancy-1",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/wdra-under-secretary-technical-recruitment-2026-apply-offline-3070330",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-03",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "isro-sac-apprentice-online-fo-1929e2",
+    "title": "ISRO SAC Apprentice Online Form 2026 (ISRO SAC)",
+    "organizing_body": "Space Applications Centre, Indian Space Research Organisation, Department of Space",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-12",
+    "application_start_date": null,
+    "application_deadline": "2026-12-02",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.sac.gov.in",
+    "source_url": "https://www.freejobalert.com/articles/sac-recruitment-2026-graduate-apprentice-technician-apprentice-3080378",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-02",
+    "allowed_degrees": [
+      "10th",
+      "ITI",
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "bsf-ldce-si-online-form-2026-6ff6de",
+    "title": "BSF LDCE SI Online Form 2026 (1167 Vacancy) (BSF)",
+    "organizing_body": "Directorate General Border Security Force",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-11",
+    "application_start_date": null,
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
+    "apply_url": "https://bsf.mha.gov.in",
+    "source_url": "https://www.freejobalert.com/articles/bsf-recruitment-2026-sub-inspector-gd-3080239",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-12-31",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "esic-various-posts-online-for-a8b685",
+    "title": "ESIC Various Posts Online Form 2026 (24 Vacancy) (ESIC)",
+    "organizing_body": "Employees' State Insurance Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-06",
+    "application_start_date": null,
+    "application_deadline": "2026-12-15",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/esic-recruitment-2026-medical-officer-ayurveda-3079363",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "dvc-executive-trainee-online-8a94da",
+    "title": "DVC Executive Trainee Online Form 2026 (108 Vacancy) (DVC)",
+    "organizing_body": "Damodar Valley Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-06",
+    "application_start_date": null,
+    "application_deadline": "2026-12-06",
+    "exam_date": null,
+    "official_pdf_url": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5819639c38e595d23131b6afea0d29f2295.pdf",
+    "apply_url": "https://www.dvc.gov.in/cms-web/recruitment_dvc",
+    "source_url": "https://www.freejobalert.com/articles/dvc-recruitment-2026-executive-trainee-3079288",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 29,
+    "age_cutoff_date": "2026-12-06",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "iocl-apprentice-online-form-2-2ae7de",
+    "title": "IOCL Apprentice Online Form 2026 (500 Vacancy) (IOCL)",
+    "organizing_body": "Indian Oil Corporation Limited",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-06",
+    "application_start_date": null,
+    "application_deadline": "2026-12-05",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://plapps.indianoilpipelines.in/",
+    "source_url": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 24,
+    "age_cutoff_date": "2026-12-05",
+    "allowed_degrees": [
+      "12th",
+      "ITI",
+      "Diploma",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "dopt-administrative-member-of-f3fb5b",
+    "title": "DoPT Administrative Member Offline Form 2026 (DoPT)",
+    "organizing_body": "Department of Personnel and Training",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-05",
+    "application_start_date": null,
+    "application_deadline": "2026-12-20",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/dopt-administrative-member-recruitment-2026-apply-offline-3079042",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 67,
+    "age_cutoff_date": "2026-12-20",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nlc-india-143-get-online-form-9a54da",
+    "title": "NLC India 143 GET Online Form 2026 (NLC India)",
+    "organizing_body": "Neyveli Lignite Corporation",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-05",
+    "application_start_date": null,
+    "application_deadline": "2026-12-14",
+    "exam_date": null,
+    "official_pdf_url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/96733",
+    "apply_url": "https://www.nlcindia.in/website/en/careers/",
+    "source_url": "https://www.freejobalert.com/articles/nlc-india-get-recruitment-2026-3078755",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-14",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "iprcl-various-posts-offline-f-ac3369",
+    "title": "IPRCL Various Posts Offline Form 2026 (2 Vacancy) (IPRCL)",
+    "organizing_body": "Indian Port Rail & Ropeway Corporation Ltd.",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-04",
+    "application_start_date": null,
+    "application_deadline": "2026-12-04",
+    "exam_date": null,
+    "official_pdf_url": "https://iprcl.in/uploads/vacancies/1793799313_VC_No_12-2026_-_DM_(Fin)_DM_(Mech)_2_Posts_at_Mumbai_Paradip_organized.pdf",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/iprcl-recruitment-2026-deputy-manager-and-deputy-manager-finance-3078687",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-12-04",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "sai-high-performance-coach-on-f6d7a3",
+    "title": "SAI High Performance Coach Online Form 2026 (17 Vacancy) (SAI)",
+    "organizing_body": "Sports Authority of India",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-11-03",
+    "application_start_date": null,
+    "application_deadline": "2026-12-01",
+    "exam_date": null,
+    "official_pdf_url": "https://img2.freejobalert.com/news/2026/11/21457-6ae992be477db11817833.pdf",
+    "apply_url": "https://sportsauthorityofindia.nic.in/",
+    "source_url": "https://www.freejobalert.com/articles/sai-high-performance-coach-recruitment-2026-3078105",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 64,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "apeda-various-posts-offline-f-83de9e",
+    "title": "APEDA Various Posts Offline Form 2026 (APEDA)",
+    "organizing_body": "APEDA",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-10-30",
+    "application_start_date": null,
+    "application_deadline": "2026-12-02",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/apeda-recruitment-2026-apply-offline-for-7-director-secretary-more-posts-3071845",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-02",
+    "allowed_degrees": [
+      "MBA",
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "moefcc-various-posts-recruitm-de0f89",
+    "title": "MoEFCC Various Posts Recruitment 2026 (81 Vacancy) (MoEFCC)",
+    "organizing_body": "Ministry of Environment, Forest and Climate Change (IFS-I Section)",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-10-30",
+    "application_start_date": null,
+    "application_deadline": "2026-12-01",
+    "exam_date": null,
+    "official_pdf_url": "https://moef.gov.in/storage/tender/1793341111.pdf",
+    "apply_url": "/cdn-cgi/l/email-protection#fb929d88bb959298d59295",
+    "source_url": "https://www.freejobalert.com/articles/moefcc-recruitment-2026-adgf-ddgf-3077174",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "cwc-chief-draughtsman-offline-1f6bbf",
+    "title": "CWC Chief Draughtsman Offline Form 2026 (CWC)",
+    "organizing_body": "Central Water Commission",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-10-30",
+    "application_start_date": null,
+    "application_deadline": "2026-12-28",
+    "exam_date": null,
+    "official_pdf_url": "https://cwc.gov.in/en/file/46023/download?token=7V7ul4lf",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/cwc-chief-draughtsman-recruitment-2026-apply-offline-for-39-posts-3077104",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 56,
+    "age_cutoff_date": "2026-12-28",
+    "allowed_degrees": [
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nia-111-deo-asi-head-constabl-656b05",
+    "title": "NIA 111  DEO, ASI, Head Constable Offline Form 2026 (NIA)",
+    "organizing_body": "National Investigation Agency",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-10-24",
+    "application_start_date": null,
+    "application_deadline": "2026-12-20",
+    "exam_date": null,
+    "official_pdf_url": "https://nia.mha.gov.in/en/secure-pdf/view/59aab6934e369e51881336f64a9205ef",
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nia-recruitment-2026-apply-offline-for-111-deo-asi-head-constable-posts-3075579",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 56,
+    "age_cutoff_date": "2026-12-20",
+    "allowed_degrees": [
+      "12th",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "gail-executive-trainee-online-e1cc83",
+    "title": "GAIL Executive Trainee Online Form 2026 (GAIL)",
+    "organizing_body": "GAIL",
+    "post_type": "Central Govt / PSU",
+    "notification_date": "2026-09-11",
+    "application_start_date": null,
+    "application_deadline": "2027-03-18",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/gail-executive-trainee-recruitment-2026-apply-online-3065746",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2027-03-18",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "icar-iior-young-professional-e5ea44",
+    "title": "ICAR-IIOR Young Professional-I Walk-in Form 2026 (1 Vacancy) (ICAR-IIOR)",
+    "organizing_body": "ICAR-Indian Institute of Oilseeds Research",
+    "post_type": "All India Fellow",
+    "notification_date": "2026-11-30",
+    "application_start_date": null,
+    "application_deadline": "2026-12-15",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/icar-iior-young-professional-i-recruitment-2026-3085767",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "Diploma",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "nihe-various-posts-online-for-5e4bbd",
+    "title": "NIHE Various Posts Online Form 2026 (4 Vacancy) (NIHE)",
+    "organizing_body": "G. B. Pant National Institute of Himalayan Environment",
+    "post_type": "All India Fellow",
+    "notification_date": "2026-11-27",
+    "application_start_date": null,
+    "application_deadline": "2026-12-11",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/nihe-recruitment-2026-field-assistant-project-assistant-3085384",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-11",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "iit-gandhinagar-project-assoc-226a0e",
+    "title": "IIT Gandhinagar Project Associate - I Online Form 2026 (2 Vacancy) (IIT Gandhinagar)",
+    "organizing_body": "Indian Institute of Technology Gandhinagar",
+    "post_type": "All India Fellow",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2026-12-03",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/iit-gandhinagar-project-associate-i-recruitment-2026-3083908",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-03",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "iit-gandhinagar-junior-resear-efdf1b",
+    "title": "IIT Gandhinagar Junior Research Fellow Online Form 2026 (1 Vacancy) (IIT Gandhinagar)",
+    "organizing_body": "Indian Institute of Technology Gandhinagar",
+    "post_type": "All India Fellow",
+    "notification_date": "2026-11-24",
+    "application_start_date": null,
+    "application_deadline": "2026-12-05",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": null,
+    "source_url": "https://www.freejobalert.com/articles/iit-gandhinagar-junior-research-fellow-mse-recruitment-2026-3083993",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-05",
+    "allowed_degrees": [
+      "M.Sc",
+      "M.Tech"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-11-30"
   }
 ]
