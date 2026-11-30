@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import logging
+import re
 from dataclasses import dataclass
 from datetime import date
 
@@ -35,6 +36,19 @@ from app.services.matcher import evaluate_all_exams
 from app.services.notifier import send_telegram_alert
 
 logger = logging.getLogger(__name__)
+
+# User-facing alerts must point at RozgarBoard, never at an aggregator we
+# merely monitor for coverage. The site name should not appear in a digest
+# even without a URL (e.g. a pasted title), so strip both forms.
+_COMPETITOR_PATTERN = re.compile(
+    r"https?://\S*sarkariresult\.com\.?\S*|\bsarkariresult\.com(?:\.cm)?\b",
+    re.IGNORECASE,
+)
+
+
+def sanitize_user_alert(text: str) -> str:
+    """Remove aggregator URLs/names from a message sent to a real user."""
+    return re.sub(r"[ \t]+", " ", _COMPETITOR_PATTERN.sub("", text)).strip()
 
 
 @dataclass
@@ -103,7 +117,7 @@ async def notify_deadline_reminders(within_days: int = 7, dry_run: bool = False)
         for exam in sorted(soon, key=lambda e: e.application_deadline or date.max):
             last = exam.application_deadline.isoformat() if exam.application_deadline else "not announced"
             lines.append(f"• {exam.title} ({exam.organizing_body}) — last date {last}")
-        text = "\n".join(lines)
+        text = sanitize_user_alert("\n".join(lines))
         digests.append(Digest(user_id=user_id, chat_id=chat_id, exam_ids=[e.id for e in soon]))
         if dry_run:
             logger.info("[dry-run] to user %s:\n%s", user_id, text)
@@ -129,7 +143,7 @@ async def notify_new_matches(within_days: int = 7, dry_run: bool = False) -> lis
         for exam in sorted(matches, key=lambda e: e.application_deadline or date.max):
             last = exam.application_deadline.isoformat() if exam.application_deadline else "not announced"
             lines.append(f"• {exam.title} ({exam.organizing_body}) — last date {last}")
-        text = "\n".join(lines)
+        text = sanitize_user_alert("\n".join(lines))
         digests.append(Digest(user_id=user_id, chat_id=chat_id, exam_ids=[e.id for e in matches]))
         if dry_run:
             logger.info("[dry-run] to user %s:\n%s", user_id, text)
