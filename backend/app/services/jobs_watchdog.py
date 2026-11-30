@@ -70,6 +70,33 @@ _JOB_TITLE_ALIASES: dict[str, str] = {
         cw.normalize_title("BPSC Assistant District Education Officer (AEDO) 2026 — 935 posts (Advt 16/2026)"),
     cw.normalize_title("ECIL Graduates / Diploma Apprentices Online Form 2026"):
         cw.normalize_title("ECIL Graduate Engineer & Diploma Apprentices 2026 — 242 seats (Advt 12/2026)"),
+    # 2026-11-30: all ten latest-jobs entries below are ALREADY seeded under
+    # different editorial wording. Each target was checked against its seed row
+    # and official notice; these are alias fixes, not new recruitments. Keys
+    # with/without the transient "Last Date Today"/"Start" suffix are both
+    # listed so a suffix change on the aggregator cannot reopen the gap.
+    cw.normalize_title("UPESSC UP TGT Correction / Edit Form 2026"):
+        cw.normalize_title("UPESSC Assistant Teacher (TGT) 2026 — 17,735 posts (Advt 07/2026)"),
+    cw.normalize_title("UPESSC UP TGT Correction / Edit Form 2026 – Last Date Today"):
+        cw.normalize_title("UPESSC Assistant Teacher (TGT) 2026 — 17,735 posts (Advt 07/2026)"),
+    cw.normalize_title("Semi Conductor SCL Various Post Online Form 2026 – Last Date Today"):
+        cw.normalize_title("SCL Semi-Conductor Laboratory Recruitment 2026 — 83 posts (Advt SCL:DR:01/2026)"),
+    cw.normalize_title("UPTET Exam 2027 Online Form"):
+        cw.normalize_title("UPTET February 2027 (Uttar Pradesh Teacher Eligibility Test)"),
+    cw.normalize_title("Railway RRC CR Apprentice Online Form 2026 (2861 Posts)"):
+        cw.normalize_title("RRC CR Act Apprentice 2026 — 3,809 seats (incl. Addendum 10.11.2026)"),
+    cw.normalize_title("Exim Bank Management Trainee, Manager Online Form 2026 – Start"):
+        cw.normalize_title("India Exim Bank MT & Manager 2026 — 120 posts (Advt HRM/MT/M/2026-27/05)"),
+    cw.normalize_title("UPSC CDS-I Online Form 2027"):
+        cw.normalize_title("UPSC Combined Defence Services Examination (I), 2027"),
+    cw.normalize_title("UPSC NDA / NA-I Online Form 2027"):
+        cw.normalize_title("UPSC National Defence Academy & Naval Academy Examination (I), 2027"),
+    cw.normalize_title("AFCAT 01/2027 Batch Online Form"):
+        cw.normalize_title("Indian Air Force AFCAT (Flying & Ground Duty)"),
+    cw.normalize_title("DSSSB MTS & JE Online Form 2026"):
+        cw.normalize_title("DSSSB Multi-Tasking Staff (MTS) — Advt No. 06/2026"),
+    cw.normalize_title("UPPSC Various Posts Online Form 2026"):
+        cw.normalize_title("UPPSC Recruitment 2026 — 25 posts (Advt A-5/E-1/2026)"),
 }
 
 _QUALIFICATION_PATTERNS: dict[str, tuple[str, ...]] = {
