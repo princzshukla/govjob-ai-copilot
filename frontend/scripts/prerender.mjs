@@ -69,6 +69,7 @@ const {
   jobFaqs,
   toolFaqs,
   HUBS,
+  TOOL_HUBS,
 } = ssr;
 
 const detailRoutes = [];
@@ -104,6 +105,7 @@ for (const card of data.admitCards) {
 const routes = [
   ...STATIC_ROUTES,
   ...HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
+  ...TOOL_HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
   ...detailRoutes,
 ];
 const template = await readFile(join(DIST, "index.html"), "utf8");
@@ -153,6 +155,8 @@ for (const route of routes) {
     if (route.path === "/tools/photo-signature-resizer") schemas.push(faqSchema(asTuples(toolFaqs())));
     const hub = HUBS.find((h) => h.path === route.path);
     if (hub) schemas.push(faqSchema(asTuples(hub.faqs)));
+    const toolHub = TOOL_HUBS.find((h) => h.path === route.path);
+    if (toolHub) schemas.push(faqSchema(asTuples(toolHub.faqs)));
   }
 
   const head = headHtml(meta, schemas);

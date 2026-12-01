@@ -1,5 +1,6 @@
 /** Pure, server-side page metadata. No React, no browser globals. */
 import { HUBS } from "./hubs";
+import { TOOL_HUBS } from "./tool-hubs";
 
 export const SITE_URL = "https://www.rozgarboard.in";
 
@@ -59,6 +60,13 @@ const PAGES: Record<string, Partial<PageMeta>> = {
 
 // SEO hub landing pages carry their own title/description from hubs.ts.
 for (const hub of HUBS) {
+  PAGES[hub.path] = {
+    title: hub.title,
+    description: hub.description,
+  };
+}
+// Tool landing pages (photo/signature resizer) — same mechanism.
+for (const hub of TOOL_HUBS) {
   PAGES[hub.path] = {
     title: hub.title,
     description: hub.description,

@@ -104,6 +104,9 @@ export function Footer() {
             ["10th Pass Jobs", "/10th-pass-govt-jobs"],
             ["12th Pass Jobs", "/12th-pass-govt-jobs"],
             ["Graduate Jobs", "/graduate-govt-jobs"],
+            ["Photo Resize Online", "/tools/photo-resize-online"],
+            ["Signature Resize Online", "/tools/signature-resize-online"],
+            ["SSC Photo & Signature Size", "/tools/ssc-photo-signature-size"],
           ].map(([label, href]) => (
             <a key={href} href={href} className="hover:text-ink hover:underline">
               {label}

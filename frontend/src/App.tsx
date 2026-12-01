@@ -1,7 +1,9 @@
 import { BrowserRouter, Navigate, Route, Routes, useSearchParams } from "react-router-dom";
 import { Rozgar } from "./views/directions/Rozgar";
 import { SeoHubPage } from "./views/directions/seo-pages";
+import { ToolHubPage } from "./views/directions/tool-hub-page";
 import { HUBS } from "./seo/hubs";
+import { TOOL_HUBS } from "./seo/tool-hubs";
 import { PATH_FOR_TAB, tabFromLegacyParam, type Tab } from "./routes";
 import { AD_LAYOUTS } from "./lib/ads";
 import { AuthProvider } from "./lib/auth";
@@ -42,6 +44,9 @@ export function AppRoutes() {
       <Route path="/privacy" element={<PrivacyPage />} />
       {HUBS.map((hub) => (
         <Route key={hub.path} path={hub.path} element={<SeoHubPage path={hub.path} />} />
+      ))}
+      {TOOL_HUBS.map((hub) => (
+        <Route key={hub.path} path={hub.path} element={<ToolHubPage path={hub.path} />} />
       ))}
       <Route path="*" element={<NotFound />} />
     </Routes>

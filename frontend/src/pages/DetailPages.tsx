@@ -209,6 +209,18 @@ export function JobPage() {
             </a>
           )}
         </div>
+        <div className="mt-4 flex flex-wrap items-center gap-3 rounded-lg border border-dashed border-saffron/60 bg-saffron/5 px-4 py-3">
+          <p className="min-w-0 flex-1 text-[13.5px] text-ink/75">
+            📷 Form ke liye photo / signature sahi size me chahiye?
+            <span className="font-semibold text-ink"> Free resizer</span> — SSC, IBPS, UPSC presets, in-browser, nothing uploaded.
+          </p>
+          <a
+            href="/tools/photo-signature-resizer"
+            className="inline-flex h-9 items-center rounded-lg bg-saffron px-3.5 text-[13px] font-bold text-white"
+          >
+            Resize photo/signature →
+          </a>
+        </div>
       </section>
 
       <section className="mt-8">
