@@ -89,13 +89,18 @@ async def _seed_and_backfill(db: AsyncSession) -> None:
 
 
 async def _ensure_seed_exams(db: AsyncSession) -> list[ExamNotification]:
-    """Seeds SEED_EXAMS into PostgreSQL on first run, then returns open,
-    officially verified exams for eligibility evaluation.
+    """Seeds SEED_EXAMS into PostgreSQL on first run, then returns open exams
+    for eligibility evaluation.
 
-    Unverified jobs (aggregator discoveries with `check_required`/NULL status)
-    are excluded: the eligibility engine must never publish a verdict — not
-    even "check manually" — from fields that were never confirmed against an
-    official notification. They remain visible in the jobs listing API.
+    Every open notification is evaluated — including aggregator-discovered
+    rows whose ``verification_status`` is ``check_required``. The matcher
+    never issues a confident verdict for those rows: it forces
+    ``check_manually`` and attaches a "Notification verification" rule, so
+    candidates see *every* open job in their results while only rows
+    confirmed against the official PDF can produce an "eligible" verdict.
+
+    Rows with a NULL verification status (legacy rows with no classification)
+    stay excluded: the engine cannot tell whether their fields were confirmed.
     """
     await _seed_and_backfill(db)
 
@@ -106,7 +111,7 @@ async def _ensure_seed_exams(db: AsyncSession) -> list[ExamNotification]:
     result = await db.execute(
         select(ExamNotification).where(
             ExamNotification.is_active.is_(True),
-            ExamNotification.verification_status == "verified",
+            ExamNotification.verification_status.in_(["verified", "check_required"]),
             or_(
                 ExamNotification.application_deadline.is_(None),
                 ExamNotification.application_deadline >= today_ist(),

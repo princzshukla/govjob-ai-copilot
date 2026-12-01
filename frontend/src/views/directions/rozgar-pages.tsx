@@ -134,9 +134,24 @@ function ResultRow({ r, tone }: { r: ExamMatchResult; tone: "ok" | "warn" | "bad
         </ul>
       )}
       {tone === "warn" && (
-        <p className="mt-2 text-[12.5px] font-semibold text-saffron">
-          Some rule needs a human check — read the notification before applying.
-        </p>
+        <div className="mt-2 space-y-1">
+          {r.rules.filter((rule) => rule.status === "needs_check").length > 0 ? (
+            r.rules
+              .filter((rule) => rule.status === "needs_check")
+              .map((rule) => (
+                <p
+                  key={`${rule.rule}-${rule.message}`}
+                  className="text-[12.5px] font-semibold text-saffron"
+                >
+                  {rule.rule}: {rule.message}
+                </p>
+              ))
+          ) : (
+            <p className="text-[12.5px] font-semibold text-saffron">
+              Some rule needs a human check — read the notification before applying.
+            </p>
+          )}
+        </div>
       )}
     </div>
   );
