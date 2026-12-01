@@ -20,9 +20,9 @@ const DEFAULT: Omit<PageMeta, "canonical"> = {
 
 const PAGES: Record<string, Partial<PageMeta>> = {
   "/": {
-    title: "Government Jobs 2026 — Verified Notifications & Deadlines",
+    title: "RozgarBoard — Sarkari Naukri & Government Jobs 2026 | Verified Notifications",
     description:
-      "Live government job notifications with official PDF links, verified deadlines and eligibility in seconds. Updated daily.",
+      "RozgarBoard (Rozgar Board) — sarkari naukri platform. Every government job notification linked to its official PDF, with verified deadlines, eligibility check and admit card updates. Updated daily.",
   },
   "/admit-cards": {
     title: "Admit Cards 2026 — Download Links & Exam Dates",

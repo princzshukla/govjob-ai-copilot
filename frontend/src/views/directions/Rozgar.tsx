@@ -332,14 +332,14 @@ function HeroBand({
           sarkari naukri · official notifications
         </p>
         <h1 className="mt-2 max-w-3xl text-[27px] font-extrabold leading-[1.1] tracking-tight text-ink sm:text-[46px] sm:leading-[1.08]">
-          Government jobs, <span className="text-saffron">without the noise.</span>
+          RozgarBoard — government jobs, <span className="text-saffron">without the noise.</span>
         </h1>
         <p className="mt-2 text-[12px] font-mono font-bold tabular-nums text-ink/70 sm:hidden">
           {total} live · {closingThisWeek ?? 0} closing · updated today
         </p>
         <p className="mt-3 hidden max-w-xl text-[15.5px] leading-relaxed text-ink/65 sm:block">
-          Every notification linked to its official PDF. Eligibility in seconds,
-          one place to everything that's live.
+          The Rozgar Board for sarkari naukri — every notification linked to its
+          official PDF. Eligibility in seconds, one place to everything that's live.
         </p>
         <a
           href="https://t.me/+7BlJ9BrUVYo2ZTQ1"

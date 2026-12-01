@@ -10,15 +10,21 @@ export function siteSchemas(): object[] {
       "@context": CONTEXT,
       "@type": "Organization",
       name: "RozgarBoard",
+      alternateName: ["Rozgar Board", "RozgarBoard.in"],
       url: SITE_URL,
       logo: `${SITE_URL}/favicon.svg`,
       description:
         "Government job notifications linked to official sources, with eligibility checks and study plans.",
+      sameAs: [
+        "https://www.facebook.com/profile.php?id=61596993393957",
+        "https://t.me/+7BlJ9BrUVYo2ZTQ1",
+      ],
     },
     {
       "@context": CONTEXT,
       "@type": "WebSite",
       name: "RozgarBoard",
+      alternateName: ["Rozgar Board", "Sarkari Naukri Board"],
       url: SITE_URL,
       inLanguage: "en-IN",
     },
