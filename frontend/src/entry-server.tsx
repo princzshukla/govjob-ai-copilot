@@ -10,6 +10,7 @@ export { serialisePrerenderData } from "./lib/prerender-data";
 export { slugFor } from "./lib/slug";
 export { jobFaqs } from "./seo/faq";
 export { toolFaqs } from "./lib/specs";
+export { HUBS } from "./seo/hubs";
 
 /** Render a URL to HTML at build time. Effects never run here. */
 export function render(url: string, data: PrerenderData): { html: string } {

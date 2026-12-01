@@ -88,6 +88,28 @@ export function Footer() {
             ))}
           </p>
         </div>
+
+        {/* hub links: internal linking to the SEO landing pages */}
+        <nav
+          aria-label="Popular searches"
+          className="flex flex-wrap gap-x-4 gap-y-1 border-t border-line py-3 text-[12.5px] text-ink/60"
+        >
+          {[
+            ["Sarkari Result 2026", "/sarkari-result"],
+            ["Sarkari Naukri (हिंदी)", "/sarkari-naukri"],
+            ["Bihar Govt Jobs", "/bihar-govt-jobs"],
+            ["UP Govt Jobs", "/uttar-pradesh-govt-jobs"],
+            ["Rajasthan Govt Jobs", "/rajasthan-govt-jobs"],
+            ["MP Govt Jobs", "/madhya-pradesh-govt-jobs"],
+            ["10th Pass Jobs", "/10th-pass-govt-jobs"],
+            ["12th Pass Jobs", "/12th-pass-govt-jobs"],
+            ["Graduate Jobs", "/graduate-govt-jobs"],
+          ].map(([label, href]) => (
+            <a key={href} href={href} className="hover:text-ink hover:underline">
+              {label}
+            </a>
+          ))}
+        </nav>
       </div>
     </footer>
   );

@@ -1,4 +1,5 @@
 /** Pure, server-side page metadata. No React, no browser globals. */
+import { HUBS } from "./hubs";
 
 export const SITE_URL = "https://www.rozgarboard.in";
 
@@ -55,6 +56,14 @@ const PAGES: Record<string, Partial<PageMeta>> = {
     robots: "noindex, follow",
   },
 };
+
+// SEO hub landing pages carry their own title/description from hubs.ts.
+for (const hub of HUBS) {
+  PAGES[hub.path] = {
+    title: hub.title,
+    description: hub.description,
+  };
+}
 
 export function metaFor(path: string, override?: Partial<PageMeta>): PageMeta {
   const page = PAGES[path] ?? {};

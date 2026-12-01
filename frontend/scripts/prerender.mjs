@@ -68,6 +68,7 @@ const {
   slugFor,
   jobFaqs,
   toolFaqs,
+  HUBS,
 } = ssr;
 
 const detailRoutes = [];
@@ -100,7 +101,11 @@ for (const card of data.admitCards) {
   });
 }
 
-const routes = [...STATIC_ROUTES, ...detailRoutes];
+const routes = [
+  ...STATIC_ROUTES,
+  ...HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
+  ...detailRoutes,
+];
 const template = await readFile(join(DIST, "index.html"), "utf8");
 const manifest = [];
 const today = new Date().toISOString().slice(0, 10);
@@ -146,6 +151,8 @@ for (const route of routes) {
     schemas.length = 0;
     schemas.push(...siteSchemas(), ...schemasFor(route.path, meta));
     if (route.path === "/tools/photo-signature-resizer") schemas.push(faqSchema(asTuples(toolFaqs())));
+    const hub = HUBS.find((h) => h.path === route.path);
+    if (hub) schemas.push(faqSchema(asTuples(hub.faqs)));
   }
 
   const head = headHtml(meta, schemas);

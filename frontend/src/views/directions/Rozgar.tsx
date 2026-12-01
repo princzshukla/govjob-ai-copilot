@@ -367,6 +367,66 @@ function HeroBand({
   );
 }
 
+/**
+ * The differentiator strip: resume → eligible jobs → AI roadmap. This is the
+ * one thing sarkariresult-style link dumps cannot copy.
+ */
+function HowItWorks() {
+  const steps = [
+    {
+      emoji: "📄",
+      title: "Upload your resume",
+      text: "Or type a few details. RozgarBoard reads your age, degree and domicile.",
+    },
+    {
+      emoji: "✅",
+      title: "See every job you qualify for",
+      text: "Each open notification is checked rule-by-rule — age, qualification, attempts, domicile.",
+    },
+    {
+      emoji: "🗺️",
+      title: "Get your AI study roadmap",
+      text: "A week-by-week plan built from the exam's own syllabus. Free, in seconds.",
+    },
+  ] as const;
+  return (
+    <section className="border-b border-line bg-cream/60">
+      <div className="mx-auto max-w-[1280px] px-4 py-5 sm:px-5 sm:py-7">
+        <div className="grid gap-3 sm:grid-cols-3">
+          {steps.map((s, i) => (
+            <div key={s.title} className="flex items-start gap-3 rounded-lg border border-line bg-white px-4 py-3">
+              <span className="text-[22px] leading-none" aria-hidden="true">
+                {s.emoji}
+              </span>
+              <div>
+                <p className="text-[14.5px] font-extrabold leading-snug text-ink">
+                  <span className="mr-1.5 font-mono text-[11px] font-bold text-saffron">{i + 1}</span>
+                  {s.title}
+                </p>
+                <p className="mt-0.5 text-[12.5px] leading-snug text-ink/65">{s.text}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <div className="mt-3 flex flex-wrap items-center justify-center gap-2 sm:justify-start">
+          <a
+            href="/eligibility"
+            className="inline-flex h-10 items-center rounded-lg bg-saffron px-4 text-[13.5px] font-bold text-white shadow-[0_2px_0_rgba(0,0,0,.12)]"
+          >
+            Check my eligibility — free →
+          </a>
+          <a
+            href="/roadmap"
+            className="inline-flex h-10 items-center rounded-lg border-2 border-ink px-4 text-[13.5px] font-bold text-ink hover:bg-ink hover:text-white"
+          >
+            Build my roadmap
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function LoadingSkeleton() {
   return (
     <div aria-busy="true" aria-label="Loading notifications">
@@ -659,7 +719,10 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
       )}
 
       {active === "Latest Jobs" && (
-        <HeroBand total={exams?.length ?? null} closingThisWeek={closingThisWeek} />
+        <>
+          <HeroBand total={exams?.length ?? null} closingThisWeek={closingThisWeek} />
+          <HowItWorks />
+        </>
       )}
 
       <div key={active} className="animate-[tab-in_.35s_ease-out]">
