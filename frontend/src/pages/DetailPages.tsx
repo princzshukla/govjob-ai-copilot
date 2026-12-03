@@ -124,9 +124,12 @@ export function JobPage() {
   return (
     <Shell>
       {closed && (
-        <p className="mb-4 rounded-lg border border-line-strong bg-white px-4 py-3 text-[13.5px] font-semibold text-ink/70">
-          Closed cycle — kept for reference. Check the official board site for the next notification.
-        </p>
+        <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 rounded-lg border border-line-strong bg-white px-4 py-3 text-[13.5px] font-semibold text-ink/70">
+          <span>Closed cycle — kept for reference. Check the official board site for the next notification.</span>
+          <Link to="/" className="font-bold text-ink underline underline-offset-2">
+            See open jobs →
+          </Link>
+        </div>
       )}
 
       <p className="font-mono text-[11px] font-bold uppercase tracking-[.18em] text-saffron">
@@ -137,7 +140,7 @@ export function JobPage() {
       </h1>
 
       <p className="mt-4 max-w-3xl text-[15.5px] leading-relaxed text-ink/80">
-        The application window on file closes on {formatDateIN(exam.application_deadline)}.
+        The application window on file {closed ? "closed" : "closes"} on {formatDateIN(exam.application_deadline)}.
         Candidates need {exam.allowed_degrees?.join(", ") || "the required qualification"} and must be
         between {exam.min_age} and {exam.max_age_general} years old as of {formatDateIN(exam.age_cutoff_date)}.
       </p>
@@ -193,14 +196,25 @@ export function JobPage() {
       <section className="mt-8">
         <h2 className="text-[21px] font-extrabold tracking-tight text-ink">How to apply</h2>
         <p className="mt-2 text-[14.5px] leading-relaxed text-ink/80">
-          {exam.apply_url
-            ? "The official application portal is linked below. Apply only through that link."
-            : "No application portal is on file. Use the official notification PDF for application instructions."}
+          {closed
+            ? "Applications for this cycle have closed. The official portal is linked for reference — check it for the next notification."
+            : exam.apply_url
+              ? "The official application portal is linked below. Apply only through that link."
+              : "No application portal is on file. Use the official notification PDF for application instructions."}
         </p>
         <div className="mt-4 flex flex-wrap gap-3">
           {safeUrl(exam.apply_url) && (
-            <a href={safeUrl(exam.apply_url)!} target="_blank" rel="noopener noreferrer" className="rounded-full bg-ink px-5 py-2.5 text-[13.5px] font-bold text-white">
-              Apply on official portal
+            <a
+              href={safeUrl(exam.apply_url)!}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={
+                closed
+                  ? "rounded-full border-2 border-ink px-5 py-2.5 text-[13.5px] font-bold text-ink"
+                  : "rounded-full bg-ink px-5 py-2.5 text-[13.5px] font-bold text-white"
+              }
+            >
+              {closed ? "Official portal (closed)" : "Apply on official portal"}
             </a>
           )}
           {safeUrl(exam.official_pdf_url) && (

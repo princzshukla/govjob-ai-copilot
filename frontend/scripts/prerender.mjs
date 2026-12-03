@@ -44,8 +44,12 @@ async function getJson(path) {
   throw lastError;
 }
 
+// Include closed cycles (`status=all`). Job detail URLs are permanent:
+// dropping a page when its deadline passes turns indexed URLs into 404s.
+// Closed pages are rendered with a "Closed cycle" notice and link back to
+// open jobs, so they stay useful for candidates searching an old notice.
 const [examsRes, cardsRes] = await Promise.all([
-  getJson("/eligibility/exams"),
+  getJson("/eligibility/exams?status=all"),
   getJson("/admit-cards"),
 ]);
 
