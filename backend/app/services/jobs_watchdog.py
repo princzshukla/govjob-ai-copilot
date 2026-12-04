@@ -97,6 +97,35 @@ _JOB_TITLE_ALIASES: dict[str, str] = {
         cw.normalize_title("DSSSB Multi-Tasking Staff (MTS) — Advt No. 06/2026"),
     cw.normalize_title("UPPSC Various Posts Online Form 2026"):
         cw.normalize_title("UPPSC Recruitment 2026 — 25 posts (Advt A-5/E-1/2026)"),
+    # 2026-12-04: listings added to the seed from the coverage check.
+    cw.normalize_title("CCL Central Coalfields Apprentice Online Form 2026"):
+        cw.normalize_title("CCL Trade Apprentice 2026 - 539 seats (Advt CCL/Apprenticeship/2026-27/867)"),
+    cw.normalize_title("PSPCL Lineman Apprentice Online Form 2026"):
+        cw.normalize_title("PSPCL Lineman Apprentice 2026 - 2,500 seats (Session 2026-27)"),
+    cw.normalize_title("BPSC AGEQD Online Form 2026"):
+        cw.normalize_title("BPSC Assistant Government Examiner of Questioned Documents 2026 - 6 posts (Advt 22/2026)"),
+    cw.normalize_title("SBI SCO Rajbhasha Adhikari Online Form 2026"):
+        cw.normalize_title("SBI SCO Rajbhasha Adhikari 2026 - 21 posts (Advt CRPD/SCO/2026-27/32)"),
+    cw.normalize_title("UKSSSC Draughtsman & Other Post Online Form 2026"):
+        cw.normalize_title("UKSSSC Draughtsman & Other Posts 2026 - 186 posts"),
+    cw.normalize_title("UKSSSC SI & Other Post Online Form 2026"):
+        cw.normalize_title("UKSSSC Sub-Inspector & Other Posts 2026 - 198 posts"),
+    cw.normalize_title("UP Polytechnic JEECUP 2027 Online Form"):
+        cw.normalize_title("UP Polytechnic JEECUP 2027 (Diploma Admission)"),
+    cw.normalize_title("Bihar BSEB DElEd 2027 Online Form"):
+        cw.normalize_title("Bihar BSEB D.El.Ed 2027 (Diploma Admission)"),
+    cw.normalize_title("RBI Bank Officer Grade-A Online Form 2026"):
+        cw.normalize_title("RBI Officer Grade A (General Cadre) 2026 - 40 posts"),
+    # Correction / edit windows are not new recruitment notifications: map them
+    # to the original application row so they never reopen as a "missing" job.
+    cw.normalize_title("UKPSC Lower PCS Correction / Edit Form 2026"):
+        cw.normalize_title("UKPSC Lower Subordinate Services (Lower PCS) 2026 — 54 posts (Advt A-1/E-2/DR/LSS/2026-27)"),
+    cw.normalize_title("UPSSSC Inter (12th) Level Correction / Edit Form 2026"):
+        cw.normalize_title("UPSSSC Intermediate Level Main Exam 2026 — 1,784 posts (Advt 26-Exam/2026)"),
+    cw.normalize_title("UPSSSC Inter (12th) Level Correction / Edit Form 2026 (1784 Posts)"):
+        cw.normalize_title("UPSSSC Intermediate Level Main Exam 2026 — 1,784 posts (Advt 26-Exam/2026)"),
+    cw.normalize_title("Railway RRB Station Master Correction / Edit Form 2026"):
+        cw.normalize_title("RRB Station Master (CEN No. 08/2026)"),
 }
 
 _QUALIFICATION_PATTERNS: dict[str, tuple[str, ...]] = {
