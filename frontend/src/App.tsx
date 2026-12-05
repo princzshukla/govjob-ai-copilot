@@ -1,7 +1,9 @@
 import { BrowserRouter, Navigate, Route, Routes, useSearchParams } from "react-router-dom";
 import { Rozgar } from "./views/directions/Rozgar";
 import { SeoHubPage } from "./views/directions/seo-pages";
+import { ExamSeoPage } from "./views/directions/exam-seo-page";
 import { ToolHubPage } from "./views/directions/tool-hub-page";
+import { EXAM_PAGES } from "./seo/exam-pages";
 import { HUBS } from "./seo/hubs";
 import { TOOL_HUBS } from "./seo/tool-hubs";
 import { PATH_FOR_TAB, tabFromLegacyParam, type Tab } from "./routes";
@@ -47,6 +49,9 @@ export function AppRoutes() {
       ))}
       {TOOL_HUBS.map((hub) => (
         <Route key={hub.path} path={hub.path} element={<ToolHubPage path={hub.path} />} />
+      ))}
+      {EXAM_PAGES.map((page) => (
+        <Route key={page.path} path={page.path} element={<ExamSeoPage path={page.path} />} />
       ))}
       <Route path="*" element={<NotFound />} />
     </Routes>

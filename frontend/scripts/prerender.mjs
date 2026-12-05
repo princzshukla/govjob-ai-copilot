@@ -73,6 +73,7 @@ const {
   jobFaqs,
   toolFaqs,
   HUBS,
+  EXAM_PAGES,
   TOOL_HUBS,
 } = ssr;
 
@@ -109,6 +110,7 @@ for (const card of data.admitCards) {
 const routes = [
   ...STATIC_ROUTES,
   ...HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
+  ...EXAM_PAGES.map((page) => ({ path: page.path, file: `${page.path.slice(1)}/index.html` })),
   ...TOOL_HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
   ...detailRoutes,
 ];
@@ -161,6 +163,8 @@ for (const route of routes) {
     if (hub) schemas.push(faqSchema(asTuples(hub.faqs)));
     const toolHub = TOOL_HUBS.find((h) => h.path === route.path);
     if (toolHub) schemas.push(faqSchema(asTuples(toolHub.faqs)));
+    const examPage = EXAM_PAGES.find((p) => p.path === route.path);
+    if (examPage) schemas.push(faqSchema(asTuples(examPage.faqs)));
   }
 
   const head = headHtml(meta, schemas);

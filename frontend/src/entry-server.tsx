@@ -11,6 +11,7 @@ export { slugFor } from "./lib/slug";
 export { jobFaqs } from "./seo/faq";
 export { toolFaqs } from "./lib/specs";
 export { HUBS } from "./seo/hubs";
+export { EXAM_PAGES } from "./seo/exam-pages";
 export { TOOL_HUBS } from "./seo/tool-hubs";
 
 /** Render a URL to HTML at build time. Effects never run here. */

@@ -99,6 +99,7 @@ export function Footer() {
             ["Sarkari Naukri (हिंदी)", "/sarkari-naukri"],
             ["Bihar Govt Jobs", "/bihar-govt-jobs"],
             ["UP Govt Jobs", "/uttar-pradesh-govt-jobs"],
+            ["UP Police SI 2026-27", "/up-police-si-2026"],
             ["Rajasthan Govt Jobs", "/rajasthan-govt-jobs"],
             ["MP Govt Jobs", "/madhya-pradesh-govt-jobs"],
             ["10th Pass Jobs", "/10th-pass-govt-jobs"],

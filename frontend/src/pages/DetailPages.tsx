@@ -5,6 +5,7 @@ import { formatDateIN } from "../lib/exams";
 import { slugFor } from "../lib/slug";
 import { getPrerenderData } from "../lib/prerender-data";
 import { safeUrl } from "../lib/safeUrl";
+import { examPageForExamId } from "../seo/exam-pages";
 import { jobFaqs } from "../seo/faq";
 
 const todayIST = () =>
@@ -116,6 +117,7 @@ export function JobPage() {
   }
 
   const faqs = jobFaqs(exam);
+  const examGuide = examPageForExamId(exam.id);
   const closed = exam.application_deadline < todayIST();
   const related = (data?.exams ?? [])
     .filter((e) => e.id !== exam.id && e.organizing_body === exam.organizing_body)
@@ -145,6 +147,21 @@ export function JobPage() {
         between {exam.min_age} and {exam.max_age_general} years old as of {formatDateIN(exam.age_cutoff_date)}.
       </p>
       <ShareJobButton />
+
+      {examGuide && (
+        <div className="mt-4 flex flex-wrap items-center gap-3 rounded-lg border border-dashed border-saffron/60 bg-saffron/5 px-4 py-3">
+          <p className="min-w-0 flex-1 text-[13.5px] text-ink/75">
+            📋 <span className="font-semibold text-ink">Complete guide:</span> vacancy breakup,
+            fee, exam pattern, PST/PET standards and step-by-step applying.
+          </p>
+          <Link
+            to={examGuide.path}
+            className="inline-flex h-9 items-center rounded-lg bg-saffron px-3.5 text-[13px] font-bold text-white"
+          >
+            UP Police SI 2026-27 guide →
+          </Link>
+        </div>
+      )}
 
       <section className="mt-8">
         <h2 className="text-[21px] font-extrabold tracking-tight text-ink">Key facts</h2>

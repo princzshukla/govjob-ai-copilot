@@ -1,4 +1,5 @@
 /** Pure, server-side page metadata. No React, no browser globals. */
+import { EXAM_PAGES } from "./exam-pages";
 import { HUBS } from "./hubs";
 import { TOOL_HUBS } from "./tool-hubs";
 
@@ -70,6 +71,13 @@ for (const hub of TOOL_HUBS) {
   PAGES[hub.path] = {
     title: hub.title,
     description: hub.description,
+  };
+}
+// Single-exam SEO landing pages — same mechanism.
+for (const page of EXAM_PAGES) {
+  PAGES[page.path] = {
+    title: page.title,
+    description: page.description,
   };
 }
 

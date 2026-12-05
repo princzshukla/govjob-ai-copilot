@@ -61,6 +61,43 @@ async def test_upsert_never_overwrites_existing_rows(db):
     assert exam.organizing_body == "EDITED BY ADMIN"
 
 
+async def test_upsert_refreshes_allows_final_year_only_when_seed_states_it(db):
+    """UP Police SI Advt 25/2026 §2.7: appearing candidates are not eligible.
+
+    The seed states `allows_final_year=False` for that row, so the refresh
+    must reach the existing DB row. Rows whose seed dict does not state the
+    field must keep whatever value they already have (never nulled out).
+    """
+    upsi_id = "up-police-si-2026-1668"
+    seed_row = next(e for e in SEED_EXAMS if e["id"] == upsi_id)
+    assert seed_row["allows_final_year"] is False  # notification §2.7 note (i)
+    exam = (
+        await db.execute(select(ExamNotification).where(ExamNotification.id == upsi_id))
+    ).scalar_one_or_none()
+    if exam is None:
+        await upsert_seed_exams(db)
+        exam = (
+            await db.execute(select(ExamNotification).where(ExamNotification.id == upsi_id))
+        ).scalar_one()
+    exam.allows_final_year = None
+    await db.commit()
+
+    await upsert_seed_exams(db)
+    await db.refresh(exam)
+    assert exam.allows_final_year is False
+
+    # A row whose seed dict does not state the field keeps its stored value.
+    unstated = next(e for e in SEED_EXAMS if "allows_final_year" not in e)
+    other = (
+        await db.execute(select(ExamNotification).where(ExamNotification.id == unstated["id"]))
+    ).scalar_one()
+    other.allows_final_year = True
+    await db.commit()
+    await upsert_seed_exams(db)
+    await db.refresh(other)
+    assert other.allows_final_year is True
+
+
 async def test_restore_reactivates_only_allowlisted_open_jobs(db):
     target_id = next(iter(REACTIVATE_JOB_IDS))
     target = (

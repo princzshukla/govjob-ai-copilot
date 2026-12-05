@@ -4149,12 +4149,18 @@ SEED_EXAMS: list[dict] = _BASE_SEED_EXAMS + load_approved_job_discoveries()
 # Fields the curated seed file is allowed to refresh on existing seed rows.
 # Content fields (title, ages, degrees, topics, organizing_body…) are never
 # overwritten — admins may edit those in place.
+# `allows_final_year` is the exception in spirit: it is a fact printed in the
+# notification itself (provenance), so a corrected seed value must be able to
+# reach rows already in the database (e.g. UP Police SI Advt 25/2026 §2.7:
+# appearing candidates are not eligible). Rows whose seed dict does not state
+# the field are skipped in the refresh loop below, never nulled out.
 _REFRESHABLE_FIELDS = (
     "notification_date",
     "application_deadline",
     "exam_date",
     "source_url",
     "apply_url",
+    "allows_final_year",
     "last_checked_at",
     "verified_on",
     "verification_status",
@@ -4281,6 +4287,10 @@ async def upsert_seed_exams(db) -> int:
             if field == "apply_url" and "apply_url" not in item:
                 # Never null out a stored apply link the file does not define —
                 # rows may have gotten one from the pipeline or an admin.
+                continue
+            if field == "allows_final_year" and "allows_final_year" not in item:
+                # Same guard: only rows whose seed dict explicitly states the
+                # notification's final-year rule may overwrite the stored one.
                 continue
             value = item.get(field)
             if value != getattr(row, field):

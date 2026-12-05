@@ -2207,6 +2207,7 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Uttar Pradesh",
+    "allows_final_year": false,
     "topics": [],
     "last_checked_at": "2026-12-05"
   },
