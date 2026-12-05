@@ -116,6 +116,15 @@ _JOB_TITLE_ALIASES: dict[str, str] = {
         cw.normalize_title("Bihar BSEB D.El.Ed 2027 (Diploma Admission)"),
     cw.normalize_title("RBI Bank Officer Grade-A Online Form 2026"):
         cw.normalize_title("RBI Officer Grade A (General Cadre) 2026 - 40 posts"),
+    # 2026-12-05: added from the coverage check, each checked against its
+    # official PDF. Both "– Start"/plain variants are listed because that
+    # suffix is transient on the aggregator.
+    cw.normalize_title("UP Police SI Online Form 2026 (1668 Posts)"):
+        cw.normalize_title("UP Police Sub Inspector (SI) & Platoon Commander 2026 — 1,668 posts (Advt 25/2026)"),
+    cw.normalize_title("UP Police SI Online Form 2026 (1668 Posts) – Start"):
+        cw.normalize_title("UP Police Sub Inspector (SI) & Platoon Commander 2026 — 1,668 posts (Advt 25/2026)"),
+    cw.normalize_title("National Seeds NSCL Various Post Online Form 2026"):
+        cw.normalize_title("National Seeds Corporation (NSCL) Various Posts 2026 — 177 posts (Advt RECTT/2/NSC/2026)"),
     # Correction / edit windows are not new recruitment notifications: map them
     # to the original application row so they never reopen as a "missing" job.
     cw.normalize_title("UKPSC Lower PCS Correction / Edit Form 2026"):

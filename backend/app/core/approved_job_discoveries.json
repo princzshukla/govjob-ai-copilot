@@ -2181,5 +2181,61 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-11-30"
+  },
+  {
+    "id": "up-police-si-2026-1668",
+    "title": "UP Police Sub Inspector (SI) & Platoon Commander 2026 — 1,668 posts (Advt 25/2026)",
+    "organizing_body": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+    "post_type": "State Police / Sub-Inspector",
+    "notification_date": "2026-12-04",
+    "application_start_date": "2026-12-05",
+    "application_deadline": "2027-01-04",
+    "exam_date": null,
+    "official_pdf_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+    "apply_url": "https://www.upprpb.in/#/auth/landing",
+    "source_url": "https://sarkariresult.com.cm/up-police-si-2027/",
+    "verified_on": "2026-12-05",
+    "verification_status": "verified",
+    "min_age": 21,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Uttar Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-05"
+  },
+  {
+    "id": "nscl-various-posts-2026-177",
+    "title": "National Seeds Corporation (NSCL) Various Posts 2026 — 177 posts (Advt RECTT/2/NSC/2026)",
+    "organizing_body": "National Seeds Corporation Limited (NSCL)",
+    "post_type": "Central PSU / Various",
+    "notification_date": "2026-12-09",
+    "application_start_date": "2026-12-09",
+    "application_deadline": "2027-01-08",
+    "exam_date": "2027-02-21",
+    "official_pdf_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+    "apply_url": "https://indiaseeds.com/current-vacancy",
+    "source_url": "https://sarkariresult.com.cm/nscl-national-seeds-2026/",
+    "verified_on": "2026-12-05",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2027-01-08",
+    "allowed_degrees": [
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-05"
   }
 ]
