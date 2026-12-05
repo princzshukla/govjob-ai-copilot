@@ -13,6 +13,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.core.caching import set_public_cache
 from app.core.database import get_db
 from app.core.seo import id_prefix_from_slug
 from app.core.timeutils import today_ist
@@ -69,7 +70,7 @@ async def list_admit_cards(
         )
     )
     cards = list((await db.execute(stmt)).scalars().all())
-    response.headers["Cache-Control"] = "public, s-maxage=300, stale-while-revalidate=600"
+    set_public_cache(response)
     return {"total": len(cards), "admit_cards": [_admit_card_item(c) for c in cards]}
 
 
@@ -91,5 +92,5 @@ async def get_admit_card_by_key(
     ).scalars().first()
     if row is None:
         raise HTTPException(status_code=404, detail="Admit card not found")
-    response.headers["Cache-Control"] = "public, s-maxage=300, stale-while-revalidate=600"
+    set_public_cache(response)
     return _admit_card_item(row)

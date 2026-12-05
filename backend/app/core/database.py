@@ -82,6 +82,12 @@ else:
 
 AsyncSessionLocal = async_sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)
 
+# Exposed for the startup log. Operators can confirm Neon's pooled endpoint
+# (host contains "-pooler." / ":6543") is in use without printing credentials.
+# Prepared-statement caching is disabled automatically for these connections.
+IS_POOLED_CONNECTION = _is_transaction_pooler
+DB_SSL_ENABLED = bool(_ssl_connect_args)
+
 
 async def get_db():
     async with AsyncSessionLocal() as session:

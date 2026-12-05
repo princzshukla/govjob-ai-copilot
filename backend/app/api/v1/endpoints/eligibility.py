@@ -10,6 +10,7 @@ from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.api.v1.deps import current_user, user_or_ip_key
+from app.core.caching import set_public_cache
 from app.core.rate_limit import limiter
 from app.core.seed import SEED_EXAMS
 from app.core.seo import id_prefix_from_slug
@@ -167,7 +168,7 @@ async def list_active_exams(
         open_rows.sort(key=lambda e: (e.application_deadline is None, e.application_deadline or dt_date.max))
         closed_rows.sort(key=lambda e: e.application_deadline or dt_date.min, reverse=True)
         exams = open_rows + closed_rows
-    response.headers["Cache-Control"] = "public, s-maxage=300, stale-while-revalidate=600"
+    set_public_cache(response)
     return {"total": len(exams), "exams": [_exam_list_item(e) for e in exams]}
 
 
@@ -189,7 +190,7 @@ async def get_exam_by_key(
     ).scalars().first()
     if row is None:
         raise HTTPException(status_code=404, detail="Exam not found")
-    response.headers["Cache-Control"] = "public, s-maxage=300, stale-while-revalidate=600"
+    set_public_cache(response)
     return _exam_list_item(row)
 
 

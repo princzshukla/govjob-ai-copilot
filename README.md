@@ -55,6 +55,18 @@ official PDF that proves it.
 * **Measure, don't trust the LLM.** A 10-PDF benchmark gate scores the
   extractor against sources' real advertisements.
 
+## Runtime architecture & operations
+
+Production runs across four layers — **Cloudflare** (DNS/CDN/WAF) →
+**Vercel** (pre-rendered frontend) → **Render** (FastAPI API) → **PostgreSQL** —
+with Redis (rate limits), Groq (LLM), Telegram and optional Sentry/SMTP as
+supporting services. Layer-1/Layer-2 scraping runs from the local Windows
+Task Scheduler via `scripts/run_worker.py`.
+
+See **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** for the full topology,
+request/data flow, scheduled loops, database tables, environment variables
+and operational caveats.
+
 ## Benchmark — LLM PDF→JSON extraction (`scripts/benchmark_notification_extraction.py`)
 
 Model: `openai/gpt-oss-120b` (Groq). 10 real, already-published notification
@@ -123,8 +135,9 @@ dedicated `pipeline` job, and a frontend typecheck + test + build job.
 
 ## Frontend (RozgarBoard SPA)
 
-Since the frontend rewrite, `frontend/` is a plain Vite + React 19 SPA with no
-SSR (6 runtime dependencies; no router/query/state frameworks). Views are
+`frontend/` is a Vite + React 19 SPA (6 runtime dependencies; no
+router/query/state frameworks) that is pre-rendered to static HTML at build
+time for SEO — see `docs/ARCHITECTURE.md` §3. Views are
 top-level tabs (Latest Jobs / My Eligibility / My Roadmap / Photo & Signature); auth and account
 flows are modals. Both the feed and the eligibility verdicts come from the live
 backend; the vacancy/salary fields seen in the prototype were never stored on

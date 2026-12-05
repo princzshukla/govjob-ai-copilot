@@ -45,6 +45,27 @@ enable_docs = settings.ENVIRONMENT != "production"
 
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
+    # Confirm the database connection mode once, without logging credentials.
+    # Neon pooled endpoints ("-pooler." / :6543) automatically disable
+    # asyncpg prepared-statement caching; direct endpoints keep it enabled.
+    from app.core.database import DB_SSL_ENABLED, IS_POOLED_CONNECTION
+
+    logger.info(
+        "database connection: pooled=%s ssl=%s pool_pre_ping=%s",
+        IS_POOLED_CONNECTION,
+        DB_SSL_ENABLED,
+        settings.ENVIRONMENT != "test",
+    )
+    if (
+        settings.ENVIRONMENT == "production"
+        and "neon.tech" in settings.DATABASE_URL.lower()
+        and not IS_POOLED_CONNECTION
+    ):
+        logger.warning(
+            "Neon direct endpoint detected — use the '-pooler' host in "
+            "DATABASE_URL to avoid connection exhaustion under load"
+        )
+
     # Idempotent seed: insert any missing SEED_EXAMS rows at startup (never
     # overwrites). The API tests still call _ensure_seed_exams as a safety
     # net because ASGITransport does not run the lifespan hook.
