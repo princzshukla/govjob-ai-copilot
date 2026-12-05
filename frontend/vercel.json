@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/health",
+      "destination": "https://govjob-ai-copilot.onrender.com/health"
+    },
+    {
       "source": "/api/:path*",
       "destination": "https://govjob-ai-copilot.onrender.com/api/:path*"
     }

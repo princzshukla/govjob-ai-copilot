@@ -3,6 +3,7 @@ from datetime import datetime, timedelta, timezone
 from sqlalchemy import delete, func, select
 
 from app.api.v1.endpoints import candidate as candidate_endpoint
+from app.api.v1.endpoints import eligibility as eligibility_endpoint
 from app.api.v1.endpoints import notifications as notifications_endpoint
 from app.core.config import settings
 from app.core.database import AsyncSessionLocal
@@ -10,6 +11,7 @@ from app.models.adaptive import QuestionBank, QuizAttempt, TopicMastery
 from app.models.auth import User
 from app.models.telegram import TelegramLink, TelegramLinkCode
 from app.schemas.candidate import ParsedResumeProfile, ResumeParseResponse
+from app.services.llm_errors import LLMRateLimited
 
 PASSWORD = "correct-horse-battery"
 EMAIL_A = "a@example.com"
@@ -285,6 +287,40 @@ async def test_guest_upload_quota_is_three_per_day(client, monkeypatch):
         UPLOAD_URL, files={"file": ("resume.pdf", b"%PDF-1.4 fake", "application/pdf")}
     )
     assert blocked.status_code == 429
+
+
+async def test_resume_parse_groq_rate_limit_returns_clean_429(client, monkeypatch):
+    async def rate_limited(_text: str):
+        raise LLMRateLimited
+
+    monkeypatch.setattr(candidate_endpoint, "extract_raw_text_from_pdf", lambda _b: "resume")
+    monkeypatch.setattr(candidate_endpoint, "parse_resume_with_groq", rate_limited)
+
+    resp = await client.post(
+        UPLOAD_URL, files={"file": ("resume.pdf", b"%PDF-1.4 fake", "application/pdf")}
+    )
+
+    assert resp.status_code == 429
+    assert resp.headers["Retry-After"] == "30"
+    assert "try again in 30 seconds" in resp.json()["detail"]
+
+
+async def test_roadmap_groq_rate_limit_returns_clean_429(client, monkeypatch):
+    async def rate_limited(*_args, **_kwargs):
+        raise LLMRateLimited
+
+    monkeypatch.setattr(
+        eligibility_endpoint, "generate_study_roadmap_groq", rate_limited
+    )
+
+    await _register(client)
+    # target_weeks=4 keeps this out of the in-memory roadmap cache, so the
+    # (patched) generator is actually called.
+    resp = await client.post(f"{ROADMAP_URL}?target_weeks=4")
+
+    assert resp.status_code == 429, resp.text
+    assert resp.headers["Retry-After"] == "30"
+    assert "try again in 30 seconds" in resp.json()["detail"]
 
 
 async def test_eligibility_check_stays_open_to_guests(client):

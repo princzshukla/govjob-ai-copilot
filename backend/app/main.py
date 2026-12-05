@@ -10,6 +10,7 @@ from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from groq import RateLimitError as GroqRateLimitError
 from slowapi import _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 
@@ -22,6 +23,11 @@ from app.core.rate_limit import client_key, limiter
 from app.core.tasks import admit_link_check_loop, exam_deadline_expiry_loop, session_cleanup_loop
 from app.services.coverage_watchdog import coverage_watchdog_loop
 from app.services.jobs_watchdog import jobs_watchdog_loop
+from app.services.llm_errors import (
+    LLMRateLimited,
+    RATE_LIMITED_DETAIL,
+    RETRY_AFTER_SECONDS,
+)
 
 configure_logging()
 logger = logging.getLogger("app")
@@ -143,6 +149,24 @@ app = FastAPI(
 
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
+
+
+async def _llm_rate_limited_handler(_request: Request, _exc: Exception):
+    """Clean 429 + Retry-After when the LLM provider rate-limits a call.
+
+    Backstop for any AI endpoint that does not convert provider errors itself;
+    user-facing services raise ``LLMRateLimited`` (see services/llm_errors.py)
+    and endpoints may also map it explicitly. Never echoes upstream text.
+    """
+    return JSONResponse(
+        status_code=429,
+        content={"detail": RATE_LIMITED_DETAIL},
+        headers={"Retry-After": str(RETRY_AFTER_SECONDS)},
+    )
+
+
+app.add_exception_handler(LLMRateLimited, _llm_rate_limited_handler)
+app.add_exception_handler(GroqRateLimitError, _llm_rate_limited_handler)
 
 
 @app.middleware("http")

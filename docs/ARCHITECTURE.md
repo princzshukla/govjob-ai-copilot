@@ -56,7 +56,7 @@ and its in-process loops keep running on Render.
 | **Vercel** | Hosts the pre-rendered frontend and assets; rewrites `/api/*` to Render; canonical-host redirect. | `frontend/vercel.json`, `frontend/package.json` |
 | **Render** | Runs the API container, migrations, health check, and in-process background loops. | `render.yaml`, `Dockerfile`, `backend/app/main.py` |
 | **PostgreSQL** | Jobs, admit cards, users/sessions, profiles, roadmaps, analytics, pipeline state. | `backend/app/core/database.py`, `backend/app/models/*` |
-| **Redis** | Shared rate-limit storage. Production refuses `memory://`. | `backend/app/core/config.py`, `rate_limit.py` |
+| **Redis** | Shared rate-limit storage. Production refuses `memory://`. Keys are per-account or per-IP via `CF-Connecting-IP` (edge marker required). | `backend/app/core/config.py`, `rate_limit.py`, `api/v1/deps.py` |
 | **Groq / fallback LLM** | Extracts fields from notification PDFs; generates roadmaps and quiz content. | `notification_extractor.py`, `roadmap_generator.py` |
 | **Telegram** | Admin health alerts, publish digest, per-user job alerts, link-code webhook. | `notifier.py`, `api/v1/endpoints/notifications.py` |
 | **Google OAuth** | Optional sign-in; disabled unless all four credentials are set. | `api/v1/endpoints/google.py`, `config.py` |

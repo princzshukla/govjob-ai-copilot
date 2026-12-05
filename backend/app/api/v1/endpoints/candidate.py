@@ -19,6 +19,11 @@ from app.schemas.candidate import (
     ResumeParseResponse,
 )
 from app.schemas.exam import EligibilityCheckResponse
+from app.services.llm_errors import (
+    LLMRateLimited,
+    RATE_LIMITED_DETAIL,
+    RETRY_AFTER_SECONDS,
+)
 from app.services.matcher import evaluate_all_exams
 from app.services.parser import extract_raw_text_from_pdf, parse_resume_with_groq
 
@@ -26,7 +31,7 @@ logger = logging.getLogger(__name__)
 
 router = APIRouter(prefix="/candidate", tags=["Candidate"])
 
-MAX_RESUME_BYTES = 5 * 1024 * 1024  # 5 MB
+MAX_RESUME_BYTES = 3 * 1024 * 1024  # 3 MB — keeps a single upload's memory bounded on the 512 MB instance
 PDF_MAGIC = b"%PDF-"
 ALLOWED_CONTENT_TYPES = {"application/pdf", "application/octet-stream"}
 
@@ -66,7 +71,7 @@ async def upload_and_parse_resume(
     if len(pdf_bytes) > MAX_RESUME_BYTES:
         raise HTTPException(
             status_code=status.HTTP_413_CONTENT_TOO_LARGE,
-            detail="Resume file must be 5 MB or smaller.",
+            detail="Resume file must be 3 MB or smaller.",
         )
 
     # Content-Type is client supplied; the PDF signature is not.
@@ -93,6 +98,12 @@ async def upload_and_parse_resume(
 
     try:
         return await parse_resume_with_groq(raw_text)
+    except LLMRateLimited:
+        raise HTTPException(
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail=RATE_LIMITED_DETAIL,
+            headers={"Retry-After": str(RETRY_AFTER_SECONDS)},
+        )
     except HTTPException:
         raise
     except Exception:

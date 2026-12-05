@@ -19,6 +19,7 @@ import {
   type NormalizedProfile,
 } from "../../lib/profile";
 import { safeUrl } from "../../lib/safeUrl";
+import { warmBackend } from "../../lib/warmBackend";
 import type {
   CandidateProfile,
   EligibilityCheckResponse,
@@ -177,6 +178,12 @@ export function EligibilityPage({
   const [savedId, setSavedId] = useState<string | null>(null);
   const [showMore, setShowMore] = useState(false);
 
+  // Wake the free-tier backend now, while the user picks their PDF / fills
+  // the form, instead of after they click Parse.
+  useEffect(() => {
+    void warmBackend();
+  }, []);
+
   const update = (field: keyof CandidateProfile, value: unknown) =>
     setProfile((p) => {
       const next = { ...p, [field]: value };
@@ -188,8 +195,8 @@ export function EligibilityPage({
     const file = e.target.files?.[0];
     if (!file) return;
     setResumeMsg(null);
-    if (file.size > 5 * 1024 * 1024) {
-      setResumeMsg("PDF must be under 5 MB.");
+    if (file.size > 3 * 1024 * 1024) {
+      setResumeMsg("PDF must be 3 MB or smaller.");
       e.target.value = "";
       return;
     }
@@ -603,6 +610,8 @@ export function RoadmapPage() {
   }, []);
 
   useEffect(() => {
+    // Wake the free-tier backend on mount; generation may need it seconds later.
+    void warmBackend();
     void loadJobs();
   }, [loadJobs]);
 

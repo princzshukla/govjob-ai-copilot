@@ -1,12 +1,12 @@
 from datetime import datetime, timezone
 
 from fastapi import Depends, HTTPException, Request, status
-from slowapi.util import get_remote_address
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import settings
 from app.core.database import get_db
+from app.core.rate_limit import client_key
 from app.core.security import hash_session_token
 from app.models.auth import Session, User
 
@@ -75,8 +75,12 @@ def user_or_ip_key(request: Request) -> str:
 
     current_user/optional_current_user run as dependencies before the endpoint
     (and therefore before slowapi's check), so state.user_id is already set.
+    The IP fallback goes through ``client_key`` (Cloudflare's
+    ``CF-Connecting-IP`` / Vercel's forwarded-for when an edge marker is
+    present) rather than the raw connection address, which behind
+    Cloudflare -> Vercel -> Render is a proxy hop shared/rotated per request.
     """
     user_id = getattr(request.state, "user_id", None)
     if user_id is not None:
         return f"user:{user_id}"
-    return f"ip:{get_remote_address(request)}"
+    return f"ip:{client_key(request)}"

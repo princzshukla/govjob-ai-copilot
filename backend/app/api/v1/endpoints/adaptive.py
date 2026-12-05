@@ -24,6 +24,11 @@ from app.schemas.adaptive import (
     TopicMasteryItem,
     UserMasteryResponse,
 )
+from app.services.llm_errors import (
+    LLMRateLimited,
+    RATE_LIMITED_DETAIL,
+    RETRY_AFTER_SECONDS,
+)
 from app.services.quiz_service import QuizGenerationError, get_or_generate_quiz
 from app.services.sathi_verifier import (
     update_question_telemetry,
@@ -57,6 +62,12 @@ async def get_quiz(
             subject=subject,
             topic=topic,
             count=count,
+        )
+    except LLMRateLimited:
+        raise HTTPException(
+            status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+            detail=RATE_LIMITED_DETAIL,
+            headers={"Retry-After": str(RETRY_AFTER_SECONDS)},
         )
     except QuizGenerationError as exc:
         # Never leak model output/upstream text; short generic 502 instead of 500.

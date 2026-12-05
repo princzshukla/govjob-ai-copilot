@@ -26,6 +26,11 @@ from app.schemas.exam import (
     EligibilityReportResponse,
 )
 from app.schemas.roadmap import StudyRoadmapResponse
+from app.services.llm_errors import (
+    LLMRateLimited,
+    RATE_LIMITED_DETAIL,
+    RETRY_AFTER_SECONDS,
+)
 from app.services.matcher import evaluate_all_exams
 from app.services.roadmap_generator import generate_study_roadmap_groq
 from app.services.roadmap_store import upsert_saved_roadmap
@@ -228,11 +233,25 @@ async def create_exam_roadmap(
 
         topics = list(exam_obj.topics or DEFAULT_TOPICS)
 
-        roadmap = await generate_study_roadmap_groq(
-            exam_title=exam_obj.title,
-            syllabus_topics=topics,
-            target_weeks=target_weeks
-        )
+        try:
+            roadmap = await generate_study_roadmap_groq(
+                exam_title=exam_obj.title,
+                syllabus_topics=topics,
+                target_weeks=target_weeks
+            )
+        except LLMRateLimited:
+            raise HTTPException(
+                status_code=429,
+                detail=RATE_LIMITED_DETAIL,
+                headers={"Retry-After": str(RETRY_AFTER_SECONDS)},
+            )
+        except ValueError:
+            # Unreadable model output (already logged in the generator).
+            # Surface a clean 502, not a 500 with a traceback.
+            raise HTTPException(
+                status_code=502,
+                detail="Could not generate the roadmap right now. Please try again.",
+            )
         ROADMAP_CACHE[cache_key] = roadmap
         if len(ROADMAP_CACHE) > ROADMAP_CACHE_MAX:
             ROADMAP_CACHE.popitem(last=False)

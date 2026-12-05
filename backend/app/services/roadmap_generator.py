@@ -5,6 +5,7 @@ from groq import AsyncGroq
 
 from app.core.config import settings
 from app.schemas.roadmap import StudyRoadmapResponse
+from app.services.llm_errors import LLMRateLimited, is_rate_limit_error
 
 logger = logging.getLogger(__name__)
 
@@ -35,15 +36,20 @@ async def generate_study_roadmap_groq(
     - Output ONLY JSON.
     """
 
-    chat_completion = await client.chat.completions.create(
-        messages=[
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": f"Generate a {target_weeks}-week roadmap for {exam_title}."}
-        ],
-        model=settings.GROQ_MODEL,
-        temperature=0.2,
-        response_format={"type": "json_object"}
-    )
+    try:
+        chat_completion = await client.chat.completions.create(
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": f"Generate a {target_weeks}-week roadmap for {exam_title}."}
+            ],
+            model=settings.GROQ_MODEL,
+            temperature=0.2,
+            response_format={"type": "json_object"}
+        )
+    except Exception as exc:
+        if is_rate_limit_error(exc):
+            raise LLMRateLimited from exc
+        raise
 
     raw_content = chat_completion.choices[0].message.content or "{}"
 

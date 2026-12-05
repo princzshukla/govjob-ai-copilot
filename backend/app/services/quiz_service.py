@@ -24,6 +24,7 @@ from app.core.config import settings
 from app.core.exam_patterns import ExamPattern, get_exam_pattern
 from app.models.adaptive import QuestionBank
 from app.schemas.adaptive import QuestionItem
+from app.services.llm_errors import LLMRateLimited, is_rate_limit_error
 from app.services.sathi_verifier import (
     is_current_affairs_expired,
     verify_question_candidate,
@@ -462,7 +463,9 @@ Each object MUST have:
             response_format={"type": "json_object"},
             temperature=0.2,
         )
-    except Exception:
+    except Exception as exc:
+        if is_rate_limit_error(exc):
+            raise LLMRateLimited from exc
         # Never leak upstream bodies to the client; log for operators only.
         logger.exception("Groq request failed for model=%s", model)
         raise QuizGenerationError("The question generator is unavailable right now.")

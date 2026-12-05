@@ -11,6 +11,7 @@ from app.schemas.candidate import (
     MissingFieldPrompt,
     ResumeParseResponse
 )
+from app.services.llm_errors import LLMRateLimited, is_rate_limit_error
 
 logger = logging.getLogger(__name__)
 
@@ -68,9 +69,25 @@ REQUIRED_GOV_FIELDS = {
     }
 }
 
+# The parser prompt only ever reads the first 5,000 characters, so cap the
+# extracted text far below what a compressed-but-page-heavy 3 MB PDF could
+# expand to. Bounds memory on the 512 MB Render instance.
+MAX_RESUME_TEXT_CHARS = 200_000
+
+
 def extract_raw_text_from_pdf(pdf_bytes: bytes) -> str:
+    chunks: list[str] = []
+    remaining = MAX_RESUME_TEXT_CHARS
     with pymupdf.open(stream=pdf_bytes, filetype="pdf") as doc:
-        return "\n".join([page.get_text() for page in doc])
+        for page in doc:
+            text = page.get_text()
+            if len(text) > remaining:
+                text = text[:remaining]
+            chunks.append(text)
+            remaining -= len(text)
+            if remaining <= 0:
+                break
+    return "\n".join(chunks)
 
 def inspect_missing_gov_fields(profile: ParsedResumeProfile) -> list[MissingFieldPrompt]:
     missing: list[MissingFieldPrompt] = []
@@ -103,15 +120,20 @@ async def parse_resume_with_groq(raw_text: str) -> ResumeParseResponse:
     4. Return ONLY valid JSON.
     """
 
-    chat_completion = await client.chat.completions.create(
-        messages=[
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": f"Resume Text:\n{raw_text[:5000]}"}
-        ],
-        model=settings.GROQ_MODEL,
-        temperature=0.0,
-        response_format={"type": "json_object"}
-    )
+    try:
+        chat_completion = await client.chat.completions.create(
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": f"Resume Text:\n{raw_text[:5000]}"}
+            ],
+            model=settings.GROQ_MODEL,
+            temperature=0.0,
+            response_format={"type": "json_object"}
+        )
+    except Exception as exc:
+        if is_rate_limit_error(exc):
+            raise LLMRateLimited from exc
+        raise
 
     parsed_dict = json.loads(chat_completion.choices[0].message.content or "{}")
 
