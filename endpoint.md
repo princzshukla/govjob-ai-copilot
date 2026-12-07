@@ -90,6 +90,15 @@ Read-only list of currently useful admit cards / exam-city intimations — delib
 |---|---|---|---|---|
 | GET | `/api/v1/admit-cards` | public | Lists active admit cards useful *now*: `is_active` + (`exam_date >= today (IST)` or no exam date published) + released within 60 days. Each row is all `admit_cards` columns plus computed `exam_state` (`upcoming` / `over` / `unknown`), ordered by `notification_date` desc then `exam_date` asc. `admit_url` is the board's own official link — a PDF (notice PDF), official notice page, or candidate-login portal — controlled by `link_kind` (`notice_pdf` / `notice_page` / `candidate_portal`), never a third party. Link liveness is sweep-checked weekly in-process (`check_admit_cards_links` in `core/tasks.py`): 404/410 → `is_active=False` + admin Telegram alert; 2xx → `last_checked_at` refreshed; portal blocks never hide a card. | `getAdmitCards` — `Rozgar.tsx` ("Admit Cards" tab; renders `AdmitCardCard`) |
 
+## 6a. Lifecycle notices (results & answer keys) — `/api/v1/lifecycle-notices` (`endpoints/lifecycle.py`, tag `Lifecycle Notices`)
+
+Post-application stage notices in one table keyed by `kind` (`result` | `answer_key`), deliberately separate from admit cards (results stay searched ~180 days). `exam_id` optionally links to the parent `exam_notifications` row for the job-page journey timeline. Seed path mirrors admit cards (`app/core/lifecycle_notices.py` + `approved_lifecycle_notices.json` overlay; base seed ships empty — rows only from verified board notices).
+
+| Method | Path | Auth | Serves / does | Frontend caller |
+|---|---|---|---|---|
+| GET | `/api/v1/lifecycle-notices` | public | `?kind=result\|answer_key`, `?exam_id=…`, `?status=open\|all` (default open: active + announced within 180 days, newest first). Output sanitizes `official_url`/`source_url` to absolute http(s) only. | Results/Answer Keys tabs, job-page journey timeline |
+| GET | `/api/v1/lifecycle-notices/{key}` | public | One notice by public URL key (either kind). | `/results/:key`, `/answer-keys/:key` detail pages |
+
 ## 6b. Adaptive preparation ("Sathi AI") — `/api/v1/adaptive` (`endpoints/adaptive.py`, tag `Sathi AI`)
 
 Question bank + adaptive quizzes + mastery tracking. No frontend UI since the SPA swap

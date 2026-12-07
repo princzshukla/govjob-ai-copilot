@@ -32,6 +32,16 @@ const PAGES: Record<string, Partial<PageMeta>> = {
     description:
       "Government exam admit cards and exam-city intimations with official download links, checked regularly against the boards.",
   },
+  "/results": {
+    title: "Sarkari Result 2026 — Latest Exam Results & Scorecards",
+    description:
+      "Latest government exam results, scorecards and merit lists with official links straight from the boards. Updated as results are declared.",
+  },
+  "/answer-keys": {
+    title: "Answer Key 2026 — Latest Exam Answer Keys & Objection Dates",
+    description:
+      "Official answer keys for government exams with objection last dates and direct board links, updated as boards publish them.",
+  },
   "/eligibility": {
     title: "Government Job Eligibility Checker — Free, No Signup",
     description:

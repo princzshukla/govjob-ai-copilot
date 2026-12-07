@@ -96,6 +96,9 @@ export function Footer() {
         >
           {[
             ["Sarkari Result 2026", "/sarkari-result"],
+            ["Results", "/results"],
+            ["Answer Keys", "/answer-keys"],
+            ["Admit Cards", "/admit-cards"],
             ["Sarkari Naukri (हिंदी)", "/sarkari-naukri"],
             ["Bihar Govt Jobs", "/bihar-govt-jobs"],
             ["UP Govt Jobs", "/uttar-pradesh-govt-jobs"],

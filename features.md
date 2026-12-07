@@ -22,6 +22,14 @@ notification pipeline.
 - Link liveness checks (404/410 links are hidden and the admin is alerted).
 - SEO-prerendered admit-card detail pages.
 
+### 2b. Results & Answer Keys
+- Declared results, scorecards and merit lists with official board links
+  (180-day listing window; older cycles stay reachable per exam page).
+- Official answer keys with objection last dates where boards publish them.
+- Every exam page shows an **Exam journey** timeline
+  (Application → Admit Card → Answer Key → Result) that fills in as each
+  stage is announced — unverified stages say so rather than guessing dates.
+
 ### 3. Eligibility Checker
 - Checks a candidate profile against age, qualification, stream, domicile and
   reservation/relaxation rules from the official notifications.

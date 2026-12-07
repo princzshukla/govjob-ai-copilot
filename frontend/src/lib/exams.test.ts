@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { daysUntil, toFeedExam, toOpenFeedExams } from "./exams";
-import type { ExamNotification } from "../types";
+import { daysUntil, toFeedExam, toOpenFeedExams, toOpenLifecycleNotices } from "./exams";
+import type { ExamNotification, LifecycleNotice } from "../types";
 
 function futureISO(days: number): string {
   const d = new Date();
@@ -81,6 +81,46 @@ describe("toOpenFeedExams", () => {
       row({ id: "live", application_deadline: futureISO(5), window_state: "open" }),
     ]);
     expect(feed.map((e) => e.id)).toEqual(["live"]);
+  });
+});
+
+describe("toOpenLifecycleNotices", () => {
+  const notice = (over: Partial<LifecycleNotice>): LifecycleNotice => ({
+    id: "n1",
+    kind: "result",
+    exam_id: null,
+    title: "Test Result 2026",
+    organizing_body: "Test Board",
+    exam_name: null,
+    stage_label: null,
+    notification_date: futureISO(2),
+    event_date: null,
+    official_url: "https://example.gov.in/result",
+    source_url: "https://example.gov.in",
+    last_checked_at: "2026-12-01",
+    is_active: true,
+    ...over,
+  });
+
+  it("keeps only active notices of the requested kind, newest first", () => {
+    const list = toOpenLifecycleNotices(
+      [
+        notice({ id: "old", notification_date: futureISO(-30) }),
+        notice({ id: "key", kind: "answer_key", notification_date: futureISO(0) }),
+        notice({ id: "new", notification_date: futureISO(-1) }),
+        notice({ id: "inactive", is_active: false, notification_date: futureISO(0) }),
+        notice({ id: "expired", notification_date: futureISO(-400) }),
+        notice({ id: "undated", notification_date: null }),
+      ],
+      "result",
+    );
+    expect(list.map((n) => n.id)).toEqual(["new", "old", "undated"]);
+  });
+
+  it("maps announcement recency for the card label", () => {
+    const [n] = toOpenLifecycleNotices([notice({ notification_date: futureISO(0) })], "result");
+    expect(n.announcedDaysAgo).toBe(0);
+    expect(n.isNew).toBe(true);
   });
 });
 

@@ -9,15 +9,25 @@ import {
 } from "react";
 import { useNavigate } from "react-router-dom";
 import {
+  Award,
   Briefcase,
   FileText,
+  KeyRound,
   ClipboardCheck,
   Map as MapIcon,
   Image as ImageIcon,
   Search as SearchIcon,
 } from "lucide-react";
-import { toOpenFeedExams, toFeedAdmitCard, type FeedExam, type FeedAdmitCard } from "../../lib/exams";
-import { getExams, getAdmitCards } from "../../lib/api";
+import {
+  toOpenFeedExams,
+  toFeedAdmitCard,
+  toFeedLifecycleNotice,
+  toOpenLifecycleNotices,
+  type FeedExam,
+  type FeedAdmitCard,
+  type FeedLifecycleNotice,
+} from "../../lib/exams";
+import { getExams, getAdmitCards, getLifecycleNotices } from "../../lib/api";
 import { safeUrl } from "../../lib/safeUrl";
 import { loadEligibilityResult, saveEligibilityResult } from "../../lib/draft";
 import { useAuth } from "../../lib/auth";
@@ -27,6 +37,7 @@ import { getPrerenderData } from "../../lib/prerender-data";
 import { ADS_ENABLED, AD_FREQUENCY, SPONSORED_JOBS, type AdLayout } from "../../lib/ads";
 import { JobCard, SponsoredJobCard } from "../../components/rozgar/JobCard";
 import { AdmitCardCard } from "../../components/rozgar/AdmitCard";
+import { LifecycleNoticeCard } from "../../components/rozgar/LifecycleCard";
 import { AdSlot } from "../../components/rozgar/AdSlot";
 import { Footer } from "../../components/rozgar/Footer";
 
@@ -46,6 +57,8 @@ const ChunkFallback = () => (
 const NAV = [
   { label: "Latest Jobs", param: "jobs" },
   { label: "Admit Cards", param: "admit" },
+  { label: "Results", param: "results" },
+  { label: "Answer Keys", param: "answer-keys" },
   { label: "My Eligibility", param: "eligibility" },
   { label: "My Roadmap", param: "roadmap" },
   { label: "Photo & Signature", param: "documents" },
@@ -54,9 +67,11 @@ const NAV = [
 const BOTTOM_NAV = [
   { label: "Latest Jobs", short: "Jobs", icon: Briefcase, param: "jobs" },
   { label: "Admit Cards", short: "Admits", icon: FileText, param: "admit" },
-  { label: "My Eligibility", short: "Eligibility", icon: ClipboardCheck, param: "eligibility" },
+  { label: "Results", short: "Results", icon: Award, param: "results" },
+  { label: "Answer Keys", short: "Keys", icon: KeyRound, param: "answer-keys" },
+  { label: "My Eligibility", short: "Check", icon: ClipboardCheck, param: "eligibility" },
   { label: "My Roadmap", short: "Roadmap", icon: MapIcon, param: "roadmap" },
-  { label: "Photo & Signature", short: "Documents", icon: ImageIcon, param: "documents" },
+  { label: "Photo & Signature", short: "Docs", icon: ImageIcon, param: "documents" },
 ] as const;
 
 type Chip = "all" | "closing" | "graduate" | "12th" | "10th";
@@ -212,11 +227,15 @@ function MainNav({
   onSelect,
   jobCount,
   admitCount,
+  resultCount,
+  answerKeyCount,
 }: {
   active: Tab;
   onSelect: (l: Tab) => void;
   jobCount: number | null;
   admitCount: number | null;
+  resultCount?: number | null;
+  answerKeyCount?: number | null;
 }) {
   const trackRef = useRef<HTMLDivElement | null>(null);
   const [indicator, setIndicator] = useState<{ left: number; width: number } | null>(null);
@@ -224,7 +243,7 @@ function MainNav({
   useLayoutEffect(() => {
     const el = trackRef.current?.querySelector<HTMLElement>('[data-active="true"]');
     setIndicator(el ? { left: el.offsetLeft, width: el.offsetWidth } : null);
-  }, [active, jobCount, admitCount]);
+  }, [active, jobCount, admitCount, resultCount, answerKeyCount]);
 
   return (
     <nav className="hidden border-t border-line bg-paper md:block" aria-label="Primary">
@@ -235,7 +254,15 @@ function MainNav({
         {NAV.map((item) => {
           const on = active === item.label;
           const count =
-            item.label === "Latest Jobs" ? jobCount : item.label === "Admit Cards" ? admitCount : null;
+            item.label === "Latest Jobs"
+              ? jobCount
+              : item.label === "Admit Cards"
+                ? admitCount
+                : item.label === "Results"
+                  ? (resultCount ?? null)
+                  : item.label === "Answer Keys"
+                    ? (answerKeyCount ?? null)
+                    : null;
           return (
             <button
               key={item.label}
@@ -283,7 +310,7 @@ function BottomNav({
       className="fixed inset-x-0 bottom-0 z-40 border-t-2 border-ink bg-paper/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
       aria-label="Mobile navigation"
     >
-      <div className="mx-auto grid max-w-[520px] grid-cols-5">
+      <div className="mx-auto grid max-w-[560px] grid-cols-7">
         {BOTTOM_NAV.map((item) => {
           const on = active === item.label;
           const Icon = item.icon;
@@ -520,6 +547,69 @@ function MobileClosingSoon({ exams, loading }: { exams: FeedExam[]; loading: boo
 
 /* ------------------------------------------------------------------ */
 
+/** Results / Answer Keys tab body — mirrors the Admit Cards section. */
+function LifecycleTabSection({
+  heading,
+  intro,
+  notices,
+  loading,
+  error,
+  onRetry,
+  emptyTitle,
+  emptyText,
+}: {
+  heading: string;
+  intro: string;
+  notices: FeedLifecycleNotice[];
+  loading: boolean;
+  error: string | null;
+  onRetry: () => void;
+  emptyTitle: string;
+  emptyText: string;
+}) {
+  return (
+    <div className="mx-auto max-w-[1280px] px-4 py-6 sm:px-5">
+      <div className="mb-4 flex flex-wrap items-baseline justify-between gap-3">
+        <h1 className="flex items-baseline gap-2 text-[22px] font-extrabold tracking-tight text-ink">
+          {heading}
+          {!loading && (
+            <span className="rounded-full bg-ink px-2 py-0.5 font-mono text-[12px] font-bold tabular-nums text-white">
+              {notices.length}
+            </span>
+          )}
+        </h1>
+        <p className="text-[12px] font-semibold tracking-wide text-ink/55 uppercase">
+          Official links only
+        </p>
+      </div>
+      <p className="mb-4 max-w-2xl text-[13.5px] leading-relaxed text-ink/60">{intro}</p>
+      <div className="space-y-2.5">
+        {loading ? (
+          <LoadingSkeleton />
+        ) : error ? (
+          <div className="rounded-lg border border-line bg-[#fbfaf7] px-5 py-14 text-center">
+            <p className="text-[17px] font-bold text-ink">Couldn't load notices</p>
+            <p className="mt-1 text-[14px] text-ink/60">{error}</p>
+            <button
+              onClick={onRetry}
+              className="mt-4 h-11 rounded-lg bg-ink px-4 text-[13.5px] font-bold text-white hover:bg-saffron"
+            >
+              Try again
+            </button>
+          </div>
+        ) : notices.length === 0 ? (
+          <div className="rounded-lg border border-line bg-[#fbfaf7] px-5 py-14 text-center">
+            <p className="text-[17px] font-bold text-ink">{emptyTitle}</p>
+            <p className="mx-auto mt-1 max-w-md text-[14px] text-ink/60">{emptyText}</p>
+          </div>
+        ) : (
+          notices.map((n) => <LifecycleNoticeCard key={n.id} notice={n} />)
+        )}
+      </div>
+    </div>
+  );
+}
+
 export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
   const navigate = useNavigate();
   const active = tab;
@@ -541,6 +631,16 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
       : null;
   });
   const [admitError, setAdmitError] = useState<string | null>(null);
+
+  const [resultNotices, setResultNotices] = useState<FeedLifecycleNotice[] | null>(() => {
+    const data = getPrerenderData();
+    return data?.lifecycleNotices ? toOpenLifecycleNotices(data.lifecycleNotices, "result") : null;
+  });
+  const [answerKeyNotices, setAnswerKeyNotices] = useState<FeedLifecycleNotice[] | null>(() => {
+    const data = getPrerenderData();
+    return data?.lifecycleNotices ? toOpenLifecycleNotices(data.lifecycleNotices, "answer_key") : null;
+  });
+  const [lifecycleError, setLifecycleError] = useState<string | null>(null);
 
   const [eligibility, setEligibility] = useState<EligibilityCheckResponse | null>(null);
   const setAndCacheEligibility = (r: EligibilityCheckResponse | null) => {
@@ -597,6 +697,52 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
       cancelled = true;
     };
   }, [retryCount]);
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      setLifecycleError(null);
+      const [resultsRes, keysRes] = await Promise.allSettled([
+        getLifecycleNotices("result"),
+        getLifecycleNotices("answer_key"),
+      ]);
+      if (cancelled) return;
+      if (resultsRes.status === "fulfilled") {
+        setResultNotices(resultsRes.value.notices.map(toFeedLifecycleNotice));
+      }
+      if (keysRes.status === "fulfilled") {
+        setAnswerKeyNotices(keysRes.value.notices.map(toFeedLifecycleNotice));
+      }
+      if (resultsRes.status === "rejected" && keysRes.status === "rejected") {
+        setLifecycleError("Could not load the latest notices.");
+        if (!getPrerenderData()?.lifecycleNotices) {
+          setResultNotices(null);
+          setAnswerKeyNotices(null);
+        }
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [retryCount]);
+
+  const filteredResultNotices = useMemo(() => {
+    if (!resultNotices) return [];
+    if (!query.trim()) return resultNotices;
+    const q = query.toLowerCase();
+    return resultNotices.filter((n) =>
+      `${n.title} ${n.department} ${n.examName ?? ""}`.toLowerCase().includes(q),
+    );
+  }, [resultNotices, query]);
+
+  const filteredAnswerKeyNotices = useMemo(() => {
+    if (!answerKeyNotices) return [];
+    if (!query.trim()) return answerKeyNotices;
+    const q = query.toLowerCase();
+    return answerKeyNotices.filter((n) =>
+      `${n.title} ${n.department} ${n.examName ?? ""}`.toLowerCase().includes(q),
+    );
+  }, [answerKeyNotices, query]);
 
   const filteredAdmitCards = useMemo(() => {
     if (!admitCards) return [];
@@ -707,7 +853,14 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
           onAccount={openAccount}
         />
         <div className={scrolled && !forceExpanded ? "hidden md:block" : ""}>
-          <MainNav active={active} onSelect={goTab} jobCount={exams?.length ?? null} admitCount={admitCards?.length ?? null} />
+          <MainNav
+            active={active}
+            onSelect={goTab}
+            jobCount={exams?.length ?? null}
+            admitCount={admitCards?.length ?? null}
+            resultCount={resultNotices?.length ?? null}
+            answerKeyCount={answerKeyNotices?.length ?? null}
+          />
         </div>
       </div>
 
@@ -895,6 +1048,32 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
               )}
             </div>
           </div>
+        )}
+
+        {active === "Results" && (
+          <LifecycleTabSection
+            heading="Results"
+            intro="Declared results, scorecards and merit lists from the boards — every link opens the board's own result page or candidate login. Results stay listed here for 180 days after declaration; older cycles remain reachable from each exam's page."
+            notices={filteredResultNotices}
+            loading={resultNotices === null && !lifecycleError}
+            error={resultNotices === null ? lifecycleError : null}
+            onRetry={() => setRetryCount((c) => c + 1)}
+            emptyTitle="No new results on file right now"
+            emptyText="When a board declares a result, its official link appears here. Join Telegram alerts and you will be told the moment a result for an exam you follow is out."
+          />
+        )}
+
+        {active === "Answer Keys" && (
+          <LifecycleTabSection
+            heading="Answer Keys"
+            intro="Official answer keys published by the boards after each exam — use them to estimate your score and, wherever the board allows objections, note the objection last date shown on the notice."
+            notices={filteredAnswerKeyNotices}
+            loading={answerKeyNotices === null && !lifecycleError}
+            error={answerKeyNotices === null ? lifecycleError : null}
+            onRetry={() => setRetryCount((c) => c + 1)}
+            emptyTitle="No new answer keys on file right now"
+            emptyText="Boards usually release the provisional answer key within a few days of the exam. When one is published, its official link appears here."
+          />
         )}
 
         {active === "My Eligibility" && (

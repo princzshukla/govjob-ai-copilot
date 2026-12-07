@@ -5,15 +5,17 @@
  * reads the same object, so React hydrates matching markup instead of
  * rendering an empty loading state and patching it afterwards.
  */
-import type { ExamNotification, AdmitCard } from "../types";
+import type { ExamNotification, AdmitCard, LifecycleNotice } from "../types";
 
 export interface PrerenderData {
   path?: string;
   exams?: ExamNotification[];
   admitCards?: AdmitCard[];
+  lifecycleNotices?: LifecycleNotice[];
   /** Present on detail pages so the HTML stays small. */
   exam?: ExamNotification;
   admitCard?: AdmitCard;
+  lifecycleNotice?: LifecycleNotice;
 }
 
 declare global {

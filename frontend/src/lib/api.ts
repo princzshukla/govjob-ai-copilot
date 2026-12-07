@@ -10,6 +10,10 @@ import type {
   ClaimDraftResponse,
   EligibilityCheckResponse,
   AdmitCardsListResponse,
+  AdmitCard,
+  LifecycleNotice,
+  LifecycleNoticesListResponse,
+  ExamNotification,
   ExamsListResponse,
   ParseResumeResult,
   RoadmapProgress,
@@ -300,6 +304,33 @@ export function getAllExams(): Promise<ExamsListResponse> {
 
 export function getAdmitCards(): Promise<AdmitCardsListResponse> {
   return callApi<AdmitCardsListResponse>("/admit-cards");
+}
+
+/** One admit card by its public URL key (detail-page fallback). */
+export function getAdmitCardByKey(key: string): Promise<AdmitCard> {
+  return callApi<AdmitCard>(`/admit-cards/${encodeURIComponent(key)}`);
+}
+
+/** One exam by its public URL key (detail-page fallback when not prerendered). */
+export function getExamByKey(key: string): Promise<ExamNotification> {
+  return callApi<ExamNotification>(`/eligibility/exams/${encodeURIComponent(key)}`);
+}
+
+/** One lifecycle notice by its public URL key (detail-page fallback). */
+export function getLifecycleNoticeByKey(key: string): Promise<LifecycleNotice> {
+  return callApi<LifecycleNotice>(`/lifecycle-notices/${encodeURIComponent(key)}`);
+}
+
+/** Open lifecycle notices (results / answer keys), newest first. */
+export function getLifecycleNotices(
+  kind?: "result" | "answer_key",
+  examId?: string,
+): Promise<LifecycleNoticesListResponse> {
+  const params = new URLSearchParams();
+  if (kind) params.set("kind", kind);
+  if (examId) params.set("exam_id", examId);
+  const qs = params.toString();
+  return callApi<LifecycleNoticesListResponse>(`/lifecycle-notices${qs ? `?${qs}` : ""}`);
 }
 
 /* ---------------- analytics ---------------- */

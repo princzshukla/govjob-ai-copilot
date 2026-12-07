@@ -16,7 +16,8 @@ from slowapi.errors import RateLimitExceeded
 
 from app.api.v1.endpoints import (adaptive, admit_cards, admin, analytics, auth, candidate,
                                   discovery, eligibility, google, job_discoveries,
-                                  jobs_watchdog_api, notifications, user_data, users)
+                                  jobs_watchdog_api, lifecycle, notifications, user_data,
+                                  users)
 from app.core.config import settings
 from app.core.logging_config import configure_logging
 from app.core.rate_limit import client_key, limiter
@@ -80,6 +81,7 @@ async def lifespan(_app: FastAPI):
 
         from app.core.admit_cards import upsert_admit_cards
         from app.core.database import AsyncSessionLocal
+        from app.core.lifecycle_notices import upsert_lifecycle_notices
         from app.core.seed import restore_inactive_seeded_jobs, upsert_seed_exams
 
         async with AsyncSessionLocal() as db:
@@ -94,8 +96,17 @@ async def lifespan(_app: FastAPI):
             inserted_cards = await upsert_admit_cards(db)
         if inserted_cards:
             logger.info("seeded %d admit cards (idempotent upsert)", inserted_cards)
+        async with AsyncSessionLocal() as db:
+            inserted_notices = await upsert_lifecycle_notices(db)
+        if inserted_notices:
+            logger.info("seeded %d lifecycle notices (idempotent upsert)", inserted_notices)
     except Exception as e:
-        if "admit_cards" in str(e):
+        if "lifecycle_notices" in str(e):
+            logger.error(
+                "startup seed failed: lifecycle_notices table missing — "
+                "run `alembic upgrade head` (migration a3c8f1d27b4e)"
+            )
+        elif "admit_cards" in str(e):
             logger.error(
                 "startup seed failed: admit_cards table missing — "
                 "run `alembic upgrade head` (migration a1c3d5e7f901)"
@@ -258,6 +269,7 @@ app.include_router(user_data.router, prefix="/api/v1")
 app.include_router(admin.router, prefix="/api/v1")
 app.include_router(adaptive.router, prefix="/api/v1/adaptive", tags=["Adaptive Preparation"])
 app.include_router(admit_cards.router, prefix="/api/v1")
+app.include_router(lifecycle.router, prefix="/api/v1")
 app.include_router(discovery.router, prefix="/api/v1")
 app.include_router(job_discoveries.router, prefix="/api/v1")
 app.include_router(jobs_watchdog_api.router, prefix="/api/v1")

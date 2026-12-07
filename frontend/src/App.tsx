@@ -14,7 +14,7 @@ import { PhoneSetupModal } from "./components/rozgar/PhoneSetupModal";
 import { ToastHost } from "./components/rozgar/Toast";
 import { PrivacyPage } from "./components/rozgar/PrivacyPage";
 import { NotFound } from "./components/rozgar/NotFound";
-import { AdmitCardPage, JobPage } from "./pages/DetailPages";
+import { AdmitCardPage, JobPage, LifecycleDetailPage } from "./pages/DetailPages";
 
 /** `/?tab=admit` and friends forward to the real path, without a reload. */
 function HomeRoute() {
@@ -36,6 +36,10 @@ export function AppRoutes() {
       {/* The archived Closed Jobs view was retired; forward old links home. */}
       <Route path="/closed-jobs" element={<Navigate to="/" replace />} />
       <Route path="/admit-cards/:key" element={<AdmitCardPage />} />
+      <Route path="/results" element={<TabRoute tab="Results" />} />
+      <Route path="/results/:key" element={<LifecycleDetailPage />} />
+      <Route path="/answer-keys" element={<TabRoute tab="Answer Keys" />} />
+      <Route path="/answer-keys/:key" element={<LifecycleDetailPage />} />
       <Route path="/jobs/:key" element={<JobPage />} />
       <Route path="/eligibility" element={<TabRoute tab="My Eligibility" />} />
       <Route path="/roadmap" element={<TabRoute tab="My Roadmap" />} />

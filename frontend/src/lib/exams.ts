@@ -162,6 +162,76 @@ export interface FeedAdmitCard {
   isNew: boolean;
 }
 
+/* ---------- lifecycle notices (results & answer keys) ---------- */
+
+/** Mirror of the backend open-listing window (lifecycle.py OPEN_WINDOW_DAYS). */
+export const LIFECYCLE_OPEN_WINDOW_DAYS = 180;
+
+export interface FeedLifecycleNotice {
+  id: string;
+  kind: "result" | "answer_key";
+  examId: string | null;
+  title: string;
+  department: string;
+  examName: string | null;
+  stageLabel: string | null;
+  notificationISO: string | null;
+  eventDateISO: string | null;
+  officialUrl: string | null;
+  sourceUrl: string | null;
+  lastChecked: string | null;
+  linkKind: "notice_pdf" | "notice_page" | "candidate_portal" | null;
+  /** whole days since announcement; null when the date is not published */
+  announcedDaysAgo: number | null;
+  /** notice released within the last 72 h */
+  isNew: boolean;
+}
+
+export function toFeedLifecycleNotice(n: import("../types").LifecycleNotice): FeedLifecycleNotice {
+  const postedHours = hoursSince(n.notification_date);
+  return {
+    id: n.id,
+    kind: n.kind,
+    examId: n.exam_id,
+    title: n.title,
+    department: n.organizing_body,
+    examName: n.exam_name,
+    stageLabel: n.stage_label,
+    notificationISO: n.notification_date,
+    eventDateISO: n.event_date,
+    officialUrl: n.official_url,
+    sourceUrl: n.source_url,
+    lastChecked: n.last_checked_at,
+    linkKind: (n.link_kind as FeedLifecycleNotice["linkKind"]) ?? null,
+    announcedDaysAgo: n.notification_date ? 0 - daysUntil(n.notification_date) : null,
+    isNew: postedHours !== null && postedHours >= 0 && postedHours < 72,
+  };
+}
+
+/**
+ * Open listings from a full (status=all) payload: active, announced within
+ * the open window (or undated), newest first. Used for the prerendered
+ * initial paint; the live API applies the same rule server-side.
+ */
+export function toOpenLifecycleNotices(
+  list: import("../types").LifecycleNotice[],
+  kind: "result" | "answer_key",
+): FeedLifecycleNotice[] {
+  return list
+    .filter((n) => n.is_active && n.kind === kind)
+    .map(toFeedLifecycleNotice)
+    .filter(
+      (n) =>
+        n.announcedDaysAgo === null ||
+        (n.announcedDaysAgo >= 0 && n.announcedDaysAgo <= LIFECYCLE_OPEN_WINDOW_DAYS),
+    )
+    .sort(
+      (a, b) =>
+        (a.announcedDaysAgo ?? Number.MAX_SAFE_INTEGER) -
+        (b.announcedDaysAgo ?? Number.MAX_SAFE_INTEGER),
+    );
+}
+
 export function toFeedAdmitCard(a: import("../types").AdmitCard): FeedAdmitCard {
   const postedHours = hoursSince(a.notification_date);
   return {

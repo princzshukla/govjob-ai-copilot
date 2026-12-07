@@ -7,6 +7,8 @@
 export const TABS = [
   { label: "Latest Jobs", param: "jobs", path: "/" },
   { label: "Admit Cards", param: "admit", path: "/admit-cards" },
+  { label: "Results", param: "results", path: "/results" },
+  { label: "Answer Keys", param: "answer-keys", path: "/answer-keys" },
   { label: "My Eligibility", param: "eligibility", path: "/eligibility" },
   { label: "My Roadmap", param: "roadmap", path: "/roadmap" },
   {
@@ -21,6 +23,8 @@ export type Tab = (typeof TABS)[number]["label"];
 export const PATH_FOR_TAB: Record<Tab, string> = {
   "Latest Jobs": "/",
   "Admit Cards": "/admit-cards",
+  "Results": "/results",
+  "Answer Keys": "/answer-keys",
   "My Eligibility": "/eligibility",
   "My Roadmap": "/roadmap",
   "Photo & Signature": "/tools/photo-signature-resizer",
@@ -29,6 +33,9 @@ export const PATH_FOR_TAB: Record<Tab, string> = {
 const LEGACY_PARAM_TO_TAB: Record<string, Tab> = {
   jobs: "Latest Jobs",
   admit: "Admit Cards",
+  results: "Results",
+  "answer-keys": "Answer Keys",
+  answerkey: "Answer Keys",
   eligibility: "My Eligibility",
   roadmap: "My Roadmap",
   documents: "Photo & Signature",

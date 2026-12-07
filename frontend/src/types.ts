@@ -66,6 +66,33 @@ export interface AdmitCardsListResponse {
   admit_cards: AdmitCard[];
 }
 
+/** Post-application stage notice: a declared result or an answer key. */
+export interface LifecycleNotice {
+  id: string;
+  kind: "result" | "answer_key";
+  /** Parent exam_notifications.id when the application cycle is on file. */
+  exam_id: string | null;
+  title: string;
+  organizing_body: string;
+  exam_name: string | null;
+  stage_label: string | null;
+  /** notice_pdf | notice_page | candidate_portal — what official_url is. */
+  link_kind?: "notice_pdf" | "notice_page" | "candidate_portal" | null;
+  notification_date: string | null;
+  /** Kind-specific date (e.g. answer-key objection deadline); null = not published. */
+  event_date: string | null;
+  /** Official result/answer-key link — the board's own URL, never third-party. */
+  official_url: string | null;
+  source_url: string | null;
+  last_checked_at: string | null;
+  is_active: boolean;
+}
+
+export interface LifecycleNoticesListResponse {
+  total: number;
+  notices: LifecycleNotice[];
+}
+
 /* ---------- candidate profile ---------- */
 
 export interface CandidateProfile {

@@ -21,6 +21,8 @@ const SITE = process.env.SITE_URL || "https://www.rozgarboard.in";
 const STATIC_ROUTES = [
   { path: "/", file: "index.html" },
   { path: "/admit-cards", file: "admit-cards/index.html" },
+  { path: "/results", file: "results/index.html" },
+  { path: "/answer-keys", file: "answer-keys/index.html" },
   { path: "/eligibility", file: "eligibility/index.html" },
   { path: "/roadmap", file: "roadmap/index.html" },
   { path: "/tools/photo-signature-resizer", file: "tools/photo-signature-resizer/index.html" },
@@ -53,9 +55,21 @@ const [examsRes, cardsRes] = await Promise.all([
   getJson("/admit-cards"),
 ]);
 
+// Tolerant on purpose: the lifecycle endpoint may not be deployed yet on the
+// API the build reads from (frontend deploys before/without the backend it
+// names). Missing endpoint = empty sections, never a failed build.
+let lifecycleNotices = [];
+try {
+  const lifecycleRes = await getJson("/lifecycle-notices?status=all");
+  lifecycleNotices = lifecycleRes.notices ?? [];
+} catch (error) {
+  console.warn(`lifecycle notices unavailable, prerendering empty sections: ${error.message}`);
+}
+
 const data = {
   exams: examsRes.exams ?? [],
   admitCards: cardsRes.admit_cards ?? [],
+  lifecycleNotices,
 };
 
 const ssr = await import(pathToFileURL(SSR_ENTRY).href);
@@ -107,6 +121,22 @@ for (const card of data.admitCards) {
   });
 }
 
+for (const notice of data.lifecycleNotices) {
+  const section = notice.kind === "result" ? "results" : "answer-keys";
+  const kindLabel = notice.kind === "result" ? "Result" : "Answer Key";
+  const key = slugFor(notice.title, notice.id);
+  detailRoutes.push({
+    path: `/${section}/${key}`,
+    file: `${section}/${key}/index.html`,
+    kind: "lifecycle",
+    record: notice,
+    title: `${notice.title} — ${kindLabel} & Official Link | RozgarBoard`,
+    description: `Official ${kindLabel.toLowerCase()} link and declared date for ${notice.title}.`,
+    faqs: [],
+    lastmod: notice.last_checked_at || notice.notification_date,
+  });
+}
+
 const routes = [
   ...STATIC_ROUTES,
   ...HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
@@ -126,9 +156,20 @@ for (const route of routes) {
     pageData = {
       path: route.path,
       exam: route.record,
+      lifecycleNotices: data.lifecycleNotices.filter((n) => n.exam_id === route.record.id),
       exams: data.exams
         .filter((e) => e.id !== route.record.id && e.organizing_body === route.record.organizing_body)
         .slice(0, 5),
+    };
+  } else if (route.kind === "lifecycle") {
+    pageData = {
+      path: route.path,
+      lifecycleNotice: route.record,
+      lifecycleNotices: data.lifecycleNotices
+        .filter((n) => n.kind === route.record.kind && n.id !== route.record.id)
+        .slice(0, 5),
+      // Parent exam (when on file) powers the "full exam journey" link.
+      exam: data.exams.find((e) => e.id === route.record.exam_id),
     };
   } else if (route.kind === "card") {
     pageData = {
