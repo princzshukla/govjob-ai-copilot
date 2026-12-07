@@ -11,7 +11,7 @@ import { AdLabel } from "./AdSlot";
 
 /** Static width — no width animation on low-end devices. */
 export function DeadlineBar({ days }: { days: number }) {
-  const pct = days <= 0 ? 0 : Math.max(6, Math.min(100, (days / 45) * 100));
+  const pct = days < 0 ? 0 : Math.max(6, Math.min(100, (days / 45) * 100));
   const tone = days <= 7 ? "bg-alert" : days <= 14 ? "bg-saffron" : "bg-govgreen";
   return (
     <div className="h-[5px] w-full overflow-hidden rounded-full bg-cream">
@@ -54,8 +54,13 @@ export function JobCard({
   verdict?: "eligible" | "borderline" | "check" | "ineligible" | null;
 }) {
   const [open, setOpen] = useState(false);
-  const closed = exam.deadlineDays <= 0;
+  // 0 = applications close today — still open (deadline is valid through
+  // end-of-day IST, matching the backend window_state and DetailPages).
+  const closed = exam.deadlineDays < 0;
   const pct = exam.minPercentage;
+  // Only a validated absolute http(s) portal counts as "apply on file";
+  // a malformed scraped value must render the disabled state, not a dead link.
+  const applyHref = safeUrl(exam.applyUrl);
 
   useEffect(() => {
     if (currentExamId() === exam.id) setOpen(true);
@@ -78,7 +83,8 @@ export function JobCard({
   };
 
   const onShare = async () => {
-    const url = exam.applyUrl || exam.pdfUrl || exam.sourceUrl || window.location.href;
+    const url =
+      applyHref || safeUrl(exam.pdfUrl) || safeUrl(exam.sourceUrl) || window.location.href;
     try {
       const result = await shareLink(exam.title, url);
       if (result === "copied") {
@@ -91,7 +97,7 @@ export function JobCard({
 
   const shareUrl = whatsappShareUrl(
     exam.title,
-    exam.applyUrl || exam.pdfUrl || exam.sourceUrl || window.location.href,
+    applyHref || safeUrl(exam.pdfUrl) || safeUrl(exam.sourceUrl) || window.location.href,
   );
 
   return (
@@ -125,9 +131,7 @@ export function JobCard({
         </p>
 
         <div className="mt-3 flex flex-wrap items-center gap-1.5">
-          <Chip>
-            Min {pct === null ? "—" : `${pct}%`}
-          </Chip>
+          {pct !== null && <Chip>Min {pct}%</Chip>}
           <Chip>
             Age {exam.ageMin}–{exam.ageMax}
           </Chip>
@@ -166,7 +170,7 @@ export function JobCard({
               closed ? "text-alert" : exam.deadlineDays <= 7 ? "text-alert" : "text-ink/70"
             }`}
           >
-            {closed ? "Closed" : `${exam.deadlineDays}d left`}
+            {closed ? "Closed" : exam.deadlineDays === 0 ? "Last day" : `${exam.deadlineDays}d left`}
           </p>
         </div>
         <div className="mt-3 flex items-center gap-2">
@@ -192,9 +196,9 @@ export function JobCard({
             >
               Window closed
             </button>
-          ) : exam.applyUrl ? (
+          ) : applyHref ? (
             <a
-              href={safeUrl(exam.applyUrl)}
+              href={applyHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-11 flex-1 items-center justify-center rounded-lg bg-saffron text-[14px] font-bold text-white"
@@ -223,7 +227,7 @@ export function JobCard({
             closed ? "text-alert" : exam.deadlineDays <= 7 ? "text-alert" : "text-ink/70"
           }`}
         >
-          {closed ? "Closed" : `${exam.deadlineDays} days left`}
+          {closed ? "Closed" : exam.deadlineDays === 0 ? "Last day" : `${exam.deadlineDays} days left`}
         </p>
         <div className="ml-auto flex items-center gap-2">
           <button
@@ -249,9 +253,9 @@ export function JobCard({
             >
               Window closed
             </button>
-          ) : exam.applyUrl ? (
+          ) : applyHref ? (
             <a
-              href={safeUrl(exam.applyUrl)}
+              href={applyHref}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex h-11 items-center rounded-lg bg-saffron px-5 text-[14px] font-bold text-white shadow-[0_2px_0_rgba(0,0,0,.12)]"
@@ -317,9 +321,9 @@ export function JobCard({
           )}
 
           <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-line pt-3">
-            {exam.applyUrl && (
+            {applyHref && (
               <a
-                href={safeUrl(exam.applyUrl)}
+                href={applyHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex h-11 items-center rounded-lg bg-saffron px-4 text-[13.5px] font-bold text-white hover:bg-ink"
@@ -337,7 +341,7 @@ export function JobCard({
                 Official notification (PDF) ↗
               </a>
             )}
-            {exam.sourceUrl && !exam.applyUrl && (
+            {exam.sourceUrl && !applyHref && (
               <a
                 href={safeUrl(exam.sourceUrl)}
                 target="_blank"

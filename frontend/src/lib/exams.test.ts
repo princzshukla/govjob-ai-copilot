@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { daysUntil, toFeedExam } from "./exams";
+import { daysUntil, toFeedExam, toOpenFeedExams } from "./exams";
 import type { ExamNotification } from "../types";
 
 function futureISO(days: number): string {
@@ -48,12 +48,40 @@ describe("toFeedExam", () => {
     expect(toFeedExam({ ...base, apply_url: null }).applyUrl).toBeNull();
   });
 
+  it("treats a 0 percentage as not stated, never Min 0%", () => {
+    expect(toFeedExam({ ...base, min_percentage: "0.00" }).minPercentage).toBeNull();
+    expect(toFeedExam({ ...base, min_percentage: 0 }).minPercentage).toBeNull();
+  });
+
   it("keeps allowed streams and topics for the details panel", () => {
     const withStreams = { ...base, allowed_streams: ["Computer Science", "IT"] };
     expect(toFeedExam(withStreams).streams).toEqual(["Computer Science", "IT"]);
     expect(toFeedExam(base).topics).toEqual(["Reasoning", "Quant"]);
   });
 
+});
+
+describe("toOpenFeedExams", () => {
+  const row = (over: Partial<ExamNotification>): ExamNotification => ({ ...base, ...over });
+
+  it("drops inactive and closed rows, soonest deadline first", () => {
+    const feed = toOpenFeedExams([
+      row({ id: "later", application_deadline: futureISO(30) }),
+      row({ id: "closed", application_deadline: futureISO(2), window_state: "closed" }),
+      row({ id: "inactive", application_deadline: futureISO(1), is_active: false }),
+      row({ id: "soon", application_deadline: futureISO(3) }),
+      row({ id: "today", application_deadline: futureISO(0) }),
+    ]);
+    expect(feed.map((e) => e.id)).toEqual(["today", "soon", "later"]);
+  });
+
+  it("drops rows expired after prerender even if window_state is stale-open", () => {
+    const feed = toOpenFeedExams([
+      row({ id: "stale", application_deadline: futureISO(-2), window_state: "open" }),
+      row({ id: "live", application_deadline: futureISO(5), window_state: "open" }),
+    ]);
+    expect(feed.map((e) => e.id)).toEqual(["live"]);
+  });
 });
 
 describe("daysUntil", () => {

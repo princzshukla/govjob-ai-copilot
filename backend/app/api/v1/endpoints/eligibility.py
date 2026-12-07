@@ -12,7 +12,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.v1.deps import current_user, user_or_ip_key
 from app.core.caching import set_public_cache
 from app.core.rate_limit import limiter
-from app.core.seed import SEED_EXAMS
+from app.core.seed import SEED_EXAMS, _absolute_http_url
 from app.core.seo import id_prefix_from_slug
 from app.core.timeutils import today_ist
 from app.core.database import get_db
@@ -137,6 +137,11 @@ def _exam_list_item(exam: ExamNotification) -> dict:
     else:
         state = "closed"
     item = {c.name: getattr(exam, c.name) for c in ExamNotification.__table__.columns}
+    # Output-only backstop: a stored relative/non-http link (e.g. a scraped
+    # /cdn-cgi/ e-mail link) must never be served to the UI. The seed loader
+    # and publish gate drop these at write time; this covers legacy rows.
+    for field in ("apply_url", "official_pdf_url", "source_url"):
+        item[field] = _absolute_http_url(item.get(field))
     item["window_state"] = state
     return item
 
@@ -167,6 +172,16 @@ async def list_active_exams(
         )
     exams = list((await db.execute(stmt)).scalars().all())
 
+    if status == "open":
+        # The homepage feed renders API order verbatim: closing-soonest
+        # first, undated rows last. Without this the feed led with
+        # insertion-order rows (including just-expired windows).
+        exams.sort(
+            key=lambda e: (
+                e.application_deadline is None,
+                e.application_deadline or dt_date.max,
+            )
+        )
     if status == "all":
         open_rows = [e for e in exams if _exam_list_item(e)["window_state"] != "closed"]
         closed_rows = [e for e in exams if _exam_list_item(e)["window_state"] == "closed"]

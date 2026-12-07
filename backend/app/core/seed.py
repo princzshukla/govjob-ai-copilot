@@ -4089,6 +4089,37 @@ _JOB_DATE_FIELDS = (
 )
 
 
+def _absolute_http_url(value) -> str | None:
+    """Keep only absolute http(s) URLs with a real host.
+
+    Approved discoveries are scraped from aggregator pages, where a
+    Cloudflare-protected contact e-mail can be picked up as a link
+    (``/cdn-cgi/l/email-protection#…`` decodes to an e-mail address, not an
+    application portal). Such values must never reach the database: the UI
+    would render them against our own origin. Mirrors the publish-gate
+    check in ``app/services/exam_publisher.py`` for this seed path.
+    """
+    import re as _re
+    from urllib.parse import urlparse
+
+    if not isinstance(value, str):
+        return None
+    url = value.strip()
+    if not url or len(url) > 2000 or any(ch.isspace() for ch in url):
+        return None
+    if not _re.match(r"^https?://[A-Za-z0-9.\-]+(/|$)", url, _re.IGNORECASE):
+        return None
+    host = (urlparse(url).hostname or "").lower()
+    if host in ("localhost",) or host.endswith(".localhost") or host in ("127.0.0.1", "::1"):
+        return None
+    if urlparse(url).path.startswith("/cdn-cgi/"):
+        return None
+    return url
+
+
+_JOB_URL_FIELDS = ("apply_url", "official_pdf_url", "source_url")
+
+
 def load_approved_job_discoveries() -> list[dict]:
     try:
         data = json.loads(APPROVED_JOB_SEED_PATH.read_text(encoding="utf-8"))
@@ -4100,6 +4131,9 @@ def load_approved_job_discoveries() -> list[dict]:
                     exam[field] = date.fromisoformat(exam[field])
             if isinstance(exam.get("topics"), list):
                 exam["topics"] = set(exam["topics"])
+            for field in _JOB_URL_FIELDS:
+                if field in exam:
+                    exam[field] = _absolute_http_url(exam.get(field))
         return data
     except (FileNotFoundError, json.JSONDecodeError, OSError, ValueError):
         return []
@@ -4125,6 +4159,11 @@ def record_approved_job_seed(item: dict) -> dict:
               else sorted(value) if isinstance(value, set) else value)
         for key, value in item.items()
     }
+    # Never persist a non-absolute URL (e.g. a scraped /cdn-cgi/ e-mail link)
+    # into the overlay — the loader drops them, but the file should be clean.
+    for field in _JOB_URL_FIELDS:
+        if field in serializable:
+            serializable[field] = _absolute_http_url(serializable[field])
     existing.append(serializable)
     APPROVED_JOB_SEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp = APPROVED_JOB_SEED_PATH.with_suffix(".json.tmp")
@@ -4200,6 +4239,8 @@ async def restore_inactive_seeded_jobs(db) -> int:
     `last_checked_at` makes the next watchdog pass re-check each restored row
     against its official source; a cancellation is then recorded again.
     """
+    from sqlalchemy import select
+
     from app.core.timeutils import today_ist
     from app.models.exam import ExamNotification  # local import: avoids cycles at import time
 

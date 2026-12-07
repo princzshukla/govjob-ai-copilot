@@ -35,7 +35,7 @@ export interface FeedExam {
   cutoffDate: string;
   examDate: string | null;
   lastDateISO: string;
-  /** whole days until the application deadline; negative when closed */
+  /** whole days until the application deadline; 0 = last day (still open), negative when closed */
   deadlineDays: number;
   isNew: boolean;
   topics: string[];
@@ -88,7 +88,10 @@ function hoursSince(iso: string | null): number | null {
 function coercePercentage(v: ExamNotification["min_percentage"]): number | null {
   if (v === null || v === undefined || v === "") return null;
   const n = Number(v);
-  return Number.isFinite(n) ? n : null;
+  // 0 is the pipeline's "no percentage floor stated" sentinel
+  // (exam_publisher writes 0.0 when extraction found none) — not a real
+  // 0% requirement, so the UI must not render "Min 0%".
+  return Number.isFinite(n) && n > 0 ? n : null;
 }
 
 export function toFeedExam(e: ExamNotification): FeedExam {
@@ -116,6 +119,27 @@ export function toFeedExam(e: ExamNotification): FeedExam {
     lastChecked: e.last_checked_at,
     allowsFinalYear: e.allows_final_year,
   };
+}
+
+/**
+ * The open-jobs feed model: active rows whose window has not closed,
+ * soonest deadline first. `window_state` (computed server-side in IST) is
+ * authoritative when present; the local deadline check additionally drops
+ * rows that expired after a prerendered payload was built. Undated rows
+ * (deadlineDays 0 from an unparseable date) sort with today's closings —
+ * the publish gate requires a deadline, so this is only a fallback.
+ */
+export function toOpenFeedExams(list: ExamNotification[]): FeedExam[] {
+  return list
+    .filter((e) => e.is_active && e.window_state !== "closed")
+    .map(toFeedExam)
+    .filter((e) => e.deadlineDays >= 0)
+    .sort(
+      (a, b) =>
+        a.deadlineDays - b.deadlineDays ||
+        a.lastDateISO.localeCompare(b.lastDateISO) ||
+        a.title.localeCompare(b.title),
+    );
 }
 
 /* ---------- admit cards ---------- */

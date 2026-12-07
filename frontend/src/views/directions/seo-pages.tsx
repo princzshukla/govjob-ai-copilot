@@ -8,9 +8,10 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { getExams } from "../../lib/api";
-import { daysUntil, formatDateIN, toFeedExam, type FeedExam } from "../../lib/exams";
+import { daysUntil, formatDateIN, toFeedExam, toOpenFeedExams, type FeedExam } from "../../lib/exams";
 import { getPrerenderData } from "../../lib/prerender-data";
 import { slugFor } from "../../lib/slug";
+import { safeUrl } from "../../lib/safeUrl";
 import { hubForPath, type HubDefinition } from "../../seo/hubs";
 
 const TELEGRAM_URL = "https://t.me/+7BlJ9BrUVYo2ZTQ1";
@@ -55,7 +56,7 @@ export function SeoHubPage({ path }: { path: string }) {
   const [jobs, setJobs] = useState<FeedExam[]>(() => {
     const prerender = getPrerenderData();
     if (!hub || !prerender?.exams?.length) return [];
-    return selectJobs(hub, prerender.exams.map(toFeedExam));
+    return selectJobs(hub, toOpenFeedExams(prerender.exams));
   });
 
   useEffect(() => {
@@ -63,7 +64,7 @@ export function SeoHubPage({ path }: { path: string }) {
     getExams()
       .then((res) => {
         if (cancelled || !hub) return;
-        const open = res.exams.filter((e) => e.is_active).map(toFeedExam);
+        const open = toOpenFeedExams(res.exams);
         setJobs(selectJobs(hub, open));
       })
       .catch(() => {
@@ -195,9 +196,9 @@ export function SeoHubPage({ path }: { path: string }) {
                     <span className="rounded bg-cream px-1.5 py-0.5 text-[12px] font-medium text-ink">
                       Last date {formatDateIN(j.lastDateISO)}
                     </span>
-                    {j.applyUrl && (
+                    {safeUrl(j.applyUrl) && (
                       <a
-                        href={j.applyUrl}
+                        href={safeUrl(j.applyUrl)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="ml-auto inline-flex h-8 items-center rounded-md bg-saffron px-3 text-[12.5px] font-bold text-white"

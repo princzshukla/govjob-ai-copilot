@@ -16,7 +16,7 @@ import {
   Image as ImageIcon,
   Search as SearchIcon,
 } from "lucide-react";
-import { toFeedExam, toFeedAdmitCard, type FeedExam, type FeedAdmitCard } from "../../lib/exams";
+import { toOpenFeedExams, toFeedAdmitCard, type FeedExam, type FeedAdmitCard } from "../../lib/exams";
 import { getExams, getAdmitCards } from "../../lib/api";
 import { safeUrl } from "../../lib/safeUrl";
 import { loadEligibilityResult, saveEligibilityResult } from "../../lib/draft";
@@ -508,7 +508,7 @@ function MobileClosingSoon({ exams, loading }: { exams: FeedExam[]; loading: boo
                     style={{ width: `${Math.max(8, (e.deadlineDays / 45) * 100)}%` }}
                   />
                 </div>
-                <span className="text-[12.5px] font-bold tabular-nums text-alert">{e.deadlineDays}d</span>
+                <span className="text-[12.5px] font-bold tabular-nums text-alert">{e.deadlineDays === 0 ? "Last day" : `${e.deadlineDays}d`}</span>
               </div>
             </a>
           ))
@@ -529,7 +529,7 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
 
   const [exams, setExams] = useState<FeedExam[] | null>(() => {
     const data = getPrerenderData();
-    return data?.exams ? data.exams.filter((e) => e.is_active).map(toFeedExam) : null;
+    return data?.exams ? toOpenFeedExams(data.exams) : null;
   });
   const [loadError, setLoadError] = useState<string | null>(null);
   const [retryCount, setRetryCount] = useState(0);
@@ -565,7 +565,7 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
       try {
         const res = await getExams();
         if (cancelled) return;
-        setExams(res.exams.filter((e) => e.is_active).map(toFeedExam));
+        setExams(toOpenFeedExams(res.exams));
       } catch (err) {
         if (cancelled) return;
         setLoadError(err instanceof Error ? err.message : "Could not load notifications.");
@@ -621,7 +621,7 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
   const chipped = useMemo(() => {
     switch (chip) {
       case "closing":
-        return filtered.filter((e) => e.deadlineDays > 0 && e.deadlineDays <= 10);
+        return filtered.filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= 10);
       case "graduate":
         return filtered.filter((e) => e.degrees.some((d) => /graduat|b\.?tech|b\.?e\b|bca|bsc|b\.?sc|mca|mba|m\.?tech/i.test(d)));
       case "12th":
@@ -640,14 +640,14 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
   const closingSoon = useMemo(
     () =>
       (exams ?? [])
-        .filter((e) => e.deadlineDays > 0 && e.deadlineDays <= 10)
+        .filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= 10)
         .sort((a, b) => a.deadlineDays - b.deadlineDays)
         .slice(0, 5),
     [exams],
   );
 
   const closingThisWeek = useMemo(
-    () => (exams ?? []).filter((e) => e.deadlineDays > 0 && e.deadlineDays <= 7).length,
+    () => (exams ?? []).filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= 7).length,
     [exams],
   );
 
@@ -834,7 +834,7 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
                             style={{ width: `${Math.max(8, (e.deadlineDays / 45) * 100)}%` }}
                           />
                         </div>
-                        <span className="text-[12.5px] font-bold tabular-nums text-alert">{e.deadlineDays}d</span>
+                        <span className="text-[12.5px] font-bold tabular-nums text-alert">{e.deadlineDays === 0 ? "Last day" : `${e.deadlineDays}d`}</span>
                       </div>
                     </a>
                   ))}

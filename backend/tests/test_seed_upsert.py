@@ -12,6 +12,7 @@ from app.core.database import AsyncSessionLocal
 from app.core.seed import (
     REACTIVATE_JOB_IDS,
     SEED_EXAMS,
+    _absolute_http_url,
     restore_inactive_seeded_jobs,
     upsert_seed_exams,
 )
@@ -142,3 +143,23 @@ async def test_restore_reactivates_only_allowlisted_open_jobs(db):
     target.is_active = False
     other.is_active = True
     await db.commit()
+
+
+def test_absolute_http_url_drops_scraped_non_portal_links():
+    # Regression: aggregator pages carry Cloudflare-protected contact
+    # e-mails (/cdn-cgi/l/email-protection#…) that were stored as apply_url
+    # and rendered as broken same-origin Apply buttons.
+    assert _absolute_http_url("/cdn-cgi/l/email-protection#0d6c6960") is None
+    assert _absolute_http_url("https://example.gov.in/cdn-cgi/l/email-protection#abc") is None
+    assert _absolute_http_url("http://localhost/apply") is None
+    assert _absolute_http_url("not-a-url") is None
+    assert _absolute_http_url(None) is None
+    assert _absolute_http_url("https://ibpsreg.ibps.in/") == "https://ibpsreg.ibps.in/"
+    assert _absolute_http_url(" https://ssc.gov.in/home/apply ") == "https://ssc.gov.in/home/apply"
+
+
+def test_approved_discovery_seed_urls_are_absolute_http():
+    for exam in SEED_EXAMS:
+        for field in ("apply_url", "official_pdf_url", "source_url"):
+            value = exam.get(field)
+            assert value is None or value.startswith(("http://", "https://")), (exam["id"], field, value)

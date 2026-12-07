@@ -15,6 +15,22 @@ describe("safeUrl", () => {
     expect(safeUrl("tel:123")).toBeUndefined();
   });
 
+  it("rejects relative values instead of resolving them against our origin", () => {
+    // Regression: scraped /cdn-cgi/ e-mail links rendered as
+    // http://localhost/cdn-cgi/... during prerender and as broken
+    // same-origin Apply buttons in the browser.
+    expect(safeUrl("/cdn-cgi/l/email-protection#0d6c6960")).toBeUndefined();
+    expect(safeUrl("cdn-cgi/l/email-protection#0d6c6960")).toBeUndefined();
+    expect(safeUrl("/apply")).toBeUndefined();
+    expect(safeUrl("//evil.example/apply")).toBeUndefined();
+  });
+
+  it("rejects localhost hosts and /cdn-cgi/ paths even when absolute", () => {
+    expect(safeUrl("http://localhost/cdn-cgi/l/email-protection#abc")).toBeUndefined();
+    expect(safeUrl("http://localhost:5173/apply")).toBeUndefined();
+    expect(safeUrl("https://rozgarboard.in/cdn-cgi/l/email-protection#abc")).toBeUndefined();
+  });
+
   it("rejects empty and malformed values", () => {
     expect(safeUrl(null)).toBeUndefined();
     expect(safeUrl(undefined)).toBeUndefined();

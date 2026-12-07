@@ -31,6 +31,25 @@ async def test_exams_open_is_subset_and_never_closed(client):
     assert open_body["total"] == len(open_body["exams"])
 
 
+async def test_exams_open_sorted_by_deadline_ascending(client):
+    body = (await client.get(EXAMS_URL)).json()
+    deadlines = [e["application_deadline"] for e in body["exams"] if e["application_deadline"]]
+    assert deadlines == sorted(deadlines)
+
+
+async def test_exams_never_serves_non_absolute_urls(client):
+    body = (await client.get(EXAMS_URL, params={"status": "all"})).json()
+    for exam in body["exams"]:
+        for field in ("apply_url", "official_pdf_url", "source_url"):
+            value = exam.get(field)
+            assert value is None or value.startswith(("http://", "https://")), (
+                exam["id"],
+                field,
+                value,
+            )
+            assert value is None or "/cdn-cgi/" not in value
+
+
 async def test_exams_rejects_bad_status(client):
     resp = await client.get(EXAMS_URL, params={"status": "everything"})
     assert resp.status_code == 422
