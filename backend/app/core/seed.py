@@ -1879,7 +1879,7 @@ _BASE_SEED_EXAMS = [
         "organizing_body": "Agricultural Scientists Recruitment Board (ASRB) — ICAR",
         "post_type": "Agriculture / Technical",
         "notification_date": date(2026, 11, 11),
-        "application_deadline": date(2026, 12, 17),
+        "application_deadline": date(2026, 12, 31),
         "exam_date": None,
         "official_pdf_url": "https://asrb.gov.in",
         "apply_url": "https://asrb.gov.in",
