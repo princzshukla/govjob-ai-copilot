@@ -2238,5 +2238,311 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-05"
+  },
+  {
+    "id": "iocl-panipat-apprentice-324",
+    "title": "IOCL Panipat Refinery Apprentice 2026-27 — 324 seats",
+    "organizing_body": "Indian Oil Corporation Limited (IOCL), Panipat Refinery & Petrochemical Complex",
+    "post_type": "PSU / Apprentice",
+    "notification_date": "2026-12-04",
+    "application_start_date": "2026-12-04",
+    "application_deadline": "2026-12-20",
+    "exam_date": null,
+    "official_pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+    "apply_url": "https://www.iocl.com/Apprenticeships",
+    "source_url": "https://www.iocl.com/Apprenticeships",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 24,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "12th",
+      "ITI",
+      "Diploma",
+      "B.Sc",
+      "B.A",
+      "B.Com"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "csir-hq-various-2026-29",
+    "title": "CSIR Headquarters Various Posts 2026 — 29 posts (MTS 23, Security, JHT, Driver)",
+    "organizing_body": "Council of Scientific & Industrial Research (CSIR), Headquarters, New Delhi",
+    "post_type": "Central Govt / Various Posts",
+    "notification_date": "2026-11-20",
+    "application_start_date": "2026-11-20",
+    "application_deadline": "2026-12-21",
+    "exam_date": null,
+    "official_pdf_url": "https://recruitment.csir.res.in/mts_2026/Advertisement.pdf",
+    "apply_url": "https://recruitment.csir.res.in",
+    "source_url": "https://www.csir.res.in/en/career-opportunities/recruitment",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-21",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass",
+      "Any Post Graduate",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "jk-bank-apprentice-2026-614",
+    "title": "J&K Bank Apprentice 2026 — 614 posts (J&K/Ladakh domicile; NAPS Step A by 21 Dec, Step B form 22–26 Dec)",
+    "organizing_body": "Jammu & Kashmir Bank Ltd (J&K Bank)",
+    "post_type": "Banking / Apprentice",
+    "notification_date": "2026-12-04",
+    "application_start_date": "2026-12-07",
+    "application_deadline": "2026-12-21",
+    "exam_date": null,
+    "official_pdf_url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
+    "apply_url": "https://www.apprenticeshipindia.gov.in",
+    "source_url": "https://jkb.bank.in/sites/default/files/2026-12/Annexure-B.pdf",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 20,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-10-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "rlbcau-teaching-2026-82",
+    "title": "RLBCAU Jhansi Teaching & Comptroller Posts 2026 — 82 posts (Advt 09/2026)",
+    "organizing_body": "Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi",
+    "post_type": "Teaching / Academic",
+    "notification_date": "2026-11-17",
+    "application_start_date": "2026-11-18",
+    "application_deadline": "2026-12-24",
+    "exam_date": null,
+    "official_pdf_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
+    "apply_url": "https://rlbcau.ac.in/",
+    "source_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 57,
+    "age_cutoff_date": "2026-12-24",
+    "allowed_degrees": [
+      "Any Post Graduate",
+      "Ph.D"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "csir-nml-technician-2026-28",
+    "title": "CSIR-NML Technician Group II 2026 — 28 posts (Advt 01/2026)",
+    "organizing_body": "CSIR–National Metallurgical Laboratory (CSIR-NML), Jamshedpur",
+    "post_type": "Central Govt / Technician",
+    "notification_date": "2026-11-27",
+    "application_start_date": "2026-12-15",
+    "application_deadline": "2027-01-08",
+    "exam_date": null,
+    "official_pdf_url": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf",
+    "apply_url": "https://tiru.ngri.res.in/nml_tech/",
+    "source_url": "https://www.nml.res.in/notification",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 28,
+    "age_cutoff_date": "2027-01-08",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass",
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 55.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "cgssb-sub-engineer-2026-215",
+    "title": "CGSSB Sub Engineer 2026 — 215 posts (Civil 197, Electrical 17, Electrical-Mechanical 1)",
+    "organizing_body": "Chhattisgarh Staff Selection Board (CGSSB), Raipur",
+    "post_type": "State Govt / Engineering",
+    "notification_date": "2026-12-15",
+    "application_start_date": "2026-12-15",
+    "application_deadline": "2027-01-08",
+    "exam_date": "2027-03-14",
+    "official_pdf_url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1797330882462-674207130.pdf",
+    "apply_url": "https://cgssb.cgstate.gov.in/applyonline/G10027",
+    "source_url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1797330882462-674207130.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Chhattisgarh",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "indian-navy-btech-july-2027-60",
+    "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 — 60 tentative posts (JEE Main 2026)",
+    "organizing_body": "Indian Navy (Directorate of Manpower Planning and Recruitment, Naval Headquarters)",
+    "post_type": "Defense / Officer",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2026-12-18",
+    "application_deadline": "2027-01-11",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.joinindiannavy.gov.in/",
+    "source_url": "https://www.joinindiannavy.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 16,
+    "max_age_general": 19,
+    "age_cutoff_date": "2027-01-11",
+    "allowed_degrees": [
+      "12th",
+      "12th Pass",
+      "Intermediate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 70.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "hprca-fireman-2026-232",
+    "title": "HPRCA Fireman & Sub Fire Officer 2026 — 232 posts (Advt 17/2026; Fireman for HP Home Guards / ex-servicemen)",
+    "organizing_body": "Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur",
+    "post_type": "State Govt / Fire Services",
+    "notification_date": "2026-12-16",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-15",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://hprca.hp.gov.in/",
+    "source_url": "https://hprca.hp.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "12th",
+      "12th Pass",
+      "B.Sc",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Himachal Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "bseidc-ae-je-2026-264",
+    "title": "Bihar BSEIDC Assistant Engineer & Junior Engineer (Civil) 2026 — 264 posts, contract (Advt 04/2026)",
+    "organizing_body": "Bihar State Educational Infrastructure Development Corporation Limited (BSEIDC), Patna",
+    "post_type": "State Govt / Engineering",
+    "notification_date": "2026-12-15",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://bseidc.bihar.gov.in/media/public_content/career_notices/Requirement_JE_AE_Advt_04_2026.pdf",
+    "apply_url": "https://bseidc.bihar.gov.in/",
+    "source_url": "https://bseidc.bihar.gov.in/media/public_content/career_notices/Requirement_JE_AE_Advt_04_2026.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 37,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Bihar",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "biada-various-2026-92",
+    "title": "Bihar BIADA Various Posts 2026 — 92 contract posts (Area Officer 60, Managers; experienced candidates)",
+    "organizing_body": "Bihar Industrial Area Development Authority (BIADA)",
+    "post_type": "State Govt / Various Posts",
+    "notification_date": "2026-12-08",
+    "application_start_date": "2026-12-10",
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+    "apply_url": "https://biada1.bihar.gov.in/Recruitment.aspx",
+    "source_url": "https://biada1.bihar.gov.in/Recruitment.aspx",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Any Graduate",
+      "MBA",
+      "B.Tech",
+      "BE",
+      "MCA",
+      "LLB"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Bihar",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
   }
 ]
