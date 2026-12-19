@@ -296,11 +296,27 @@ ACRONYM_ORGS = {
 
 
 def organizing_body(detail_html: str, text: str, title: str = "") -> str:
+    title_norm = re.sub(r"[^a-z0-9 ]+", " ", (title or "").lower())
+    title_norm = " ".join(title_norm.split())
     for heading in re.findall(r"<h2[^>]*>(.*?)</h2>", detail_html, flags=re.S | re.I):
         clean = strip_tags(heading).strip(" #*")
-        # The institute heading comes first and is not the post title itself.
-        if clean and len(clean) <= 100 and "Recruitment" not in clean and "Short Details" not in clean:
-            return clean
+        clean_norm = re.sub(r"[^a-z0-9 ]+", " ", clean.lower())
+        clean_norm = " ".join(clean_norm.split())
+        if not clean or len(clean) > 100:
+            continue
+        # On sarkariresult.com.cm the first headings repeat the post title
+        # ("IBPS RRB 15th … Result 2026"), not the institute. Never store
+        # that as the organizing body.
+        if clean_norm and (
+            clean_norm == title_norm
+            or clean_norm in title_norm
+            or title_norm in clean_norm
+        ):
+            continue
+        if re.search(r"\b(result|answer\s*key|merit|score\s*card|recruitment|short details)\b",
+                     clean, re.I):
+            continue
+        return clean
     known = [
         (r"Institute Of Banking Personal Selection \(IBPS\)", "Institute of Banking Personnel Selection (IBPS)"),
         (r"Institute of Banking Personnel Selection", "Institute of Banking Personnel Selection (IBPS)"),
@@ -449,7 +465,13 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--cm", action="store_true",
                         help="extract from sarkariresult.com.cm listings instead of the .com homepage")
+    parser.add_argument("--kind", choices=("result", "answer_key"),
+                        help="only extract one kind (default: both)")
+    parser.add_argument("--since", type=str, default=None,
+                        help="skip rows whose announcement/update date is before YYYY-MM-DD "
+                             "(use for current-cycle-only syncs)")
     args = parser.parse_args()
+    since = date.fromisoformat(args.since) if args.since else None
 
     exams = load_known_exams()
     # Existing overlay rows (for .cm dedupe + final merge).
@@ -480,6 +502,9 @@ def main() -> int:
             "answer_key": "https://www.sarkariresult.com/answerkey/",
         }.items():
             entries_by_kind[kind] = section_links(home, section_url)[: args.limit]
+
+    if args.kind:
+        entries_by_kind = {args.kind: entries_by_kind[args.kind]}
 
     rows: list[dict] = []
     for kind, entries in entries_by_kind.items():
@@ -521,6 +546,10 @@ def main() -> int:
             if announced and (date.today() - announced).days > 180:
                 print(f"  SKIP stale announcement {announced}: {title[:70]}")
                 continue
+            cycle_date = announced or updated
+            if since and (cycle_date is None or cycle_date < since):
+                print(f"  SKIP no current-cycle date ({cycle_date}): {title[:70]}")
+                continue
             org = organizing_body(detail, text, title)
             exam_title = re.sub(
                 r"\s*(result|answer key|score card)s?\s*(202\d)?\s*$", "", title, flags=re.I
@@ -553,8 +582,9 @@ def main() -> int:
             print(f"  OK  {row['notification_date']}  {title[:58]:<58} @{host[:28]:<28} match={exam_id or '-'} ({score:.2f})" + (f" [rawbest={raw_best}]" if not exam_id and raw_best else ""))
             time.sleep(0.4)
 
-    # Merge with existing overlay by source_url (the SR page is the row's
-    # identity; different exams legitimately share one board portal URL).
+    # Merge with existing overlay by (kind, source_url): the SR page is the
+    # row's identity, and one exam page legitimately carries both a result
+    # and an answer key — those are two rows, not one.
     out_path = Path(args.out)
     existing: list[dict] = []
     if out_path.exists():
@@ -562,11 +592,11 @@ def main() -> int:
             existing = json.loads(out_path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             existing = []
-    by_url = {r.get("source_url"): r for r in existing if r.get("source_url")}
+    by_key = {(r.get("kind"), r.get("source_url")): r for r in existing if r.get("source_url")}
     for row in rows:
-        by_url[row["source_url"]] = row
+        by_key[(row["kind"], row["source_url"])] = row
     merged = sorted(
-        by_url.values(),
+        by_key.values(),
         key=lambda r: (r["kind"], r.get("notification_date") or ""),
         reverse=True,
     )

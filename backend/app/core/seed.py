@@ -989,11 +989,12 @@ _BASE_SEED_EXAMS = [
         "organizing_body": "Indian Air Force / CDAC (AFCAT)",
         "post_type": "Defense / Officer",
         "notification_date": None,
-        "application_deadline": date(2026, 12, 11),
+        # Official AFCAT site: last date extended from 11.12.2026 to 18.12.2026.
+        "application_deadline": date(2026, 12, 18),
         "exam_date": date(2027, 1, 31),
         "official_pdf_url": "https://careerairforce.gov.in/sites/default/files/2026-11/Notification-for-AFCAT-2027.pdf",
         "apply_url": "https://afcat.edcil.co.in",
-        "verified_on": date(2026, 11, 15),
+        "verified_on": date(2026, 12, 16),
         "verification_status": "verified",
         "min_age": 20,
         "max_age_general": 26,
@@ -1774,12 +1775,15 @@ _BASE_SEED_EXAMS = [
         "organizing_body": "UP Govt — ICDS (Bal Vikas Seva & Pushtahar) + District Programme Officers",
         "post_type": "State / UP / Social Welfare / Women",
         "notification_date": date(2026, 11, 12),
-        "application_deadline": date(2026, 12, 3),
+        # District-wise windows run through Dec 2026; latest open cutoff on
+        # the aggregator's updated listing is Mahoba (Worker) 27.12.2026.
+        "application_deadline": date(2026, 12, 27),
         "exam_date": None,
         "official_pdf_url": "https://upanganwadibharti.in",
         "apply_url": "https://upanganwadibharti.in",
         "verified_on": None,
         "verification_status": "check_required",
+        "last_checked_at": date(2026, 12, 16),
         "min_age": 18,
         "max_age_general": 35,
         "age_cutoff_date": date(2026, 7, 1),
@@ -2164,12 +2168,14 @@ _BASE_SEED_EXAMS = [
         "organizing_body": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
         "post_type": "State / Uttarakhand / Police & Constabulary",
         "notification_date": date(2026, 11, 19),
-        "application_deadline": date(2026, 12, 25),
+        # Corrigendum dated 04.12.2026 extended the last date to 30.12.2026.
+        "application_deadline": date(2026, 12, 30),
         "exam_date": None,
         "official_pdf_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
         "apply_url": "https://sssc.uk.gov.in/",
         "verified_on": None,
         "verification_status": "check_required",
+        "last_checked_at": date(2026, 12, 16),
         "min_age": 18,
         "max_age_general": 25,  # post-wise 25-35; general minimum used here
         "age_cutoff_date": date(2026, 7, 1),
@@ -4051,14 +4057,15 @@ _BASE_SEED_EXAMS = [
         "post_type": "Admission / Entrance Exam",
         "notification_date": date(2026, 12, 1),
         "application_start_date": date(2026, 12, 1),
-        "application_deadline": date(2026, 12, 10),
+        # Date extended from 10.12.2026 to 23.12.2026 (official BSEB notice).
+        "application_deadline": date(2026, 12, 23),
         "exam_date": None,
         "official_pdf_url": None,
         "source_url": "http://biharboardonline.bihar.gov.in/",
         "apply_url": "https://deledregistration.cbrt.co.in/register",
         "verified_on": None,
         "verification_status": "check_required",
-        "last_checked_at": date(2026, 12, 4),
+        "last_checked_at": date(2026, 12, 16),
         "min_age": 17,
         "max_age_general": 99,
         "age_cutoff_date": date(2027, 1, 1),
@@ -4167,7 +4174,14 @@ def record_approved_job_seed(item: dict) -> dict:
     existing.append(serializable)
     APPROVED_JOB_SEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp = APPROVED_JOB_SEED_PATH.with_suffix(".json.tmp")
-    tmp.write_text(json.dumps(existing, indent=2, ensure_ascii=False), encoding="utf-8")
+    tmp.write_text(
+        json.dumps(existing, indent=2, ensure_ascii=False,
+                   default=lambda value: (
+                       value.isoformat() if isinstance(value, date)
+                       else sorted(value) if isinstance(value, set)
+                       else value)),
+        encoding="utf-8",
+    )
     os.replace(tmp, APPROVED_JOB_SEED_PATH)
     refresh_approved_job_discoveries()
     return item

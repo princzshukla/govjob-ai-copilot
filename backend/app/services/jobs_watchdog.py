@@ -125,9 +125,39 @@ _JOB_TITLE_ALIASES: dict[str, str] = {
         cw.normalize_title("UP Police Sub Inspector (SI) & Platoon Commander 2026 — 1,668 posts (Advt 25/2026)"),
     cw.normalize_title("National Seeds NSCL Various Post Online Form 2026"):
         cw.normalize_title("National Seeds Corporation (NSCL) Various Posts 2026 — 177 posts (Advt RECTT/2/NSC/2026)"),
+    # 2026-12-12: current-cycle sync from sarkariresult.com.cm.
+    cw.normalize_title("Indian Coast Guard AC 01/2028 Batch Online Form"):
+        cw.normalize_title("Indian Coast Guard Assistant Commandant (GD & Technical) 01/2028 - 170 posts"),
+    cw.normalize_title("UP Police Constable Online Form 2026 (2954 Posts)"):
+        cw.normalize_title("UP Police Constable 2026 - 2,954 posts (Advt PRPB-B 18/2026)"),
+    cw.normalize_title("BPSC District Arts & Culture Officer Online Form 2026"):
+        cw.normalize_title("BPSC District Arts & Culture Officer 2026 - 4 posts (Advt 26/2026)"),
+    cw.normalize_title("BPSC Exploration & Excavation Officer/Assistant Director Online Form 2026"):
+        cw.normalize_title("BPSC Exploration & Excavation Officer / Assistant Director 2026 - 2 posts (Advt 27/2026)"),
+    cw.normalize_title("IOCL Panipath Refinary Apprentice Online Form 2026"):
+        cw.normalize_title("IOCL Panipat Refinery Apprentice 2026 - 324 seats (Advt PR/P/Apprentice/61)"),
+    # 2026-12-16: current-cycle sync from sarkariresult.com.cm.
+    cw.normalize_title("Bank of Maharashtra Generalist Officer Online Form 2026"):
+        cw.normalize_title("Bank of Maharashtra Generalist Officer 2026 - 500 posts (Advt AX1/HRM/Generalist Officer/Phase II/2026-27)"),
+    cw.normalize_title("Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form"):
+        cw.normalize_title("Indian Navy 10+2 (B.Tech) Cadet Entry Scheme July 2027 - 60 posts"),
+    cw.normalize_title("RRC ER Apprentice Online Form 2026 (3304 Posts)"):
+        cw.normalize_title("RRC Eastern Railway Act Apprentice 2026 - 3,304 seats (Notice RRC/ER/Act Apprentices/2026-27)"),
+    cw.normalize_title("UKSSSC Graduate Level Online Form 2026"):
+        cw.normalize_title("UKSSSC Graduate Level 2026 - 293 posts (Advt 87/UKSSSC/2026)"),
+    # Date-extend / "Start" suffixes are transient aggregator wording; map
+    # them to the same seed row so an extension never reopens a gap.
+    cw.normalize_title("Bihar BSEB DElEd 2027 Online Form – Date Extend"):
+        cw.normalize_title("Bihar BSEB D.El.Ed 2027 (Diploma Admission)"),
+    cw.normalize_title("BPSC AGEQD Online Form 2026 – Start"):
+        cw.normalize_title("BPSC Assistant Government Examiner of Questioned Documents 2026 - 6 posts (Advt 22/2026)"),
+    cw.normalize_title("Exim Bank Management Trainee, Manager Online Form 2026 – Date Extend"):
+        cw.normalize_title("India Exim Bank MT & Manager 2026 — 120 posts (Advt HRM/MT/M/2026-27/05)"),
     # Correction / edit windows are not new recruitment notifications: map them
     # to the original application row so they never reopen as a "missing" job.
     cw.normalize_title("UKPSC Lower PCS Correction / Edit Form 2026"):
+        cw.normalize_title("UKPSC Lower Subordinate Services (Lower PCS) 2026 — 54 posts (Advt A-1/E-2/DR/LSS/2026-27)"),
+    cw.normalize_title("UKPSC Lower PCS Correction / Edit Form 2026 – Last Date Today"):
         cw.normalize_title("UKPSC Lower Subordinate Services (Lower PCS) 2026 — 54 posts (Advt A-1/E-2/DR/LSS/2026-27)"),
     cw.normalize_title("UPSSSC Inter (12th) Level Correction / Edit Form 2026"):
         cw.normalize_title("UPSSSC Intermediate Level Main Exam 2026 — 1,784 posts (Advt 26-Exam/2026)"),

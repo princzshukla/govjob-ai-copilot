@@ -82,16 +82,25 @@ def main() -> int:
         # coverage the app itself would reject.
         threshold = args.threshold if args.threshold is not None else jw.JOBS_MATCH_THRESHOLD
         url = args.url if args.url != LATEST_JOBS_URL else default_url
-        if args.html_file is not None:
-            entries = parse_latest_jobs(args.html_file.read_text(encoding="utf-8"))
+        page_html = asyncio.run(fetch_latest_jobs_html(url))
+        if kind == "admit_card":
+            entries = parse_admit_cards_page(page_html)
+            report = build_report(
+                entries,
+                seed_admit_titles(),
+                threshold=(
+                    args.threshold if args.threshold is not None
+                    else ADMIT_CARD_MATCH_THRESHOLD
+                ),
+                source_url=url,
+                kind=kind,
+            )
         else:
-            entries = parse_latest_jobs(asyncio.run(fetch_latest_jobs_html(url)))
-        report = jw.build_jobs_report(
-            entries, seed_titles(), threshold=threshold, source_url=(
-                str(args.html_file) if args.html_file is not None else url
-            ),
-            actionable_only=not args.all,
-        )
+            entries = parse_latest_jobs(page_html)
+            report = jw.build_jobs_report(
+                entries, seed_titles(), threshold=threshold, source_url=url,
+                actionable_only=not args.all,
+            )
 
     if args.json:
         print(json.dumps({

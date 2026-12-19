@@ -46,7 +46,12 @@ _WATCHDOG_INTERVAL_SECONDS = 7 * 24 * 3600
 _LIST_BLOCK_RE = re.compile(
     r'<ul[^>]*class="[^"]*latest-posts-last-date[^"]*"[^>]*>(.*?)</ul>', re.S
 )
-_ITEM_RE = re.compile(r"<li>\s*<a[^>]*href=\"([^\"]+)\"[^>]*>(.*?)</a>(.*?)</li>", re.S)
+_UL_BLOCK_RE = re.compile(r"<ul[^>]*>(.*?)</ul>", re.S | re.I)
+_ITEM_RE = re.compile(r"<li[^>]*>(.*?)</li>", re.S | re.I)
+_ANCHOR_RE = re.compile(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.S | re.I)
+_DATE_SPAN_RE = re.compile(
+    r'<span[^>]*class="[^"]*admit-card-date[^"]*"[^>]*>(.*?)</span>', re.S | re.I
+)
 _LAST_DATE_RE = re.compile(r"Last\s*Date\s*:?\s*([^<]+)", re.I)
 _TAG_RE = re.compile(r"<[^>]+>")
 
@@ -118,24 +123,50 @@ def _strip_html(fragment: str) -> str:
     return " ".join(html.unescape(_TAG_RE.sub("", fragment)).split())
 
 
-def parse_latest_jobs(page_html: str) -> list[CoverageEntry]:
-    """Parse the ``<ul class="latest-posts-last-date">`` block into entries.
-
-    Falls back to scanning the whole document if the wrapper class is absent
-    (the site can rename it); entries without a "Last Date" suffix are still
-    returned with ``last_date=None``.
-    """
-    block = _LIST_BLOCK_RE.search(page_html)
-    scope = block.group(1) if block else page_html
+def _parse_job_block(scope: str) -> list[CoverageEntry]:
     entries: list[CoverageEntry] = []
-    for href, raw_title, rest in _ITEM_RE.findall(scope):
-        title = _strip_html(raw_title)
+    for item in _ITEM_RE.findall(scope):
+        anchor = _ANCHOR_RE.search(item)
+        if not anchor:
+            continue
+        href = html.unescape(anchor.group(1)).strip()
+        title = _strip_html(anchor.group(2))
         if len(title) < 10:
             continue
-        match = _LAST_DATE_RE.search(_strip_html(rest))
-        last_date = " ".join(match.group(1).split()) if match else None
+        date_match = _DATE_SPAN_RE.search(item)
+        if date_match:
+            last_date = " ".join(_strip_html(date_match.group(1)).split()) or None
+        else:
+            match = _LAST_DATE_RE.search(_strip_html(item))
+            last_date = " ".join(match.group(1).split()) if match else None
         entries.append(CoverageEntry(title=title, url=href, last_date=last_date))
     return entries
+
+
+def parse_latest_jobs(page_html: str) -> list[CoverageEntry]:
+    """Parse the latest-jobs listing into entries.
+
+    The site has shipped two markups: an older
+    ``<ul class="latest-posts-last-date">`` wrapper with a "Last Date :"
+    line, and the current plain ``<ul>`` whose items end with
+    ``<span class="admit-card-date">10 January 2027</span>``. Try the
+    labelled wrapper first, then the first well-formed plain list.
+    """
+    block = _LIST_BLOCK_RE.search(page_html)
+    if block:
+        entries = _parse_job_block(block.group(1))
+        if entries:
+            return entries
+    best: list[CoverageEntry] = []
+    best_key = (0, 0)
+    for candidate in _UL_BLOCK_RE.findall(page_html):
+        entries = _parse_job_block(candidate)
+        key = (sum(1 for e in entries if e.last_date), len(entries))
+        if key > best_key:
+            best, best_key = entries, key
+        if key[0] >= 5:  # a dated recruitment list — the jobs feed
+            break
+    return best
 
 
 _ADMIT_HEADING_RE = re.compile(r"All Latest Admit Card", re.I)
@@ -179,6 +210,46 @@ _TITLE_ALIASES = {
     # exam year (2026); explicit alias keeps this legitimate coverage.
     "rrb ntpc 10 2 ug cbtst exam city details 2026":
         "rrb ntpc ug cen 07 2025 cbtst exam city admit card",
+    # 2026-12-12 current-cycle sync: short aggregator titles vs our seed
+    # wording. Every target below is the SAME exam and the SAME official link.
+    "up pgt teacher admit card 2026":
+        "upessc up pgt teacher 2026 admit card",
+    "nta ugc net jrf december admit card 2026":
+        "nta ugc net jrf december 2026 admit card",
+    "bhel artisan various trade post admit card 2026":
+        "bhel artisan various trade post exam date 2026",
+    "uppsc pre admit card 2026":
+        "uppsc combined state upper subordinate services pre 2026 admit card",
+    "upsssc excise constable pet admit card 2026 out":
+        "upsssc excise constable 2026 pet admit card",
+    "nta swayam admit card 2026":
+        "nta swayam 2026 admit card",
+    "hppsc hpas admit card 2026":
+        "hppsc hp administrative service hpas 2026 admit card",
+    "bihar bssc stenographer admit card 2026":
+        "bihar bssc stenographer exam city details 2026",
+    "ssc cpo si capf paper i admit card 2026":
+        "ssc cpo si capf paper i exam city details 2026",
+    "sbi junior associates clerk mains admit card 2026":
+        "sbi junior associates clerk 2026 mains admit card",
+    "isro istrac various post admit card 2026":
+        "isro istrac various post admit card 2026",
+    "mpesb primary and secondary teachers mspstet admit card 2026":
+        "mpesb primary secondary teachers mspstet 2026 admit card",
+    "rssb clerk jr ii junior assistant typing test admit card 2026":
+        "rssb clerk grade ii junior assistant 2026 typing test admit card",
+    "crpf constable tradesman pet pst admit card 2026":
+        "crpf constable tradesman 2026 pet pst admit card",
+    "uksssc group c scaler admit card 2026":
+        "uksssc group c scaler 2026 admit card",
+    "rcfl management trainee mt admit card 2026":
+        "rcfl management trainee 2026 admit card",
+    "rrb ntpc 10 2 ug cbtst admit card 2026":
+        "rrb ntpc 10 2 ug cbtst 2026 admit card",
+    "nta csir ugc net december admit card 2026 out":
+        "nta csir ugc net december 2026 admit card",
+    "rrb ntpc graduate level exam city notice 2026":
+        "rrb ntpc graduate level cbt 1 2026 exam city intimation",
 }
 _ALIAS_MATCH_SCORE = 1.0  # explicit aliases bypass fuzzy scoring/year mismatch
 

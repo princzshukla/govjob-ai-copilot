@@ -2,6 +2,16 @@
 
 > Goal: grow the page with **real Hindi-speaking job seekers** and drive daily traffic to rozgarboard.in
 
+## ✅ Already done (2 Dec 2026)
+
+- **🎬 Promo video live** — 52-sec feature walkthrough video (branded intro/outro cards + real site demo: Latest Jobs, Admit Cards, Eligibility Checker, AI Roadmap, Photo Resizer). Posted on the page (Facebook auto-publishes videos as Reels). Local copy: `promo/rozgarboard-promo.mp4` (rebuild with `python promo/build_promo.py`).
+- **🎯 Engagement post live** — "आप किस सरकारी परीक्षा की तैयारी कर रहे हैं?" question post asking people to comment their exam + state (boosts reach via comments). Posted via Meta Business Suite (the facebook.com text composer hung on this account — use Business Suite → Create Post for text posts).
+- **📤 Video shared to 2 groups** (submitted, pending admin approval — normal for big groups):
+  - Sarkari Rojgar Mela Group (108K)
+  - 8th | 10th | 12th | Graduate | ITI | Diploma (72K)
+  - Rotated away from yesterday's groups (95K Sarkari Naukri, 65K Govt Job Alerts) ✅
+  - UP Anganwadi job alert post live (posted by owner)
+
 ## ✅ Already done (1 Dec 2026)
 
 - Page bio updated to Hindi-first (bilingual)

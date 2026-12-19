@@ -83,7 +83,11 @@ def record_approved_lifecycle_notice(item: dict) -> dict:
     existing.append(serializable)
     APPROVED_LIFECYCLE_SEED_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp = APPROVED_LIFECYCLE_SEED_PATH.with_suffix(".json.tmp")
-    tmp.write_text(json.dumps(existing, indent=2, ensure_ascii=False), encoding="utf-8")
+    tmp.write_text(
+        json.dumps(existing, indent=2, ensure_ascii=False,
+                   default=lambda value: value.isoformat() if isinstance(value, date) else value),
+        encoding="utf-8",
+    )
     os.replace(tmp, APPROVED_LIFECYCLE_SEED_PATH)
     refresh_approved_lifecycle_notices()
     return item

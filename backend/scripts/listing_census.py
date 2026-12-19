@@ -82,10 +82,28 @@ def count_page(page_html: str, source_url: str, kind: str) -> dict:
         class_predicate = _has_class(_JOBS_LIST_CLASS)
     else:
         class_predicate = " or ".join(_has_class(c) for c in _ADMIT_LIST_CLASSES)
-    xpath = f'//ul[{class_predicate}]'
-    lists = doc.xpath(xpath) if doc is not None else []
+    class_xpath = f'//ul[{class_predicate}]'
+    # Current .cm jobs markup is an unclassed <ul> whose items end with
+    # <span class="admit-card-date">DATE</span>. Treat the dated list as a
+    # valid selector instead of reporting parser drift on every run.
+    dated_jobs_xpath = (
+        '//ul[li//span[contains(concat(" ", normalize-space(@class), " "), '
+        '" admit-card-date ")]]'
+    )
+    lists: list = []
+    if doc is not None:
+        lists = doc.xpath(class_xpath)
+        if kind == "jobs" and not lists:
+            candidates = doc.xpath(dated_jobs_xpath)
+            if candidates:
+                lists = [max(
+                    candidates,
+                    key=lambda ul: len(ul.xpath(".//li[.//a[@href]]")),
+                )]
     selector_found = bool(lists)
-    listing_lis = doc.xpath(xpath + '//li[.//a[@href]]') if selector_found else []
+    listing_lis = [
+        li for ul in lists for li in ul.xpath(".//li[.//a[@href]]")
+    ]
     ad_predicate = " or ".join(_has_class(c) for c in _AD_TOKENS)
     ads = doc.xpath(f'//li[{ad_predicate}]') if doc is not None else []
 
