@@ -3345,5 +3345,46 @@
     "state_restriction": "Bihar",
     "topics": [],
     "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "haryana-special-htet-jan-2027",
+    "title": "Haryana Special HTET January 2027 — in-service Haryana govt school teachers only (BSEH Circular 28)",
+    "organizing_body": "Board of School Education Haryana (BSEH)",
+    "post_type": "State / Haryana / Teacher Eligibility Test (in-service only)",
+    "notification_date": "2026-12-16",
+    "application_start_date": "2026-12-18",
+    "application_deadline": "2026-12-21",
+    "exam_date": "2027-01-10",
+    "official_pdf_url": "https://bseh.org.in/uploads/files/1bf94fdcbdbe1e8ba70df683ff3fbbe8.pdf",
+    "apply_url": "https://www.bseh.org.in/",
+    "source_url": "https://bseh.org.in/uploads/files/1bf94fdcbdbe1e8ba70df683ff3fbbe8.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 58,
+    "age_cutoff_date": "2026-12-21",
+    "allowed_degrees": [
+      "12th",
+      "Any Graduate",
+      "Any Post Graduate",
+      "B.Ed"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Haryana",
+    "topics": [
+      "Child Development & Pedagogy",
+      "General Intelligence",
+      "Reasoning",
+      "Language I",
+      "Language II",
+      "Mathematics",
+      "Science",
+      "Social Studies",
+      "Teaching Aptitude"
+    ],
+    "last_checked_at": "2026-12-19"
   }
 ]

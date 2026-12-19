@@ -1322,25 +1322,27 @@ _BASE_SEED_EXAMS = [
         }
     },
 
-    # ==================== ANNOUNCED FUTURE CYCLES (official UPSC Calendar 2027) ====================
-    # Dates are taken from the official UPSC Annual Calendar 2027 (released
-    # 2026-05-20, upsc.gov.in), NOT from the detailed notification — the detailed
-    # notification does not exist yet. Until it does, this row is check_required:
-    # the UI shows "Check official notification" and hides these dates; the row
-    # expires with the calendar-announced deadline and is re-verified when the
-    # actual notification is checked (flip to verified + real application window).
+    # ==================== UPSC CDS (I) / NDA & NA (I) 2027 ====================
+    # Originally seeded from the official UPSC Annual Calendar 2027 as
+    # check_required placeholders. Detailed notifications issued 2026-12-02
+    # (CDS Notice 04/2027-CDS-I, 451 posts; NDA Notice 03/2027-NDA-I, 394
+    # posts); notification/exam/deadline dates (apply by 2026-12-22 18:00 IST)
+    # re-verified against upsc.gov.in/exam-notification on 2026-12-19.
     {
         "id": "upsc-cds-i-2027",
-        "title": "UPSC Combined Defence Services Examination (I), 2027",
+        "title": "UPSC Combined Defence Services Examination (I), 2027 — 451 posts",
         "organizing_body": "Union Public Service Commission (UPSC)",
         "post_type": "Defense / Officer Cadet",
-        "notification_date": date(2026, 12, 2),   # announced in UPSC Calendar 2027
-        "application_deadline": date(2026, 12, 22),  # announced in UPSC Calendar 2027
-        "exam_date": date(2027, 4, 11),              # announced in UPSC Calendar 2027
-        "official_pdf_url": "https://www.upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526.pdf",
+        "notification_date": date(2026, 12, 2),
+        "application_start_date": date(2026, 12, 2),
+        "application_deadline": date(2026, 12, 22),
+        "exam_date": date(2027, 4, 11),
+        "official_pdf_url": "https://www.upsc.gov.in/exam-notification/",
+        "source_url": "https://www.upsc.gov.in/exam-notification/",
         "apply_url": "https://upsconline.nic.in",
-        "verified_on": None,
-        "verification_status": "check_required",
+        "verified_on": date(2026, 12, 19),
+        "verification_status": "verified",
+        "last_checked_at": date(2026, 12, 19),
         "min_age": 19,
         "max_age_general": 25,
         "age_cutoff_date": date(2027, 4, 1),
@@ -1355,16 +1357,19 @@ _BASE_SEED_EXAMS = [
     },
     {
         "id": "upsc-nda-i-2027",
-        "title": "UPSC National Defence Academy & Naval Academy Examination (I), 2027",
+        "title": "UPSC National Defence Academy & Naval Academy Examination (I), 2027 — 394 posts",
         "organizing_body": "Union Public Service Commission (UPSC)",
         "post_type": "Defense / Officer Cadet",
-        "notification_date": date(2026, 12, 2),   # announced in UPSC Calendar 2027
-        "application_deadline": date(2026, 12, 22),  # announced in UPSC Calendar 2027
-        "exam_date": date(2027, 4, 11),              # announced in UPSC Calendar 2027
-        "official_pdf_url": "https://www.upsc.gov.in/sites/default/files/Calendar-Year-2027-Engl-200526.pdf",
+        "notification_date": date(2026, 12, 2),
+        "application_start_date": date(2026, 12, 2),
+        "application_deadline": date(2026, 12, 22),
+        "exam_date": date(2027, 4, 11),
+        "official_pdf_url": "https://www.upsc.gov.in/exam-notification/",
+        "source_url": "https://www.upsc.gov.in/exam-notification/",
         "apply_url": "https://upsconline.nic.in",
-        "verified_on": None,
-        "verification_status": "check_required",
+        "verified_on": date(2026, 12, 19),
+        "verification_status": "verified",
+        "last_checked_at": date(2026, 12, 19),
         "min_age": 16,
         "max_age_general": 19,
         "age_cutoff_date": date(2027, 1, 1),
