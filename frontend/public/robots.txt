@@ -1,5 +1,5 @@
 # robots.txt - https://www.rozgarboard.in
-# Updated: 2026-11-21
+# Updated: 2026-12-19
 
 User-agent: *
 Allow: /
@@ -7,7 +7,6 @@ Disallow: /api/
 Disallow: /auth/
 Disallow: /account
 Disallow: /admin
-Disallow: /roadmap
 
 # Search engines
 User-agent: Googlebot
@@ -20,7 +19,6 @@ Disallow: /api/
 Disallow: /auth/
 Disallow: /account
 Disallow: /admin
-Disallow: /roadmap
 
 # AI search crawlers - allowed so pages can be cited
 User-agent: OAI-SearchBot
@@ -33,7 +31,6 @@ Disallow: /api/
 Disallow: /auth/
 Disallow: /account
 Disallow: /admin
-Disallow: /roadmap
 
 # Google AI training / grounding
 User-agent: Google-Extended
