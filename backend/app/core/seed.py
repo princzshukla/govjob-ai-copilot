@@ -4132,7 +4132,17 @@ def load_approved_job_discoveries() -> list[dict]:
         data = json.loads(APPROVED_JOB_SEED_PATH.read_text(encoding="utf-8"))
         if not isinstance(data, list):
             return []
+        valid: list[dict] = []
         for exam in data:
+            # exam_notifications.id is varchar(36): one overlong id makes the
+            # whole startup seed transaction fail, so drop it with a warning
+            # instead of letting it block every other seed row.
+            if len(str(exam.get("id") or "")) > 36:
+                logger.warning(
+                    "skipping approved job discovery with id longer than 36 chars: %r",
+                    exam.get("id"),
+                )
+                continue
             for field in _JOB_DATE_FIELDS:
                 if isinstance(exam.get(field), str):
                     exam[field] = date.fromisoformat(exam[field])
@@ -4141,7 +4151,8 @@ def load_approved_job_discoveries() -> list[dict]:
             for field in _JOB_URL_FIELDS:
                 if field in exam:
                     exam[field] = _absolute_http_url(exam.get(field))
-        return data
+            valid.append(exam)
+        return valid
     except (FileNotFoundError, json.JSONDecodeError, OSError, ValueError):
         return []
 
