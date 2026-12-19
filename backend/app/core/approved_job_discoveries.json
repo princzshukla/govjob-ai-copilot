@@ -3223,5 +3223,127 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "psb-so-lateral-2026-171",
+    "title": "Punjab & Sind Bank Specialist Officer 2026 — 171 posts (MMGS II/III, SMGS IV; experienced candidates; last date extended to 19 Dec)",
+    "organizing_body": "Punjab & Sind Bank",
+    "post_type": "Banking / Specialist Officer",
+    "notification_date": "2026-11-30",
+    "application_start_date": "2026-12-01",
+    "application_deadline": "2026-12-19",
+    "exam_date": null,
+    "official_pdf_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+    "apply_url": "https://ibpsreg.ibps.in/psbltoct26/",
+    "source_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026121610175142730.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 25,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Specialist / Post-Wise",
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "midhani-backlog-2026-17",
+    "title": "MIDHANI Various Posts 2026 — 17 backlog posts for SC/ST/OBC only, offline (Advt MDN/HR/E/NE/2/26)",
+    "organizing_body": "Mishra Dhatu Nigam Limited (MIDHANI)",
+    "post_type": "Central PSU / Various Posts",
+    "notification_date": "2026-12-09",
+    "application_start_date": "2026-12-09",
+    "application_deadline": "2027-01-08",
+    "exam_date": null,
+    "official_pdf_url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+    "apply_url": "https://midhani-india.in/department_hrd/career-at-midhani/",
+    "source_url": "https://midhani-india.in/department_hrd/career-at-midhani/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2026-12-09",
+    "allowed_degrees": [
+      "Specialist / Post-Wise",
+      "BE",
+      "B.Tech",
+      "MBA",
+      "Diploma",
+      "ITI",
+      "10th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "rrc-ncr-scouts-guides-2026-8",
+    "title": "RRC North Central Railway Group C & D 2026 — 8 posts, Scouts & Guides quota only (Notice S&GQ/03/2026)",
+    "organizing_body": "Railway Recruitment Cell, North Central Railway, Prayagraj",
+    "post_type": "Railway / Group C & D",
+    "notification_date": "2026-12-01",
+    "application_start_date": "2026-12-02",
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://rrcpryj.org/wp-content/uploads/2026/12/Employment-Notice-No.-S-GQ_03_2026_27.pdf",
+    "apply_url": "https://rrcweb.tech/scouts",
+    "source_url": "https://rrcpryj.org/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 33,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "12th",
+      "10th",
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "bpsc-assoc-prof-2026-12",
+    "title": "BPSC Associate Professor 2026 — 12 posts, Physics/Chemistry/Maths, Govt Engineering Colleges (Advt 23-25/2026; opens 22 Dec, fee by 21 Jan)",
+    "organizing_body": "Bihar Public Service Commission (BPSC)",
+    "post_type": "State PSC / Teaching",
+    "notification_date": "2026-11-27",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-22",
+    "exam_date": null,
+    "official_pdf_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+    "apply_url": "https://bpsconline.bihar.gov.in/candidate/login",
+    "source_url": "https://bpsc.bihar.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 30,
+    "max_age_general": 65,
+    "age_cutoff_date": "2026-08-01",
+    "allowed_degrees": [
+      "Ph.D"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Bihar",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
   }
 ]
