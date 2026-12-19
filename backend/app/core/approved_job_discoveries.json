@@ -3386,5 +3386,127 @@
       "Teaching Aptitude"
     ],
     "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "hprca-clerk-ldr-2026-17",
+    "title": "HPRCA Clerk LDR 2026 — 17 posts, Secretariat Administration Dept (Advt 16/2026; HP govt Class-IV employees only, 5 yrs service)",
+    "organizing_body": "Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur",
+    "post_type": "State Govt / Clerical (LDR)",
+    "notification_date": "2026-12-16",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-15",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://hprca.hp.gov.in/",
+    "source_url": "https://hprca.hp.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Bachelor's Degree",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Himachal Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "avfccl-safety-exec-2026-1",
+    "title": "AVFCCL Senior Officer / Assistant Manager (Safety) 2026 — 1 post, experienced engineers (Advt E/06/2026)",
+    "organizing_body": "Assam Valley Fertilizers and Chemical Company Limited (AVFCCL), Namrup",
+    "post_type": "PSU / Executive (Safety)",
+    "notification_date": "2026-12-10",
+    "application_start_date": "2026-12-10",
+    "application_deadline": "2026-12-30",
+    "exam_date": null,
+    "official_pdf_url": "https://jobse062026.avfccl.net.in/others/AVFCCL%20E%2006%202026%20(1).pdf",
+    "apply_url": "https://jobs.avfccl.net.in/",
+    "source_url": "https://jobse062026.avfccl.net.in/others/AVFCCL%20E%2006%202026%20(1).pdf",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Fire Engineering",
+      "Safety & Fire Engineering",
+      "Electrical",
+      "Mechanical",
+      "Chemical"
+    ],
+    "min_percentage": 60.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "sainik-bank-junior-officer-43",
+    "title": "Col RD Nikam Sainik Sahakari Bank Junior Officer (Clerical Grade) 2026 — 43 posts, Satara (Marathi typing required)",
+    "organizing_body": "Col RD Nikam Sainik Sahakari Bank Ltd., Satara",
+    "post_type": "Banking / Clerical (Cooperative Bank)",
+    "notification_date": "2026-12-12",
+    "application_start_date": "2026-12-12",
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer__Recruitment_instructions_in_English.pdf",
+    "apply_url": "https://ibpsreg.ibps.in/crnssbloct26/",
+    "source_url": "https://www.sainik.bank.in/careers",
+    "verified_on": "2026-12-19",
+    "verification_status": "verified",
+    "min_age": 22,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Bachelor's Degree",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 55.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "drdo-arde-apprentice-2026-105",
+    "title": "DRDO ARDE Pune Apprentice 2026 — 105 seats (Graduate 30, Diploma 8, ITI 67; training only, no job guarantee)",
+    "organizing_body": "Armament Research and Development Establishment (ARDE), DRDO, Pune",
+    "post_type": "Defence / Apprenticeship",
+    "notification_date": "2026-12-09",
+    "application_start_date": "2026-12-10",
+    "application_deadline": "2027-01-01",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://nats.education.gov.in/",
+    "source_url": "https://drdo.gov.in/drdo/index.php/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma",
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-19"
   }
 ]
