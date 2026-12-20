@@ -1,4 +1,37 @@
-# Email OTP verification — owner handoff
+# Email OTP verification — handover to owner
+
+## Summary
+
+This contribution adds Brevo-backed email OTP verification and resend. Password accounts must verify their email before using business endpoints; Google accounts are auto-verified. Enforcement is server-side (unverified calls get HTTP 403), and no plaintext OTP is ever shown on screen, returned in API responses, or logged. All credentials are supplied via environment variables only.
+
+## What you need to do
+
+- [ ] Pull the latest `main` (the implementation commit is already on `main`).
+- [ ] In Brevo: add and verify a sender address, and create an SMTP key (optionally a Brevo API key as fallback).
+- [ ] In Render: set the env vars from the table below and redeploy; pending migrations run automatically on startup.
+- [ ] In GitHub: add Actions secret `JOB_RUNNER_TOKEN` matching Render, and optionally the variable `API_BASE_URL` (defaults to the Render URL).
+- [ ] Test signup with a real inbox you own and walk through the manual verification checklist below.
+
+No secrets or real credentials are committed in the repo; Render env vars are declared with `sync: false` in `render.yaml`.
+
+## Commit
+
+The implementation commit on `main` is `feat(auth): add Brevo email OTP verification and security hardening` (`385d9a9`). No new dependencies were added.
+
+## Key files
+
+- `backend/app/services/email_verification.py` — OTP generation, hashing, TTL, attempts, resend cooldown.
+- `backend/app/services/email_delivery.py` — Brevo SMTP + HTTPS API delivery, `delivery_configured()`.
+- `backend/app/api/v1/endpoints/auth.py` — verify/resend endpoints and verification gating.
+- `backend/app/api/v1/endpoints/jobs.py` — `POST /api/v1/jobs/run` outbox drain endpoint.
+- `backend/app/core/rate_limit.py` — per-IP/per-user limits and trusted-proxy client IP resolution.
+- `backend/app/models/auth.py` — `verification_codes` and `email_outbox` ORM models.
+- `backend/alembic/versions/e9b4c7a1d2f6_email_verification_and_outbox.py` — additive migration.
+- `frontend/src/pages/VerifyEmailPage.tsx` — `/verify-email` page (6-digit input, resend countdown).
+- `frontend/src/lib/api.ts` — API client changes.
+- `.github/workflows/email-outbox.yml` — hourly/on-demand outbox drain workflow.
+- `render.yaml` — declares the new env vars with `sync: false`.
+- Tests: `backend/tests/test_email_verification.py`, `test_rate_limit_key.py`, `test_auth.py`, `test_google_auth.py`, `frontend/src/lib/api.auth.test.ts`, `frontend/src/lib/emailVerification.test.ts`.
 
 ## What changed
 
@@ -69,6 +102,26 @@ defaults to 2525.
 4. **Deliverability/quota:** Brevo's free tier has a daily cap of roughly 300 emails/day;
    don't spam test signups.
 
+## Verification & security review
+
+- **Backend full suite at handover:** 485 passed, 25 failed, 1 skipped. The 25 failures
+  are pre-existing remote-seed-data `varchar(50)` truncation failures unrelated to this
+  work (same baseline before the change).
+- **After the final rate-limit security fix:** targeted tests (rate-limit key, email
+  verification, auth, Google auth) — 65 passed.
+- **Frontend:** 54 vitest tests passed; `npm run build` passed (tsc + client + SSR +
+  prerender + sitemap). `/verify-email` prerenders with no OTP/code leak, is
+  `noindex, nofollow`, and is excluded from the sitemap.
+- **Independent security review (2 rounds):** found and fixed (1) a rate-limit bucket
+  bypass via uvicorn's `--forwarded-allow-ips=*` trusting the leftmost `X-Forwarded-For`
+  entry and (2) spoofed edge headers/peer opt-in. The final logic trusts only the
+  rightmost-untrusted `X-Forwarded-For` entry behind `TRUSTED_PROXY_IPS` (Render +
+  Cloudflare ranges), and the production Dockerfiles run uvicorn with
+  `--no-proxy-headers`; regression tests were added. The final fix was verified by tests
+  after round 2. One deployment-level hardening step remains advisable: restrict direct
+  access to the Render origin (Cloudflare origin lockdown / Render IP allowlist), and if
+  Vercel egress ever uses distinct IPs, extend `TRUSTED_PROXY_IPS`.
+
 ## Manual verification checklist
 
 1. Register with a real inbox you own → response has `email_verified: false`; UI lands on
@@ -99,10 +152,23 @@ defaults to 2525.
   wildcard `forwarded-allow-ips`; if you add/change proxies, update `TRUSTED_PROXY_IPS`
   and verify the resolved client IP with `X-Debug-IP: 1`
   (`X-Debug-Client-IP`/`X-Debug-XFF` response headers).
-- **Rollback:** revert the frontend route and backend enforcement commit; the tables are
-  additive and can stay (or be dropped via a new migration). Do not edit the shipped
-  migration.
+- **Rollback:** revert the implementation commit `feat(auth): add Brevo email OTP
+  verification and security hardening`; the migration is additive, so the tables can stay
+  (or be dropped via a new migration). Do not edit the shipped migration.
 - **Local checks:** from `backend/`, run targeted pytest with `TEST_DATABASE_URL` set, e.g.
   `TEST_DATABASE_URL=... python -m pytest tests/test_email_verification.py -q`; from
   `frontend/`, run `npm test` and `npm run build`.
 - **Credentials:** only in env/settings; nothing secret is committed in the repo.
+
+## Known limitations / notes
+
+- **Vercel egress assumption:** client IP trust assumes Vercel egress arrives via the
+  trusted proxy ranges above; if Vercel egress ever uses distinct IPs, extend
+  `TRUSTED_PROXY_IPS`.
+- **Origin lockdown:** restrict direct access to the Render origin (Cloudflare origin
+  lockdown / Render IP allowlist) as defense-in-depth.
+- **Outbox delivery is at-least-once:** a duplicate send is possible only if the DB commit
+  fails after the SMTP send.
+- **Sensitive pending rows:** pending outbox rows contain the OTP, so treat DB access
+  accordingly.
+- **Brevo quota:** the free tier caps sending at roughly 300 emails/day.
