@@ -17,6 +17,7 @@ HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 \
 # Apply schema migrations before serving. Without this, a deploy that adds
 # columns (e.g. users.google_sub for Google sign-in) starts the new code
 # against the old schema and every affected request 500s.
-# Behind a reverse proxy, --forwarded-allow-ips must trust the proxy address
-# (or be narrowed), otherwise per-IP rate limits all share one bucket.
-CMD ["sh", "-c", "python migrate.py && exec python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips=${FORWARDED_ALLOW_IPS:-*}"]
+# Uvicorn proxy-header rewriting is disabled: wildcard --forwarded-allow-ips
+# trusts the attacker-controlled leftmost X-Forwarded-For. Client IP trust is
+# resolved in app.core.rate_limit using TRUSTED_PROXY_IPS instead.
+CMD ["sh", "-c", "python migrate.py && exec python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --no-proxy-headers"]

@@ -27,7 +27,12 @@ PLAIN_EMAIL = "plain@example.com"
 
 
 async def _create_user_with_session(db, email: str) -> str:
-    user = User(email=email, full_name="Test User", password_hash="unused")
+    user = User(
+        email=email,
+        full_name="Test User",
+        password_hash="unused",
+        email_verified_at=datetime.now(timezone.utc),
+    )
     db.add(user)
     await db.flush()
     token = f"tok-{uuid4().hex}"

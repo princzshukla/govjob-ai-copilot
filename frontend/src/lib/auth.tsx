@@ -29,8 +29,8 @@ export type AuthModalMode = "login" | "register";
 export interface AuthContextValue {
   user: UserOut | null;
   loading: boolean;
-  signIn: (email: string, password: string) => Promise<void>;
-  signUp: (name: string, email: string, password: string, phone?: string) => Promise<void>;
+  signIn: (email: string, password: string) => Promise<UserOut>;
+  signUp: (name: string, email: string, password: string, phone?: string) => Promise<UserOut>;
   signOut: () => Promise<void>;
   removeAccount: (password: string) => Promise<void>;
   /** Re-fetch /auth/me and replace the cached user. */
@@ -129,6 +129,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => api.setUnauthorizedHandler(null);
   }, []);
 
+  // Any business endpoint rejecting an unverified account sends the user to
+  // the verification page (unless they are already there).
+  useEffect(() => {
+    api.setEmailVerificationHandler(() => {
+      if (window.location.pathname !== "/verify-email") {
+        window.location.assign("/verify-email");
+      }
+    });
+    return () => api.setEmailVerificationHandler(null);
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     api
@@ -185,17 +196,27 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     window.history.replaceState({}, "", url.pathname + url.search + url.hash);
   }, []);
 
-  const signIn = useCallback(async (email: string, password: string) => {
+  const signIn = useCallback(async (email: string, password: string): Promise<UserOut> => {
     const u = await api.login(email, password);
     // Publish the session first: a failed draft claim must never clear the
     // freshly established user (the global 401 handler can run during it).
     setUser(u);
-    await claimGuestDraft();
-    toast("success", "Signed in", `Welcome back${u.full_name ? `, ${u.full_name.split(" ")[0]}` : ""}.`);
+    if (u.email_verified) {
+      await claimGuestDraft();
+      toast("success", "Signed in", `Welcome back${u.full_name ? `, ${u.full_name.split(" ")[0]}` : ""}.`);
+    } else {
+      toast("info", "Verify your email", "Enter the 6-digit code we sent to your inbox.");
+    }
+    return u;
   }, []);
 
   const signUp = useCallback(
-    async (name: string, email: string, password: string, phone?: string) => {
+    async (
+      name: string,
+      email: string,
+      password: string,
+      phone?: string,
+    ): Promise<UserOut> => {
       const u = await api.register({
         email,
         password,
@@ -204,8 +225,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       });
       setUser(u);
       trackSignup();
-      await claimGuestDraft();
-      toast("success", "Account created", "Welcome aboard.");
+      if (u.email_verified) {
+        await claimGuestDraft();
+        toast("success", "Account created", "Welcome aboard.");
+      } else {
+        toast("info", "Check your email", "Enter the 6-digit code we sent to your inbox.");
+      }
+      return u;
     },
     [],
   );

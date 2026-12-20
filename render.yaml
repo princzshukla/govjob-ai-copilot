@@ -66,11 +66,8 @@ services:
       # validation in config.py is skipped and limits stop working.
       # - key: ENVIRONMENT -> production
       #
-      # Uvicorn's proxy trust. Defaults to "*" so existing deploys keep working.
-      # Set this to Render's proxy address/CIDR once verified with the
-      # X-Debug-IP response header, then rate-limit keys become stable.
-      - key: FORWARDED_ALLOW_IPS
-        sync: false
+      # Uvicorn proxy headers are disabled in the Dockerfiles; forwarded-client
+      # trust is handled by TRUSTED_PROXY_IPS below.
 
       # Canonical frontend domain (Google callback redirects here).
       - key: FRONTEND_URL
@@ -88,6 +85,29 @@ services:
       - key: OAUTH_STATE_SECRET
         sync: false
       # All Google vars are sync:false — set them in the Render dashboard.
+
+      # --- Brevo email OTP delivery + outbox drain (optional until set) ---
+      # 2525 = Brevo STARTTLS; Render blocks outbound 25/465/587.
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_PORT
+        sync: false
+      - key: SMTP_USERNAME
+        sync: false
+      - key: SMTP_PASSWORD
+        sync: false
+      - key: EMAIL_FROM_EMAIL
+        sync: false
+      - key: EMAIL_FROM_NAME
+        sync: false
+      # HTTPS API fallback when SMTP is blocked, plus the runner's shared secret.
+      - key: BREVO_API_KEY
+        sync: false
+      - key: JOB_RUNNER_TOKEN
+        sync: false
+      # Comma-separated proxy CIDRs allowed to set forwarding headers.
+      - key: TRUSTED_PROXY_IPS
+        sync: false
 
       # --- admin access, error reporting, email digest (optional) ---
       - key: ADMIN_EMAILS

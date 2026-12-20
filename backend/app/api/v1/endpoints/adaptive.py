@@ -9,7 +9,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 
-from app.api.v1.deps import current_user, require_admin, user_or_ip_key
+from app.api.v1.deps import get_verified_auth, require_admin, user_or_ip_key
 from app.core.database import get_db
 from app.core.exam_patterns import get_exam_pattern
 from app.core.rate_limit import limiter
@@ -46,7 +46,7 @@ async def get_quiz(
     subject: str = Query(..., pattern=r"^[A-Za-z0-9][A-Za-z0-9 &(),.'\-/-]{0,63}$", description="Subject domain"),
     topic: str = Query(..., pattern=r"^[A-Za-z0-9][A-Za-z0-9 &(),.'\-/-]{0,79}$", description="Specific syllabus topic"),
     count: int = Query(3, ge=1, le=10),
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """
@@ -91,7 +91,7 @@ async def get_quiz(
 async def submit_quiz(
     request: Request,
     payload: SubmitQuizPayload,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """
@@ -297,7 +297,7 @@ async def report_bad_question(
     request: Request,
     question_id: str,
     reason: str = Body(default="Ambiguous or incorrect answer key", embed=True),
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """
@@ -450,7 +450,7 @@ async def import_real_pyq_question(
 async def get_user_mastery(
     request: Request,
     exam_id: str,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """

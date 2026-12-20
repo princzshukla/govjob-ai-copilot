@@ -17,15 +17,16 @@ GET /eligibility.
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime, timezone
 from uuid import uuid4
 
 import pytest
-from sqlalchemy import delete
+from sqlalchemy import delete, update
 
 from app.api.v1.endpoints import candidate as candidate_module
 from app.api.v1.endpoints import eligibility as eligibility_module
 from app.core.database import AsyncSessionLocal
+from app.models.auth import User
 from app.models.exam import ExamNotification
 from app.schemas.candidate import ParsedResumeProfile
 
@@ -43,6 +44,13 @@ async def _register_and_login(client, email: str) -> None:
     assert resp.status_code == 201, resp.text
     resp = await client.post(LOGIN_URL, json={"email": email, "password": PASSWORD})
     assert resp.status_code == 200, resp.text
+    async with AsyncSessionLocal() as db:
+        await db.execute(
+            update(User)
+            .where(User.email == email)
+            .values(email_verified_at=datetime.now(timezone.utc))
+        )
+        await db.commit()
 
 def _profile_payload(**overrides) -> dict:
     payload = {

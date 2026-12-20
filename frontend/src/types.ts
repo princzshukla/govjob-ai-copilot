@@ -224,6 +224,8 @@ export interface UserOut {
   created_at: string;
   /** false for Google-only accounts (no password to change or confirm). */
   has_password: boolean;
+  /** true for Google accounts; password accounts must verify OTP. */
+  email_verified: boolean;
 }
 
 export interface AuthProviders {

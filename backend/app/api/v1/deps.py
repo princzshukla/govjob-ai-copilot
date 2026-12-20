@@ -34,9 +34,13 @@ async def _resolve_user(request: Request, db: AsyncSession) -> User | None:
     return await db.get(User, session.user_id)
 
 
+class EmailNotVerifiedError(Exception):
+    """Signed-in account whose email address has not been verified yet."""
+
+
 async def require_admin(request: Request, db: AsyncSession = Depends(get_db)) -> User:
-    """current_user + ADMIN_EMAILS allowlist. Empty allowlist = nobody is admin."""
-    user = await current_user(request, db)
+    """get_verified_auth + ADMIN_EMAILS allowlist. Empty allowlist = nobody is admin."""
+    user = await get_verified_auth(request, db)
     allowlist = {
         e.strip().lower()
         for e in settings.ADMIN_EMAILS.split(",")
@@ -60,6 +64,16 @@ async def current_user(request: Request, db: AsyncSession = Depends(get_db)) -> 
     return user
 
 
+async def get_verified_auth(
+    request: Request, db: AsyncSession = Depends(get_db)
+) -> User:
+    """current_user, but unverified accounts are rejected with a 403."""
+    user = await current_user(request, db)
+    if user.email_verified_at is None:
+        raise EmailNotVerifiedError()
+    return user
+
+
 async def optional_current_user(
     request: Request, db: AsyncSession = Depends(get_db)
 ) -> User | None:
@@ -70,15 +84,30 @@ async def optional_current_user(
     return user
 
 
+async def optional_verified_user(
+    request: Request, db: AsyncSession = Depends(get_db)
+) -> User | None:
+    """Like optional_current_user, but unverified users count as guests.
+
+    state.user_id is deliberately not set for unverified users so rate limits
+    fall back to the client IP bucket instead of their account bucket.
+    """
+    user = await _resolve_user(request, db)
+    if user is None or user.email_verified_at is None:
+        return None
+    request.state.user_id = user.id
+    return user
+
+
 def user_or_ip_key(request: Request) -> str:
     """Rate-limit key: the account when logged in, otherwise the client IP.
 
     current_user/optional_current_user run as dependencies before the endpoint
     (and therefore before slowapi's check), so state.user_id is already set.
-    The IP fallback goes through ``client_key`` (Cloudflare's
-    ``CF-Connecting-IP`` / Vercel's forwarded-for when an edge marker is
-    present) rather than the raw connection address, which behind
-    Cloudflare -> Vercel -> Render is a proxy hop shared/rotated per request.
+    The IP fallback goes through ``client_key``, which resolves the rightmost
+    untrusted ``X-Forwarded-For`` hop when the direct peer is in
+    ``TRUSTED_PROXY_IPS`` (Render proxy/loopback + Cloudflare ranges); edge
+    headers are not trusted.
     """
     user_id = getattr(request.state, "user_id", None)
     if user_id is not None:

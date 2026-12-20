@@ -7,7 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from starlette.concurrency import run_in_threadpool
 
 from app.api.v1.cookies import clear_session_cookie
-from app.api.v1.deps import current_user, user_or_ip_key
+from app.api.v1.deps import current_user, get_verified_auth, user_or_ip_key
 from app.core.database import get_db
 from app.core.rate_limit import limiter
 from app.core.security import hash_password, verify_password
@@ -32,7 +32,7 @@ INVALID_PASSWORD = "Invalid password"
 @router.patch("/me", response_model=UserOut)
 async def update_me(
     payload: UserUpdate,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> UserOut:
     """Edit the signed-in user's display name.
@@ -49,7 +49,7 @@ async def update_me(
 @router.patch("/me/phone", response_model=UserOut)
 async def update_phone(
     payload: PhoneUpdate,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> UserOut:
     """Profile completion for Google-only accounts (and editable by anyone)."""
@@ -72,7 +72,7 @@ async def update_phone(
 async def change_password(
     request: Request,
     payload: ChangePasswordIn,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> dict[str, str]:
     if user.password_hash is None:

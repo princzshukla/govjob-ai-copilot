@@ -9,7 +9,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.v1.deps import current_user, user_or_ip_key
+from app.api.v1.deps import get_verified_auth, user_or_ip_key
 from app.core.caching import set_public_cache
 from app.core.rate_limit import limiter
 from app.core.seed import SEED_EXAMS, _absolute_http_url
@@ -220,7 +220,7 @@ async def create_exam_roadmap(
     request: Request,
     exam_id: str,
     target_weeks: int = Query(default=12, ge=4, le=52),
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """
@@ -382,7 +382,7 @@ async def report_wrong_eligibility_result(
 @limiter.limit("4/hour", key_func=user_or_ip_key)
 async def sync_live_government_jobs(
     request: Request,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """

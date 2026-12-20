@@ -6,8 +6,10 @@ suite, the existing test is named in the comment; this file fills the gaps or
 makes an obligation explicit in one place.
 """
 
+from datetime import datetime, timezone
+
 import pytest
-from sqlalchemy import func, select
+from sqlalchemy import func, select, update
 
 from app.api.v1.endpoints import eligibility as eligibility_endpoint
 from app.core.database import AsyncSessionLocal
@@ -37,6 +39,13 @@ async def _register(client, email: str = EMAIL, password: str = PASSWORD):
         REGISTER_URL, json={"email": email, "password": password, "full_name": "Appendix A"}
     )
     assert resp.status_code == 201, resp.text
+    async with AsyncSessionLocal() as db:
+        await db.execute(
+            update(User)
+            .where(User.email == email)
+            .values(email_verified_at=datetime.now(timezone.utc))
+        )
+        await db.commit()
 
 
 async def _login(client, email: str = EMAIL, password: str = PASSWORD):

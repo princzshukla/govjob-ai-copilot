@@ -27,6 +27,7 @@ const STATIC_ROUTES = [
   { path: "/roadmap", file: "roadmap/index.html" },
   { path: "/tools/photo-signature-resizer", file: "tools/photo-signature-resizer/index.html" },
   { path: "/privacy", file: "privacy/index.html" },
+  { path: "/verify-email", file: "verify-email/index.html" },
   { path: "/404", file: "404.html" },
 ];
 

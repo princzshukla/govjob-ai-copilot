@@ -14,14 +14,16 @@ from groq import RateLimitError as GroqRateLimitError
 from slowapi import _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 
+from app.api.v1.deps import EmailNotVerifiedError
 from app.api.v1.endpoints import (adaptive, admit_cards, admin, analytics, auth, candidate,
-                                  discovery, eligibility, google, job_discoveries,
+                                  discovery, eligibility, google, job_discoveries, jobs,
                                   jobs_watchdog_api, lifecycle, notifications, user_data,
                                   users)
 from app.core.config import settings
 from app.core.logging_config import configure_logging
 from app.core.rate_limit import client_key, limiter
 from app.core.tasks import admit_link_check_loop, exam_deadline_expiry_loop, session_cleanup_loop
+from app.services import email_delivery
 from app.services.coverage_watchdog import coverage_watchdog_loop
 from app.services.jobs_watchdog import jobs_watchdog_loop
 from app.services.llm_errors import (
@@ -71,6 +73,20 @@ async def lifespan(_app: FastAPI):
         logger.warning(
             "Neon direct endpoint detected — use the '-pooler' host in "
             "DATABASE_URL to avoid connection exhaustion under load"
+        )
+    if settings.ENVIRONMENT == "production" and not email_delivery.delivery_configured():
+        logger.warning(
+            "Email delivery is not configured (SMTP_HOST/EMAIL_FROM_EMAIL or "
+            "BREVO_API_KEY missing) — verification emails will queue unsent"
+        )
+    if (
+        settings.ENVIRONMENT == "production"
+        and email_delivery.delivery_configured()
+        and not settings.JOB_RUNNER_TOKEN
+    ):
+        logger.warning(
+            "JOB_RUNNER_TOKEN is not configured — the scheduled email outbox "
+            "drain endpoint is disabled and queued mail will not be retried"
         )
 
     # Idempotent seed: insert any missing SEED_EXAMS rows at startup (never
@@ -180,6 +196,19 @@ app.add_exception_handler(LLMRateLimited, _llm_rate_limited_handler)
 app.add_exception_handler(GroqRateLimitError, _llm_rate_limited_handler)
 
 
+async def _email_not_verified_handler(_request: Request, _exc: Exception):
+    return JSONResponse(
+        status_code=403,
+        content={
+            "code": "email_not_verified",
+            "detail": "Please verify your email to continue.",
+        },
+    )
+
+
+app.add_exception_handler(EmailNotVerifiedError, _email_not_verified_handler)
+
+
 @app.middleware("http")
 async def security_headers(request: Request, call_next):
     """Baseline hardening headers on every response.
@@ -267,6 +296,7 @@ app.include_router(google.router, prefix="/api/v1")
 app.include_router(users.router, prefix="/api/v1")
 app.include_router(user_data.router, prefix="/api/v1")
 app.include_router(admin.router, prefix="/api/v1")
+app.include_router(jobs.router, prefix="/api/v1")
 app.include_router(adaptive.router, prefix="/api/v1/adaptive", tags=["Adaptive Preparation"])
 app.include_router(admit_cards.router, prefix="/api/v1")
 app.include_router(lifecycle.router, prefix="/api/v1")

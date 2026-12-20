@@ -15,6 +15,7 @@ import { ToastHost } from "./components/rozgar/Toast";
 import { PrivacyPage } from "./components/rozgar/PrivacyPage";
 import { NotFound } from "./components/rozgar/NotFound";
 import { AdmitCardPage, JobPage, LifecycleDetailPage } from "./pages/DetailPages";
+import { VerifyEmailPage } from "./pages/VerifyEmailPage";
 
 /** `/?tab=admit` and friends forward to the real path, without a reload. */
 function HomeRoute() {
@@ -48,6 +49,7 @@ export function AppRoutes() {
         element={<TabRoute tab="Photo & Signature" />}
       />
       <Route path="/privacy" element={<PrivacyPage />} />
+      <Route path="/verify-email" element={<VerifyEmailPage />} />
       {HUBS.map((hub) => (
         <Route key={hub.path} path={hub.path} element={<SeoHubPage path={hub.path} />} />
       ))}

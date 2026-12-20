@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from "react";
+import { useNavigate } from "react-router-dom";
 import { Modal } from "./Modal";
 import { useAuth } from "../../lib/auth";
 import { startGoogleSignIn } from "../../lib/api";
@@ -34,6 +35,7 @@ export function AuthModal() {
   } = useAuth();
   const [mode, setMode] = useState(authModalMode);
   useEffect(() => setMode(authModalMode), [authModalMode]);
+  const navigate = useNavigate();
 
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -68,13 +70,12 @@ export function AuthModal() {
 
     setBusy(true);
     try {
-      if (isRegister) {
-        await signUp(name.trim(), email.trim(), password, phone.trim() || undefined);
-      } else {
-        await signIn(email.trim(), password);
-      }
+      const user = isRegister
+        ? await signUp(name.trim(), email.trim(), password, phone.trim() || undefined)
+        : await signIn(email.trim(), password);
       setPassword("");
       closeAuthModal();
+      if (!user.email_verified) navigate("/verify-email");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Something went wrong.");
     } finally {

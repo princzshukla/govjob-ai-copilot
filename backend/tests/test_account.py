@@ -1,5 +1,7 @@
+from datetime import datetime, timezone
+
 import httpx
-from sqlalchemy import func, select
+from sqlalchemy import func, select, update
 
 from app.core.config import settings
 from app.core.database import AsyncSessionLocal
@@ -33,6 +35,13 @@ async def _register_and_login(client, email: str = EMAIL, password: str = PASSWO
     assert resp.status_code == 201, resp.text
     login = await client.post(LOGIN_URL, json={"email": email, "password": password})
     assert login.status_code == 200, login.text
+    async with AsyncSessionLocal() as db:
+        await db.execute(
+            update(User)
+            .where(User.email == email)
+            .values(email_verified_at=datetime.now(timezone.utc))
+        )
+        await db.commit()
 
 
 async def _second_session(email: str = EMAIL, password: str = PASSWORD) -> httpx.AsyncClient:

@@ -15,7 +15,7 @@ from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.v1.deps import current_user, user_or_ip_key
+from app.api.v1.deps import get_verified_auth, user_or_ip_key
 from app.core.database import get_db
 from app.core.rate_limit import limiter
 from app.models.auth import User
@@ -105,7 +105,7 @@ async def _get_owned_roadmap(
 
 @router.get("/profile", response_model=CandidateProfileOut)
 async def get_profile(
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> CandidateProfileOut:
     row = await _get_profile_row(db, user.id)
@@ -121,7 +121,7 @@ async def get_profile(
 async def put_profile(
     request: Request,
     payload: CandidateProfileIn,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> CandidateProfileOut:
     """Merge update: only fields present in the payload are changed.
@@ -148,7 +148,7 @@ async def put_profile(
 @router.get("/roadmaps/{exam_id}", response_model=RoadmapConcreteOut)
 async def get_roadmap(
     exam_id: str,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> RoadmapConcreteOut:
     row = await db.scalar(
@@ -173,7 +173,7 @@ async def get_roadmap(
 @router.get("/roadmaps/{roadmap_id}/progress", response_model=ProgressOut)
 async def get_progress(
     roadmap_id: str,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> ProgressOut:
     roadmap = await _get_owned_roadmap(db, user.id, roadmap_id)
@@ -187,7 +187,7 @@ async def set_week_done(
     request: Request,
     roadmap_id: str,
     payload: WeekToggleIn,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> ProgressOut:
     roadmap = await _get_owned_roadmap(db, user.id, roadmap_id)
@@ -225,7 +225,7 @@ async def set_week_done(
 async def claim_draft(
     request: Request,
     payload: ClaimDraftIn,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ) -> ClaimDraftOut:
     """Attach a guest's parsed/completed draft to the signed-in user — once.

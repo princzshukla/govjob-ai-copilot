@@ -98,6 +98,34 @@ class Settings(BaseSettings):
     # cookie is domain-scoped, so start and callback must share a domain).
     FRONTEND_URL: str = "https://www.rozgarboard.in"
 
+    # --- Email OTP delivery (Brevo SMTP, optional HTTPS API fallback) ---
+    # Empty defaults keep deploys/tests working without mail credentials; the
+    # outbox queues mail and the runner drains it once SMTP is configured.
+    # Never log these values (SMTP_PASSWORD / BREVO_API_KEY are secrets).
+    SMTP_HOST: str = ""
+    # 2525 = Brevo STARTTLS; Render blocks outbound 25/465/587.
+    SMTP_PORT: int = 2525
+    SMTP_USERNAME: str = ""
+    SMTP_PASSWORD: str = ""
+    EMAIL_FROM_EMAIL: str = ""
+    EMAIL_FROM_NAME: str = "RozgarBoard"
+    # Optional HTTPS fallback when outbound SMTP is unavailable.
+    BREVO_API_KEY: str = ""
+    # Shared secret for the scheduled outbox-drain runner endpoint.
+    JOB_RUNNER_TOKEN: str = ""
+    # Comma-separated CIDRs trusted to append forwarding headers (Render/
+    # loopback + Cloudflare edge ranges). Peers outside these ranges can never
+    # spoof a client IP.
+    TRUSTED_PROXY_IPS: str = (
+        "10.0.0.0/8,127.0.0.1/32,::1/128,"
+        "173.245.48.0/20,103.21.244.0/22,103.22.200.0/22,103.31.4.0/22,"
+        "141.101.64.0/18,108.162.192.0/18,190.93.240.0/20,188.114.96.0/20,"
+        "197.234.240.0/22,198.41.128.0/17,162.158.0.0/15,104.16.0.0/13,"
+        "104.24.0.0/14,172.64.0.0/13,131.0.72.0/22,"
+        "2400:cb00::/32,2606:4700::/32,2803:f800::/32,2405:b500::/32,"
+        "2405:8100::/32,2a06:98c0::/29,2c0f:f248::/32"
+    )
+
     @model_validator(mode="after")
     def derive_cookie_security(self) -> "Settings":
         samesite = self.COOKIE_SAMESITE.strip().lower()

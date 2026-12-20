@@ -20,7 +20,10 @@ from app.core.database import DB_CONNECT_ARGS, Base, db_url
 config = context.config
 
 if config.config_file_name is not None:
-    fileConfig(config.config_file_name)
+    # Keep application loggers alive when migrations run in-process (tests):
+    # the default disable_existing_loggers=True silences them for the rest of
+    # the process.
+    fileConfig(config.config_file_name, disable_existing_loggers=False)
 
 # NOTE: pass the URL directly (offline) or via create_async_engine (online).
 # Do NOT do config.set_main_option("sqlalchemy.url", db_url) — it goes through

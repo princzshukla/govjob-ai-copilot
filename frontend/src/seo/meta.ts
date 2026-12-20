@@ -62,6 +62,11 @@ const PAGES: Record<string, Partial<PageMeta>> = {
     description: "How RozgarBoard handles your data, cookies and account information.",
     robots: "index, follow",
   },
+  "/verify-email": {
+    title: "Verify your email — RozgarBoard",
+    description: "Enter the 6-digit code we emailed you to activate your account.",
+    robots: "noindex, nofollow",
+  },
   "/404": {
     title: "Page Not Found — RozgarBoard",
     description: "The page you were looking for could not be found.",

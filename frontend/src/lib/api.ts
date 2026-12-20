@@ -210,6 +210,18 @@ export function buildProfilePayload(
   return out;
 }
 
+export class ApiError extends Error {
+  readonly status: number;
+  readonly code?: string;
+
+  constructor(message: string, status: number, code?: string) {
+    super(message);
+    this.name = "ApiError";
+    this.status = status;
+    this.code = code;
+  }
+}
+
 // Global 401 handler: registered once by the app to flip the UI to signed-out
 // state when the session really is gone.
 type UnauthorizedHandler = () => void;
@@ -217,6 +229,17 @@ let unauthorizedHandler: UnauthorizedHandler | null = null;
 
 export function setUnauthorizedHandler(handler: UnauthorizedHandler | null): void {
   unauthorizedHandler = handler;
+}
+
+// Global 403 handler for unverified accounts: the app redirects to the
+// verification page whenever a business endpoint rejects the session.
+type EmailVerificationHandler = () => void;
+let emailVerificationHandler: EmailVerificationHandler | null = null;
+
+export function setEmailVerificationHandler(
+  handler: EmailVerificationHandler | null,
+): void {
+  emailVerificationHandler = handler;
 }
 
 async function fetchWithTimeout(input: string, init?: RequestInit): Promise<Response> {
@@ -262,20 +285,30 @@ async function callApi<T>(path: string, init?: RequestInit): Promise<T> {
         void confirmLoggedOut();
       }
       const body: unknown = await res.json().catch(() => ({}));
-      throw new Error(
+      throw new ApiError(
         detailToMessage(
           (body as { detail?: unknown }).detail,
           "Not authenticated. Please sign in.",
         ),
+        401,
       );
     }
     if (!res.ok) {
       const body: unknown = await res.json().catch(() => ({}));
-      throw new Error(
+      const record = (
+        body && typeof body === "object" ? body : {}
+      ) as { detail?: unknown; code?: unknown };
+      const code = typeof record.code === "string" ? record.code : undefined;
+      if (res.status === 403 && code === "email_not_verified") {
+        emailVerificationHandler?.();
+      }
+      throw new ApiError(
         detailToMessage(
-          (body as { detail?: unknown }).detail,
+          record.detail,
           `Server returned HTTP ${res.status}: ${res.statusText}`,
         ),
+        res.status,
+        code,
       );
     }
     // 204 No Content must not be parsed as JSON.
@@ -389,6 +422,18 @@ export async function getMe(): Promise<UserOut | null> {
   if (res.status === 401) return null;
   if (!res.ok) throw new Error(`Could not load the session user (HTTP ${res.status})`);
   return (await res.json()) as UserOut;
+}
+
+export function confirmEmailCode(code: string): Promise<{ message: string }> {
+  return callApi<{ message: string }>("/auth/verify-email/confirm", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ code }),
+  });
+}
+
+export function resendEmailCode(): Promise<void> {
+  return callApi<void>("/auth/verify-email/resend", { method: "POST" });
 }
 
 /* ---------------- account ---------------- */
@@ -511,6 +556,20 @@ export async function getMyRoadmap(examId: string): Promise<SavedRoadmap | null>
     throw new Error("Not authenticated. Please sign in.");
   }
   if (res.status === 404) return null;
+  if (res.status === 403) {
+    const body: unknown = await res.json().catch(() => ({}));
+    const record = (
+      body && typeof body === "object" ? body : {}
+    ) as { code?: unknown };
+    if (record.code === "email_not_verified") {
+      emailVerificationHandler?.();
+      throw new ApiError(
+        "Please verify your email to continue.",
+        403,
+        "email_not_verified",
+      );
+    }
+  }
   if (!res.ok) throw new Error(`Could not load your roadmap (HTTP ${res.status})`);
   return (await res.json()) as SavedRoadmap;
 }

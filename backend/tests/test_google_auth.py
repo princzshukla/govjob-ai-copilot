@@ -1,10 +1,14 @@
 """Custom Google sign-in: authorization code + PKCE, no third-party auth service."""
 
+from datetime import datetime, timezone
 from urllib.parse import parse_qs, urlparse
 
 import pytest
+from sqlalchemy import update
 
 from app.core.config import settings
+from app.core.database import AsyncSessionLocal
+from app.models.auth import User
 from app.services import google_oauth as google
 
 CLIENT_ID = "test-client.apps.googleusercontent.com"
@@ -178,6 +182,7 @@ async def test_new_google_user_gets_session_and_profile_step(client, monkeypatch
     assert body["email"] == "google@example.com"
     assert body["phone"] is None
     assert body["has_password"] is False
+    assert body["email_verified"] is True
 
 
 @pytest.mark.asyncio
@@ -219,6 +224,13 @@ async def test_duplicate_phone_returns_409(client):
         },
     )
     assert second.status_code == 201
+    async with AsyncSessionLocal() as db:
+        await db.execute(
+            update(User)
+            .where(User.email == "other@example.com")
+            .values(email_verified_at=datetime.now(timezone.utc))
+        )
+        await db.commit()
     phone = await client.patch("/api/v1/users/me/phone", json={"phone": "9876543210"})
     assert phone.status_code == 409
 

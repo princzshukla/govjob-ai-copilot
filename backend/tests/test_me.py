@@ -1,8 +1,11 @@
+from datetime import datetime, timezone
+
 import pytest
-from sqlalchemy import func, select
+from sqlalchemy import func, select, update
 
 from app.api.v1.endpoints import eligibility as eligibility_endpoint
 from app.core.database import AsyncSessionLocal
+from app.models.auth import User
 from app.models.candidate import CandidateProfile
 from app.models.progress import RoadmapProgress
 from app.models.roadmap import SavedRoadmap
@@ -41,6 +44,13 @@ async def _register_and_login(client, email: str = EMAIL):
     assert resp.status_code == 201, resp.text
     login = await client.post(LOGIN_URL, json={"email": email, "password": PASSWORD})
     assert login.status_code == 200, login.text
+    async with AsyncSessionLocal() as db:
+        await db.execute(
+            update(User)
+            .where(User.email == email)
+            .values(email_verified_at=datetime.now(timezone.utc))
+        )
+        await db.commit()
 
 
 # ------------------------------------------------------------- Profile

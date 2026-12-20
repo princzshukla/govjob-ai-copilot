@@ -96,6 +96,12 @@ class PhoneUpdate(_PhoneMixin):
     phone: str = Field(min_length=1)
 
 
+class VerifyEmailIn(BaseModel):
+    # No regex: invalid shapes must reach the endpoint and return its uniform
+    # 400 message rather than a validation 422.
+    code: str = Field(max_length=64)
+
+
 class UserOut(BaseModel):
     id: int
     email: EmailStr
@@ -104,5 +110,6 @@ class UserOut(BaseModel):
     created_at: datetime
     # Lets the UI hide "change password" for Google-only accounts.
     has_password: bool = True
+    email_verified: bool = False
 
     model_config = ConfigDict(from_attributes=True)

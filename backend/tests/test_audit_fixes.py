@@ -5,14 +5,16 @@ the registration/profile flows that these phases implemented.
 """
 
 import json
+from datetime import datetime, timezone
 from types import SimpleNamespace
 
 import pytest
-from sqlalchemy import func, select
+from sqlalchemy import func, select, update
 
 from app.api.v1.endpoints import eligibility as eligibility_endpoint  # noqa: F401  (ensures import order matches conftest)
 from app.core.database import AsyncSessionLocal
 from app.models.adaptive import QuestionBank, TopicMastery
+from app.models.auth import User
 from app.services import quiz_service
 
 REGISTER_URL = "/api/v1/auth/register"
@@ -37,6 +39,13 @@ async def _register_and_login(client, email: str = EMAIL):
         REGISTER_URL, json={"email": email, "password": PASSWORD, "full_name": "Audit Student"}
     )
     assert resp.status_code == 201, resp.text
+    async with AsyncSessionLocal() as db:
+        await db.execute(
+            update(User)
+            .where(User.email == email)
+            .values(email_verified_at=datetime.now(timezone.utc))
+        )
+        await db.commit()
 
 
 def _question_bank_row(**overrides) -> QuestionBank:

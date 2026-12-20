@@ -228,7 +228,7 @@ runs `migrate.py` before starting Uvicorn.
 | `RATE_LIMIT_STORAGE_URL` | Must be shared (`redis://...`) in production. |
 | `COOKIE_SECURE=true` | HTTPS-only session cookie. |
 | `CORS_ORIGINS` | Exact frontend origins; never `*` with credentials. |
-| `FORWARDED_ALLOW_IPS` | Trusted proxy address/CIDR for correct per-IP rate limits. |
+| `TRUSTED_PROXY_IPS` | Proxy CIDRs trusted for forwarded client IPs in `app.core.rate_limit`; uvicorn proxy headers are disabled (default covers Render loopback + Cloudflare). |
 
 Optional: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_ADMIN_CHAT_ID`, `LLM_FALLBACK_*`,
 `GOOGLE_*` (all five), `SENTRY_DSN`, `MAIL_*`, `WORKER_DAILY_TOKEN_BUDGET`.

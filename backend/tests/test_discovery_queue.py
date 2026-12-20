@@ -27,7 +27,12 @@ async def db():
 
 
 async def _admin_token(db) -> str:
-    user = User(email=ADMIN_EMAIL, full_name="Discovery Admin", password_hash="unused")
+    user = User(
+        email=ADMIN_EMAIL,
+        full_name="Discovery Admin",
+        password_hash="unused",
+        email_verified_at=datetime.now(timezone.utc),
+    )
     db.add(user)
     await db.flush()
     token = f"tok-{uuid4().hex}"

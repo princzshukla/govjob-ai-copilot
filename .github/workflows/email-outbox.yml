@@ -1,0 +1,44 @@
+name: Email outbox drain
+
+# Hourly drain of queued transactional email (verification codes). Secrets live
+# in the GitHub repo settings; when the token is absent the job is skipped.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drain:
+    runs-on: ubuntu-latest
+    env:
+      JOB_RUNNER_TOKEN: ${{ secrets.JOB_RUNNER_TOKEN }}
+      API_BASE_URL: ${{ vars.API_BASE_URL || 'https://govjob-ai-copilot.onrender.com' }}
+    steps:
+      - name: Skip when token is not configured
+        if: env.JOB_RUNNER_TOKEN == ''
+        run: echo "JOB_RUNNER_TOKEN not configured — email outbox drain skipped."
+      - name: Drain email outbox
+        if: env.JOB_RUNNER_TOKEN != ''
+        run: |
+          for attempt in 1 2 3 4; do
+            status=$(curl -sS -o /tmp/email-outbox-response.json -w "%{http_code}" \
+              --max-time 90 \
+              -X POST \
+              -H "Authorization: Bearer ${JOB_RUNNER_TOKEN}" \
+              "${API_BASE_URL}/api/v1/jobs/run") || status="000"
+            echo "Attempt ${attempt}: HTTP ${status}"
+            echo "Response body:"
+            cat /tmp/email-outbox-response.json 2>/dev/null || true
+            echo
+            if [ "$status" = "200" ]; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 4 ]; then
+              sleep 15
+            fi
+          done
+          echo "Email outbox drain failed after 4 attempts" >&2
+          exit 1

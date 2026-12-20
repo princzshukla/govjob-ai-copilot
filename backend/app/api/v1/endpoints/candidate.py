@@ -7,7 +7,7 @@ from fastapi import APIRouter, Depends, File, HTTPException, Query, Request, Upl
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.v1.deps import current_user, optional_current_user, user_or_ip_key
+from app.api.v1.deps import get_verified_auth, optional_verified_user, user_or_ip_key
 from app.api.v1.endpoints.eligibility import DEFAULT_TOPICS, _ensure_seed_exams
 from app.core.database import get_db
 from app.core.rate_limit import limiter
@@ -57,7 +57,7 @@ def _ensure_profile_access(profile: CandidateProfile | None, user: User | None) 
 async def upload_and_parse_resume(
     request: Request,
     file: UploadFile = File(...),
-    _user: User | None = Depends(optional_current_user),
+    _user: User | None = Depends(optional_verified_user),
 ):
     if file.content_type not in ALLOWED_CONTENT_TYPES:
         raise HTTPException(
@@ -124,7 +124,7 @@ async def save_candidate_profile(
         default=None,
         description="Pass an existing profile_id to update instead of creating a new record",
     ),
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """
@@ -183,7 +183,7 @@ async def save_candidate_profile(
 @router.get("/profile/{profile_id}", response_model=CandidateProfileResponse)
 async def get_candidate_profile(
     profile_id: str,
-    user: User | None = Depends(optional_current_user),
+    user: User | None = Depends(optional_verified_user),
     db: AsyncSession = Depends(get_db),
 ):
     """Fetches a persisted candidate profile from PostgreSQL."""
@@ -224,7 +224,7 @@ async def check_saved_profile_eligibility(
         default="ssc-cgl-general",
         description="Exam ID used to calculate Plan-B syllabus overlap percentages",
     ),
-    user: User | None = Depends(optional_current_user),
+    user: User | None = Depends(optional_verified_user),
     db: AsyncSession = Depends(get_db),
 ):
     """

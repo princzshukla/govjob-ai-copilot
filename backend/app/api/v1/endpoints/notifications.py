@@ -8,7 +8,7 @@ from sqlalchemy import delete, or_, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.api.v1.deps import current_user, user_or_ip_key
+from app.api.v1.deps import get_verified_auth, user_or_ip_key
 from app.core.config import settings
 from app.core.database import get_db
 from app.core.rate_limit import limiter
@@ -54,7 +54,7 @@ def _extract_code(text: str) -> str | None:
 @limiter.limit("10/hour", key_func=user_or_ip_key)
 async def start_telegram_link(
     request: Request,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """Create a short-lived code the user sends to the bot.
@@ -95,7 +95,7 @@ async def start_telegram_link(
 @limiter.limit("120/hour", key_func=user_or_ip_key)
 async def get_telegram_status(
     request: Request,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     link = await db.scalar(select(TelegramLink).where(TelegramLink.user_id == user.id))
@@ -112,7 +112,7 @@ async def get_telegram_status(
 @limiter.limit("10/hour", key_func=user_or_ip_key)
 async def unlink_telegram(
     request: Request,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     await db.execute(delete(TelegramLink).where(TelegramLink.user_id == user.id))
@@ -186,7 +186,7 @@ async def telegram_webhook(
 async def trigger_deadline_alert(
     request: Request,
     payload: AlertRequest,
-    user: User = Depends(current_user),
+    user: User = Depends(get_verified_auth),
     db: AsyncSession = Depends(get_db),
 ):
     """Send a reminder to the session user's verified Telegram chat only."""
