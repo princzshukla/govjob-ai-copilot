@@ -495,12 +495,12 @@
   },
   {
     "id": "ssc-grade-c-stenographer-ldce-cc1e28",
-    "title": "SSC Grade C Stenographer (LDCE) Online Form 2026 (320 Vacancy) (SSC)",
+    "title": "SSC Grade C Stenographer LDCE 2026 — 320 tentative posts (serving Stenographer Grade D only, not open to general public; online last date extended to 22 Dec, printed form by 5 Jan)",
     "organizing_body": "Staff Selection Commission",
     "post_type": "SSC",
     "notification_date": "2026-11-17",
-    "application_start_date": null,
-    "application_deadline": "2026-12-08",
+    "application_start_date": "2026-11-17",
+    "application_deadline": "2026-12-22",
     "exam_date": null,
     "official_pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
     "apply_url": "https://ssc.gov.in/",
@@ -509,7 +509,7 @@
     "verification_status": "check_required",
     "min_age": 18,
     "max_age_general": 60,
-    "age_cutoff_date": "2026-12-08",
+    "age_cutoff_date": "2026-12-22",
     "allowed_degrees": [
       "Any Graduate"
     ],
@@ -519,7 +519,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-11-30"
+    "last_checked_at": "2026-12-20"
   },
   {
     "id": "csir-igib-technician-online-f-1be40a",
@@ -2207,9 +2207,9 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Uttar Pradesh",
-    "allows_final_year": false,
     "topics": [],
-    "last_checked_at": "2026-12-05"
+    "last_checked_at": "2026-12-05",
+    "allows_final_year": false
   },
   {
     "id": "nscl-various-posts-2026-177",
@@ -3863,6 +3863,212 @@
       "12th",
       "Any Graduate",
       "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "nlc-apprentice-2026-544",
+    "title": "NLC India Apprentice 2026 — 544 seats (Advt L&DC/05/2026; Graduate Apprentice 394, Technician Apprentice 150; BE/BTech or Diploma passed 2022-2026, TN/AP/Telangana/Kerala/Karnataka/Puducherry candidates, NATS; training only)",
+    "organizing_body": "NLC India Limited (NLCIL), Neyveli",
+    "post_type": "PSU / Apprentice",
+    "notification_date": "2026-12-20",
+    "application_start_date": null,
+    "application_deadline": "2027-01-06",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.nlcindia.in",
+    "source_url": "https://www.nlcindia.in",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-01-06",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "ksfes-fire-2026-490",
+    "title": "Karnataka KSFES Fire Fighter & Fire Station Officer 2026 — 490 posts (Fire Fighter 470: SSLC with Kannada, men only; Fire Station Officer 20: BSc with Chemistry; fee by 23 Dec)",
+    "organizing_body": "Karnataka State Fire and Emergency Services (KSFES) via Karnataka Examinations Authority (KEA)",
+    "post_type": "State Govt / Fire Services",
+    "notification_date": "2026-11-19",
+    "application_start_date": "2026-11-23",
+    "application_deadline": "2026-12-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 31,
+    "age_cutoff_date": "2026-12-22",
+    "allowed_degrees": [
+      "10th",
+      "B.Sc"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "kfd-beat-forester-2026-450",
+    "title": "Karnataka Forest Beat Forester / Forest Guard 2026 — 450 posts (355 Residual Parent Cadre + 95 Kalyana Karnataka; II PUC / 12th pass or equivalent; fee by 23 Dec)",
+    "organizing_body": "Karnataka Forest Department (KFD) via Karnataka Examinations Authority (KEA)",
+    "post_type": "State Govt / Forest Guard",
+    "notification_date": "2026-11-17",
+    "application_start_date": "2026-11-23",
+    "application_deadline": "2026-12-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://aranya.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-12-22",
+    "allowed_degrees": [
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "sambhajinagar-kotwal-282",
+    "title": "Chhatrapati Sambhajinagar Mahsul Sevak (Kotwal) 2026 — 282 posts (4th pass, local resident of taluka applied for, one taluka only; honorarium Rs 15,000/month; exam 17 Jan; apply by 31 Dec to be safe as portal timetable differs)",
+    "organizing_body": "Collector Office, Chhatrapati Sambhajinagar, Maharashtra",
+    "post_type": "State Govt / Revenue Servant (Kotwal)",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2026-12-19",
+    "application_deadline": "2027-01-03",
+    "exam_date": "2027-01-17",
+    "official_pdf_url": null,
+    "apply_url": "https://kotwalcsn.recruitonline.in",
+    "source_url": "https://kotwalcsn.recruitonline.in",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 41,
+    "age_cutoff_date": "2027-01-03",
+    "allowed_degrees": [
+      "8th Pass",
+      "10th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Maharashtra",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "gmc-guwahati-assistant-27",
+    "title": "Guwahati Municipal Corporation Assistant 2026 — 27 contract posts (Office Assistant 15: graduate + computer/Assamese typing; Multi Purpose Assistant 12: graduate with Statistics + PGDCA; Assam permanent residents with Employment Exchange registration; opens 21 Dec)",
+    "organizing_body": "Guwahati Municipal Corporation (GMC), Assam",
+    "post_type": "State Govt / Municipal Corporation (Contract)",
+    "notification_date": "2026-12-18",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-11",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://gmc.xamtechinnovation.com",
+    "source_url": "https://gmc.assam.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 26,
+    "max_age_general": 37,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Assam",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "chikkaballapur-court-45",
+    "title": "Chikkaballapur District Court 2026 — 45 posts (Notification ADM.01/2026; Peon 16, Process Server 11, Typist 9, Stenographer Gr-III 6, Typist-Copyist 3; Kannada/English typing for typist posts; fee by 22 Jan)",
+    "organizing_body": "Office of the Principal District and Sessions Judge, Chikkaballapur, Karnataka",
+    "post_type": "State Govt / District Court",
+    "notification_date": "2026-12-09",
+    "application_start_date": "2026-12-19",
+    "application_deadline": "2027-01-19",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://chikkaballapur.dcourts.gov.in/online-recruitment/",
+    "source_url": "https://chikkaballapur.dcourts.gov.in/online-recruitment/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-19",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "rrc-secr-sports-2026-46",
+    "title": "RRC South East Central Railway Sports Quota 2026-27 — 46 posts (Employment Notice RRC/SECR/02/2026; Group C 21 + Group D 25; sportspersons only with prescribed sports achievements)",
+    "organizing_body": "Railway Recruitment Cell (RRC), South East Central Railway, Bilaspur",
+    "post_type": "Railway / Sports Quota",
+    "notification_date": "2026-12-19",
+    "application_start_date": "2026-12-19",
+    "application_deadline": "2027-01-18",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://secr.indianrailways.gov.in",
+    "source_url": "https://secr.indianrailways.gov.in",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 25,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "ITI",
+      "Any Graduate"
     ],
     "allowed_streams": [
       "Any"
