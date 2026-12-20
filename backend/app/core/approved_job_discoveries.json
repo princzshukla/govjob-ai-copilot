@@ -3686,5 +3686,190 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "mdl-apprentice-2026-200",
+    "title": "Mazagon Dock (MDL) Apprentice 2026-27 — 200 seats (Advt MDLATS/02/2026; Engg Graduate 110, General Graduate 60, Diploma 30; passed on/after 1 Apr 2022, NATS required; training only)",
+    "organizing_body": "Mazagon Dock Shipbuilders Limited (MDL), Mumbai",
+    "post_type": "PSU / Apprentice",
+    "notification_date": "2026-12-16",
+    "application_start_date": "2026-12-17",
+    "application_deadline": "2027-01-06",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://mazagondock.in/app/mdlapprentice",
+    "source_url": "https://mazagondock.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 27,
+    "age_cutoff_date": "2027-03-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Com",
+      "BCA",
+      "BBA",
+      "Diploma",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "ecil-executive-gm-2026-27",
+    "title": "ECIL Executive & General Manager 2026 — 27 posts (Advt 13/2026: 20 posts; Advt 14/2026: 7 GM backlog OBC/SC/ST; experienced only, hard copy by 15 Jan)",
+    "organizing_body": "Electronics Corporation of India Limited (ECIL), Hyderabad",
+    "post_type": "PSU / Executive",
+    "notification_date": "2026-12-19",
+    "application_start_date": "2026-12-19",
+    "application_deadline": "2027-01-08",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.ecil.co.in/",
+    "source_url": "https://www.ecil.co.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 55,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Specialist / Post-Wise",
+      "Any Graduate",
+      "Any Post Graduate",
+      "MBA",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "army-508-abw-apprentice-2026",
+    "title": "508 Army Base Workshop Chheoki Prayagraj ITI Apprentice 2026 — Motor Mechanic, Fitter, Welder (seats not stated in notice; 1-year training)",
+    "organizing_body": "508 Army Base Workshop, Chheoki, Prayagraj (Indian Army)",
+    "post_type": "Defence / ITI Apprentice",
+    "notification_date": "2026-12-11",
+    "application_start_date": "2026-12-11",
+    "application_deadline": "2026-12-27",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.apprenticeshipindia.gov.in/",
+    "source_url": "https://www.apprenticeshipindia.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-27",
+    "allowed_degrees": [
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "niper-hyd-nonfaculty-2026-7",
+    "title": "NIPER Hyderabad Non-Faculty 2026 — 7 regular posts (Notification NIPER-HYD/2026/ADM/NON-FAC/01; Registrar, Finance Officer, Asst Gr-II, Jr Technical Asst & others; hard copy by 20 Jan)",
+    "organizing_body": "National Institute of Pharmaceutical Education and Research (NIPER), Hyderabad",
+    "post_type": "Central Govt / Non-Faculty",
+    "notification_date": "2026-12-12",
+    "application_start_date": "2026-12-12",
+    "application_deadline": "2027-01-10",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://niperhyd.ac.in/Careers_of_NIPER_Hyderabad.html",
+    "source_url": "https://niperhyd.ac.in/Careers_of_NIPER_Hyderabad.html",
+    "verified_on": "2026-12-20",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-01-10",
+    "allowed_degrees": [
+      "Specialist / Post-Wise",
+      "Any Graduate",
+      "Any Post Graduate",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "esic-imo-grade2-2026-871",
+    "title": "ESIC Insurance Medical Officer Grade-II 2026 — 871 posts (only UPSC CMSE-2025 candidates on Pratibha Setu portal; offline Speed Post by 1 Feb, remote areas 8 Feb)",
+    "organizing_body": "Employees' State Insurance Corporation (ESIC), New Delhi",
+    "post_type": "Central Govt / Medical Officer",
+    "notification_date": "2026-12-03",
+    "application_start_date": "2026-12-03",
+    "application_deadline": "2027-02-01",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.esic.gov.in/",
+    "source_url": "https://www.esic.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2025-08-01",
+    "allowed_degrees": [
+      "MBBS"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "cihts-non-teaching-03-2026-45",
+    "title": "CIHTS Sarnath Non-Teaching 2026 — 45 posts (Advt CIHTS/Admn./Rectt./03/2026; Librarian, LDC, UDC, Driver, Library Attendant & others; hard copy by 14 Jan)",
+    "organizing_body": "Central Institute of Higher Tibetan Studies (CIHTS), Sarnath, Varanasi",
+    "post_type": "Central Govt / Non-Teaching",
+    "notification_date": "2026-12-05",
+    "application_start_date": "2026-12-05",
+    "application_deadline": "2027-01-04",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cihtsnt.samarth.edu.in",
+    "source_url": "https://cihts.ac.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2027-01-04",
+    "allowed_degrees": [
+      "Specialist / Post-Wise",
+      "12th",
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
   }
 ]
