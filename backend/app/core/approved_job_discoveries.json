@@ -1069,16 +1069,16 @@
     "post_type": "Central Govt / PSU",
     "notification_date": "2026-11-24",
     "application_start_date": null,
-    "application_deadline": "2027-01-22",
+    "application_deadline": "2026-12-19",
     "exam_date": null,
     "official_pdf_url": null,
-    "apply_url": null,
-    "source_url": "https://www.freejobalert.com/articles/bel-recruitment-2026-apply-online-for-23-field-operation-engineer-project-engineer-and-more-posts-3084034",
+    "apply_url": "https://bel-india.in/",
+    "source_url": "https://bel-india.in/",
     "verified_on": null,
     "verification_status": "check_required",
     "min_age": 18,
     "max_age_general": 45,
-    "age_cutoff_date": "2027-01-22",
+    "age_cutoff_date": "2026-12-19",
     "allowed_degrees": [
       "B.Tech",
       "BE",
@@ -1091,7 +1091,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-11-30"
+    "last_checked_at": "2026-12-20"
   },
   {
     "id": "icar-iior-various-posts-walk-04fc1b",
@@ -3508,5 +3508,183 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-19"
+  },
+  {
+    "id": "appsc-group2-2026-720",
+    "title": "APPSC Group-II Services 2026 — 720 posts (Notification 37/2026; last date extended to 21 Dec, no further extension)",
+    "organizing_body": "Andhra Pradesh Public Service Commission (APPSC), Vijayawada",
+    "post_type": "State Govt / Group-II Services",
+    "notification_date": "2026-11-10",
+    "application_start_date": "2026-11-10",
+    "application_deadline": "2026-12-21",
+    "exam_date": "2027-02-21",
+    "official_pdf_url": null,
+    "apply_url": "https://psc.ap.gov.in/",
+    "source_url": "https://psc.ap.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 44,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "Bachelor's Degree",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Andhra Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "hprca-asst-forest-guard-468",
+    "title": "HPRCA Assistant Forest Guard 2026 — 468 posts (Advt 20/2026; 12th pass, bonafide Himachali + circle resident; 218 open + 250 Van Mitra, engagement basis)",
+    "organizing_body": "Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur",
+    "post_type": "State Govt / Forest Guard (Engagement)",
+    "notification_date": "2026-12-19",
+    "application_start_date": "2026-12-26",
+    "application_deadline": "2027-01-27",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://hprca.hp.gov.in/",
+    "source_url": "https://hprca.hp.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "12th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Himachal Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "mandya-district-court-102",
+    "title": "Mandya District Court 2026 — 102 posts (Notification DR 01/2026; Peon 39, Process Server 35, Data Entry Asst 15, Typist-Copyist 8, Stenographer 5; Kannada required)",
+    "organizing_body": "Office of the Principal District and Sessions Judge, Mandya, Karnataka",
+    "post_type": "State Govt / District Court",
+    "notification_date": "2026-12-15",
+    "application_start_date": "2026-12-17",
+    "application_deadline": "2027-01-20",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://mandya.dcourts.gov.in/online-recruitment/",
+    "source_url": "https://mandya.dcourts.gov.in/online-recruitment/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-20",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "pdunippd-cdeic-2026-100",
+    "title": "PDUNIPPD CDEIC Contractual Posts 2026 — 100 posts (Advt 01/2026; Nurse, Therapist, Special Educator, DEO & others; email by 22 Dec, hard copy by Speed Post by 23 Dec; 11-month contract)",
+    "organizing_body": "Pt. Deendayal Upadhyaya National Institute for Persons with Physical Disabilities (Divyangjan), New Delhi",
+    "post_type": "Central Govt / Contractual (Rehabilitation)",
+    "notification_date": "2026-12-10",
+    "application_start_date": "2026-12-10",
+    "application_deadline": "2026-12-23",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://pdunippd.nic.in/",
+    "source_url": "https://pdunippd.nic.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-12-23",
+    "allowed_degrees": [
+      "Any Graduate",
+      "B.Sc",
+      "Diploma",
+      "12th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "ippb-deputation-2026-285",
+    "title": "IPPB Assistant Manager & Junior Associate 2026 — 285 posts on deputation only (serving govt/PSU employees only, not for freshers; apply 21 Dec–10 Jan)",
+    "organizing_body": "India Post Payments Bank (IPPB), New Delhi",
+    "post_type": "Banking / Deputation",
+    "notification_date": "2026-12-15",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-10",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+    "source_url": "https://ippbonline.bank.in/en/web/ippb/current-openings",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 20,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-10-01",
+    "allowed_degrees": [
+      "Bachelor's Degree",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
+  },
+  {
+    "id": "rcf-unionised-2026-7",
+    "title": "RCF Unionised Category Posts 2026 — 7 posts (Advt 05122026; Crane Operator 3, Nurse 1, X-Ray Technician 1, Boiler Operator 2; 2 yrs experience required)",
+    "organizing_body": "Rashtriya Chemicals and Fertilizers Limited (RCF), Trombay / Thal",
+    "post_type": "PSU / Unionised Category",
+    "notification_date": "2026-12-15",
+    "application_start_date": "2026-12-19",
+    "application_deadline": "2027-01-02",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://rcfltd.com/hrrecruitment/recruitment-1",
+    "source_url": "https://rcfltd.com/hrrecruitment/recruitment-1",
+    "verified_on": "2026-12-20",
+    "verification_status": "verified",
+    "min_age": 18,
+    "max_age_general": 31,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "Diploma",
+      "B.Sc"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-20"
   }
 ]
