@@ -326,9 +326,13 @@ export function JobCard({
                 href={applyHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-11 items-center rounded-lg bg-saffron px-4 text-[13.5px] font-bold text-white hover:bg-ink"
+                className={
+                  closed
+                    ? "inline-flex h-11 items-center rounded-lg border-2 border-ink px-4 text-[13.5px] font-bold text-ink"
+                    : "inline-flex h-11 items-center rounded-lg bg-saffron px-4 text-[13.5px] font-bold text-white hover:bg-ink"
+                }
               >
-                Apply on official portal ↗
+                {closed ? "Official portal (closed)" : "Apply on official portal ↗"}
               </a>
             )}
             {exam.pdfUrl && (

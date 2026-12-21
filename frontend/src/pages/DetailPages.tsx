@@ -1,7 +1,12 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useParams } from "react-router-dom";
 import type { AdmitCard, ExamNotification, LifecycleNotice } from "../types";
-import { formatDateIN, toFeedLifecycleNotice, type FeedLifecycleNotice } from "../lib/exams";
+import {
+  formatDateIN,
+  todayIST,
+  toFeedLifecycleNotice,
+  type FeedLifecycleNotice,
+} from "../lib/exams";
 import { slugFor } from "../lib/slug";
 import { getPrerenderData } from "../lib/prerender-data";
 import { getAdmitCardByKey, getExamByKey, getLifecycleNoticeByKey, getLifecycleNotices } from "../lib/api";
@@ -9,8 +14,13 @@ import { safeUrl } from "../lib/safeUrl";
 import { examPageForExamId } from "../seo/exam-pages";
 import { jobFaqs } from "../seo/faq";
 
-const todayIST = () =>
-  new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+function initialTodayIST(generatedAt?: string): string {
+  if (generatedAt) {
+    const d = new Date(generatedAt);
+    if (!Number.isNaN(d.getTime())) return todayIST(d);
+  }
+  return todayIST();
+}
 
 function MissingNotice() {
   return (
@@ -154,6 +164,20 @@ export function JobPage() {
   const [exam, setExam] = useState<ExamNotification | null>(
     () => data?.exam ?? data?.exams?.find((e) => slugFor(e.title, e.id) === key) ?? null,
   );
+  const [today, setToday] = useState<string>(() => initialTodayIST(data?.generatedAt));
+  useEffect(() => {
+    const refresh = () => setToday(todayIST());
+    refresh();
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") refresh();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    window.addEventListener("focus", refresh);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("focus", refresh);
+    };
+  }, []);
   const [missing, setMissing] = useState(false);
   const [lifecycleNotices, setLifecycleNotices] = useState<FeedLifecycleNotice[]>(
     () =>
@@ -210,7 +234,7 @@ export function JobPage() {
 
   const faqs = jobFaqs(exam);
   const examGuide = examPageForExamId(exam.id);
-  const closed = exam.application_deadline < todayIST();
+  const closed = exam.application_deadline < today;
   const related = (data?.exams ?? [])
     .filter((e) => e.id !== exam.id && e.organizing_body === exam.organizing_body)
     .slice(0, 4);

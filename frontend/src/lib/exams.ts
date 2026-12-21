@@ -59,12 +59,24 @@ function parseLocalDate(iso: string): Date | null {
   return Number.isNaN(d.getTime()) ? null : d;
 }
 
-export function daysUntil(iso: string): number {
+export function daysUntil(iso: string, now: Date = new Date()): number {
   const d = parseLocalDate(iso);
   if (!d) return 0;
-  const now = new Date();
-  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  // Compare calendar dates in IST (the backend's window_state timezone too),
+  // so a UTC build server and an IST browser never disagree near midnight.
+  const today = parseLocalDate(todayIST(now));
+  if (!today) return 0;
   return Math.ceil((d.getTime() - today.getTime()) / DAY_MS);
+}
+
+/** Calendar date in IST as YYYY-MM-DD (deadlines close at end-of-day IST). */
+export function todayIST(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
 }
 
 export function formatDateIN(iso: string | null): string {
@@ -78,11 +90,11 @@ export function formatDateIN(iso: string | null): string {
   });
 }
 
-function hoursSince(iso: string | null): number | null {
+function hoursSince(iso: string | null, now: Date = new Date()): number | null {
   if (!iso) return null;
   const d = parseLocalDate(iso);
   if (!d) return null;
-  return (Date.now() - d.getTime()) / 3_600_000;
+  return (now.getTime() - d.getTime()) / 3_600_000;
 }
 
 function coercePercentage(v: ExamNotification["min_percentage"]): number | null {
@@ -94,8 +106,8 @@ function coercePercentage(v: ExamNotification["min_percentage"]): number | null 
   return Number.isFinite(n) && n > 0 ? n : null;
 }
 
-export function toFeedExam(e: ExamNotification): FeedExam {
-  const postedHours = hoursSince(e.notification_date);
+export function toFeedExam(e: ExamNotification, now: Date = new Date()): FeedExam {
+  const postedHours = hoursSince(e.notification_date, now);
   return {
     id: e.id,
     title: e.title,
@@ -108,7 +120,7 @@ export function toFeedExam(e: ExamNotification): FeedExam {
     cutoffDate: e.age_cutoff_date,
     examDate: e.exam_date,
     lastDateISO: e.application_deadline,
-    deadlineDays: daysUntil(e.application_deadline),
+    deadlineDays: daysUntil(e.application_deadline, now),
     isNew: postedHours !== null && postedHours >= 0 && postedHours < 72,
     topics: e.topics ?? [],
     degrees: e.allowed_degrees ?? [],
@@ -129,10 +141,13 @@ export function toFeedExam(e: ExamNotification): FeedExam {
  * (deadlineDays 0 from an unparseable date) sort with today's closings —
  * the publish gate requires a deadline, so this is only a fallback.
  */
-export function toOpenFeedExams(list: ExamNotification[]): FeedExam[] {
+export function toOpenFeedExams(
+  list: ExamNotification[],
+  now: Date = new Date(),
+): FeedExam[] {
   return list
     .filter((e) => e.is_active && e.window_state !== "closed")
-    .map(toFeedExam)
+    .map((e) => toFeedExam(e, now))
     .filter((e) => e.deadlineDays >= 0)
     .sort(
       (a, b) =>
@@ -140,6 +155,31 @@ export function toOpenFeedExams(list: ExamNotification[]): FeedExam[] {
         a.lastDateISO.localeCompare(b.lastDateISO) ||
         a.title.localeCompare(b.title),
     );
+}
+
+/** Total open notifications closing within N days (not capped to visible cards). */
+export function countClosingWithin(exams: FeedExam[], withinDays: number): number {
+  return exams.filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= withinDays).length;
+}
+
+/**
+ * Closing-soon rail: real total + the soonest few cards to display.
+ * The badge/footer must use `total`, never `items.length`.
+ */
+export function getClosingSoonExams(
+  exams: FeedExam[],
+  withinDays = 10,
+  limit = 5,
+): { items: FeedExam[]; total: number } {
+  const matching = exams
+    .filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= withinDays)
+    .sort(
+      (a, b) =>
+        a.deadlineDays - b.deadlineDays ||
+        a.lastDateISO.localeCompare(b.lastDateISO) ||
+        a.title.localeCompare(b.title),
+    );
+  return { items: matching.slice(0, limit), total: matching.length };
 }
 
 /* ---------- admit cards ---------- */

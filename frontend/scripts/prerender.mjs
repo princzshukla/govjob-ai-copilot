@@ -8,6 +8,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { dedupeRoutes, guardLastmod, todayIST } from "./lib/route-utils.mjs";
 
 const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 const DIST = join(ROOT, "dist");
@@ -138,16 +139,21 @@ for (const notice of data.lifecycleNotices) {
   });
 }
 
-const routes = [
+const rawRoutes = [
   ...STATIC_ROUTES,
   ...HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
   ...EXAM_PAGES.map((page) => ({ path: page.path, file: `${page.path.slice(1)}/index.html` })),
   ...TOOL_HUBS.map((hub) => ({ path: hub.path, file: `${hub.path.slice(1)}/index.html` })),
   ...detailRoutes,
 ];
+const routes = dedupeRoutes(rawRoutes);
+if (routes.length !== rawRoutes.length) {
+  console.warn(`prerender: dropped ${rawRoutes.length - routes.length} duplicate route(s)`);
+}
 const template = await readFile(join(DIST, "index.html"), "utf8");
 const manifest = [];
-const today = new Date().toISOString().slice(0, 10);
+const today = todayIST();
+const generatedAt = new Date().toISOString();
 
 for (const route of routes) {
   // Detail pages only need their own record plus a few related links. Shipping
@@ -181,6 +187,7 @@ for (const route of routes) {
   } else {
     pageData = { ...data, path: route.path };
   }
+  pageData = { ...pageData, generatedAt };
   const { html } = render(route.path, pageData);
 
   const meta = metaFor(route.path, route.kind ? {
@@ -226,7 +233,7 @@ for (const route of routes) {
 
   manifest.push({
     path: route.path,
-    lastmod: route.lastmod || today,
+    lastmod: guardLastmod(route.lastmod, today),
     noindex: /noindex/i.test(meta.robots),
   });
 }

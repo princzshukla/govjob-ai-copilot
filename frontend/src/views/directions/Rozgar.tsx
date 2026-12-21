@@ -19,6 +19,8 @@ import {
   Search as SearchIcon,
 } from "lucide-react";
 import {
+  countClosingWithin,
+  getClosingSoonExams,
   toOpenFeedExams,
   toFeedAdmitCard,
   toFeedLifecycleNotice,
@@ -31,7 +33,7 @@ import { getExams, getAdmitCards, getLifecycleNotices } from "../../lib/api";
 import { safeUrl } from "../../lib/safeUrl";
 import { loadEligibilityResult, saveEligibilityResult } from "../../lib/draft";
 import { useAuth } from "../../lib/auth";
-import type { EligibilityCheckResponse } from "../../types";
+import type { EligibilityCheckResponse, ExamNotification } from "../../types";
 import { PATH_FOR_TAB, type Tab } from "../../routes";
 import { getPrerenderData } from "../../lib/prerender-data";
 import { ADS_ENABLED, AD_FREQUENCY, SPONSORED_JOBS, type AdLayout } from "../../lib/ads";
@@ -85,6 +87,16 @@ const FILTER_CHIPS: { id: Chip; label: string }[] = [
 ];
 
 const MOBILE_PAGE_SIZE = 15;
+
+/** Build instant baked by prerender so hydration matches SSR before the live-clock refresh. */
+function initialReferenceNow(): number {
+  const raw = getPrerenderData()?.generatedAt;
+  if (raw) {
+    const ms = Date.parse(raw);
+    if (Number.isFinite(ms)) return ms;
+  }
+  return Date.now();
+}
 
 /* ------------------------------------------------------------------ */
 
@@ -497,15 +509,23 @@ function FilterChips({ active, onChange }: { active: Chip; onChange: (c: Chip) =
   );
 }
 
-function MobileClosingSoon({ exams, loading }: { exams: FeedExam[]; loading: boolean }) {
+function MobileClosingSoon({
+  exams,
+  total,
+  loading,
+}: {
+  exams: FeedExam[];
+  total: number;
+  loading: boolean;
+}) {
   return (
     <section className="border-b border-line bg-paper px-4 py-5 md:hidden">
       <div className="flex items-baseline justify-between gap-3">
         <h2 className="flex items-baseline gap-2 text-[20px] font-extrabold tracking-tight text-ink">
           Closing Soon
-          {exams.length > 0 && (
+          {total > 0 && (
             <span className="rounded-full bg-ink px-2 py-0.5 font-mono text-[12px] font-bold tabular-nums text-white">
-              {exams.length}
+              {total}
             </span>
           )}
         </h2>
@@ -514,7 +534,7 @@ function MobileClosingSoon({ exams, loading }: { exams: FeedExam[]; loading: boo
       <div className="no-scrollbar -mx-4 mt-3 flex snap-x snap-mandatory gap-2 overflow-x-auto px-4 pb-2">
         {loading ? (
           <div className="h-20 w-[240px] shrink-0 animate-pulse rounded-lg bg-cream" />
-        ) : exams.length === 0 ? (
+        ) : total === 0 ? (
           <div className="rounded-lg border border-line bg-[#fbfaf7] px-4 py-3 text-[13px] text-ink/55">
             Nothing closes in the next 10 days.
           </div>
@@ -617,10 +637,18 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
   const [chip, setChip] = useState<Chip>("all");
   const [accountOpen, setAccountOpen] = useState(false);
 
-  const [exams, setExams] = useState<FeedExam[] | null>(() => {
-    const data = getPrerenderData();
-    return data?.exams ? toOpenFeedExams(data.exams) : null;
-  });
+  // Keep raw API rows and derive the open feed from a clock value. The initial
+  // clock is the prerender build instant (so hydration matches SSR); after
+  // mount it switches to the real current time, dropping any rows whose
+  // deadlines passed since the page was built.
+  const [rawExams, setRawExams] = useState<ExamNotification[] | null>(
+    () => getPrerenderData()?.exams ?? null,
+  );
+  const [nowMs, setNowMs] = useState<number>(initialReferenceNow);
+  const exams = useMemo(
+    () => (rawExams ? toOpenFeedExams(rawExams, new Date(nowMs)) : null),
+    [rawExams, nowMs],
+  );
   const [loadError, setLoadError] = useState<string | null>(null);
   const [retryCount, setRetryCount] = useState(0);
 
@@ -658,6 +686,22 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
   const [forceExpanded, setForceExpanded] = useState(false);
   const [loadMore, setLoadMore] = useState(false);
 
+  // Recompute deadlines against the real client clock right after hydration,
+  // and again whenever the tab becomes visible/focused.
+  useEffect(() => {
+    const refreshClock = () => setNowMs(Date.now());
+    refreshClock();
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") refreshClock();
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    window.addEventListener("focus", refreshClock);
+    return () => {
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("focus", refreshClock);
+    };
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     (async () => {
@@ -665,13 +709,14 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
       try {
         const res = await getExams();
         if (cancelled) return;
-        setExams(toOpenFeedExams(res.exams));
+        setRawExams(res.exams);
+        setNowMs(Date.now());
       } catch (err) {
         if (cancelled) return;
         setLoadError(err instanceof Error ? err.message : "Could not load notifications.");
         // Keep the prerendered list if the refresh fails - it is better than
         // replacing real content with an error state.
-        if (!getPrerenderData()?.exams) setExams(null);
+        if (!getPrerenderData()?.exams) setRawExams(null);
       }
     })();
     return () => {
@@ -783,17 +828,15 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
   // screens the tail is hidden with CSS until "Load more" is tapped.
   const visible = chipped;
 
-  const closingSoon = useMemo(
-    () =>
-      (exams ?? [])
-        .filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= 10)
-        .sort((a, b) => a.deadlineDays - b.deadlineDays)
-        .slice(0, 5),
+  const closingSoonSummary = useMemo(
+    () => getClosingSoonExams(exams ?? [], 10, 5),
     [exams],
   );
+  const closingSoon = closingSoonSummary.items;
+  const closingWithin10 = closingSoonSummary.total;
 
   const closingThisWeek = useMemo(
-    () => (exams ?? []).filter((e) => e.deadlineDays >= 0 && e.deadlineDays <= 7).length,
+    () => countClosingWithin(exams ?? [], 7),
     [exams],
   );
 
@@ -881,7 +924,11 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
       <div key={active} className="animate-[tab-in_.35s_ease-out]">
         {active === "Latest Jobs" && (
           <>
-            <MobileClosingSoon exams={closingSoon} loading={exams === null && !loadError} />
+            <MobileClosingSoon
+              exams={closingSoon}
+              total={closingWithin10}
+              loading={exams === null && !loadError}
+            />
             <div className={`mx-auto grid max-w-[1280px] gap-6 px-4 py-6 sm:px-5 ${ADS_ENABLED ? "lg:grid-cols-[288px_1fr_288px]" : "lg:grid-cols-[1fr_340px]"}`}>
               {ADS_ENABLED && (
                 <div className="hidden space-y-4 lg:block">
@@ -953,9 +1000,9 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
                 <div className="mb-4 flex items-baseline justify-between gap-3">
                   <p className="flex items-baseline gap-2 text-[22px] font-extrabold tracking-tight text-ink">
                     Closing Soon
-                    {closingSoon.length > 0 && (
+                    {closingWithin10 > 0 && (
                       <span className="rounded-full bg-ink px-2 py-0.5 font-mono text-[12px] font-bold tabular-nums text-white">
-                        {closingSoon.length}
+                        {closingWithin10}
                       </span>
                     )}
                   </p>
@@ -965,7 +1012,7 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
                   {exams === null && !loadError && (
                     <div className="h-16 animate-pulse rounded-lg bg-cream" aria-hidden="true" />
                   )}
-                  {exams !== null && closingSoon.length === 0 && (
+                  {exams !== null && closingWithin10 === 0 && (
                     <div className="rounded-lg border border-line bg-[#fbfaf7] px-4 py-4 text-[13px] text-ink/55">
                       Nothing closes in the next 10 days.
                     </div>
@@ -994,7 +1041,7 @@ export function Rozgar({ adLayout, tab }: { adLayout: AdLayout; tab: Tab }) {
                 </div>
                 {exams !== null && (
                   <p className="mt-4 text-[12px] text-ink/60">
-                    {closingSoon.length} notification{closingSoon.length === 1 ? "" : "s"} close within 10 days
+                    {closingWithin10} notification{closingWithin10 === 1 ? "" : "s"} close within 10 days
                   </p>
                 )}
               </aside>
