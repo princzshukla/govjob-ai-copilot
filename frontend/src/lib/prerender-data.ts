@@ -9,6 +9,8 @@ import type { ExamNotification, AdmitCard, LifecycleNotice } from "../types";
 
 export interface PrerenderData {
   path?: string;
+  /** Build instant (ISO) so hydration matches SSR before recomputing with the live clock. */
+  generatedAt?: string;
   exams?: ExamNotification[];
   admitCards?: AdmitCard[];
   lifecycleNotices?: LifecycleNotice[];

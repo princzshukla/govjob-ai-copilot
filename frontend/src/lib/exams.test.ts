@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { daysUntil, toFeedExam, toOpenFeedExams, toOpenLifecycleNotices } from "./exams";
+import {
+  countClosingWithin,
+  daysUntil,
+  getClosingSoonExams,
+  toFeedExam,
+  toOpenFeedExams,
+  toOpenLifecycleNotices,
+} from "./exams";
 import type { ExamNotification, LifecycleNotice } from "../types";
 
 function futureISO(days: number): string {
@@ -84,6 +91,59 @@ describe("toOpenFeedExams", () => {
   });
 });
 
+describe("homepage open count and closing-soon totals", () => {
+  const row = (over: Partial<ExamNotification>): ExamNotification => ({ ...base, ...over });
+  const now = new Date(2026, 11, 21, 12, 0, 0); // 21 Dec 2026 local
+
+  it("recomputes the open feed from real deadlines for the supplied clock", () => {
+    const rows = Array.from({ length: 84 }, (_, i) =>
+      row({
+        id: `job-${String(i).padStart(2, "0")}`, // <= 36 chars
+        application_deadline: i < 7 ? "2026-12-20" : "2026-12-31",
+      }),
+    );
+    const buildDay = new Date(2026, 11, 20, 12, 0, 0);
+    expect(toOpenFeedExams(rows, buildDay)).toHaveLength(84);
+
+    const nextDayOpen = toOpenFeedExams(rows, now);
+    expect(nextDayOpen).toHaveLength(77);
+    // The count must always equal the rows actually rendered.
+    expect(nextDayOpen.every((e) => e.deadlineDays >= 0)).toBe(true);
+  });
+
+  it("keeps a job with deadline today open (Last day), drops yesterday", () => {
+    const open = toOpenFeedExams(
+      [
+        row({ id: "yesterday", application_deadline: "2026-12-20" }),
+        row({ id: "today", application_deadline: "2026-12-21" }),
+      ],
+      now,
+    );
+    expect(open.map((e) => e.id)).toEqual(["today"]);
+    expect(open[0].deadlineDays).toBe(0);
+  });
+
+  it("reports the full closing-soon total while displaying only the top 5", () => {
+    const rows = Array.from({ length: 45 }, (_, i) =>
+      row({
+        id: `soon-${i}`,
+        application_deadline: `2026-12-${String(21 + (i % 10)).padStart(2, "0")}`,
+      }),
+    );
+    // Include rows that must not count: closed and beyond 10 days.
+    rows.push(
+      row({ id: "closed", application_deadline: "2026-12-20" }),
+      row({ id: "later", application_deadline: "2027-01-15" }),
+    );
+    const open = toOpenFeedExams(rows, now);
+    const summary = getClosingSoonExams(open, 10, 5);
+    expect(summary.total).toBe(45);
+    expect(summary.items).toHaveLength(5);
+    expect(summary.items.every((e) => e.deadlineDays >= 0 && e.deadlineDays <= 10)).toBe(true);
+    expect(countClosingWithin(open, 10)).toBe(45);
+  });
+});
+
 describe("toOpenLifecycleNotices", () => {
   const notice = (over: Partial<LifecycleNotice>): LifecycleNotice => ({
     id: "n1",
@@ -132,5 +192,12 @@ describe("daysUntil", () => {
       target.getDate(),
     ).padStart(2, "0")}`;
     expect(daysUntil(iso)).toBe(10);
+  });
+
+  it("uses the IST calendar date even when the clock is still on the previous UTC day", () => {
+    // 20 Dec 20:00 UTC = 21 Dec 01:30 IST
+    const now = new Date("2026-12-20T20:00:00Z");
+    expect(daysUntil("2026-12-20", now)).toBe(-1);
+    expect(daysUntil("2026-12-21", now)).toBe(0);
   });
 });
