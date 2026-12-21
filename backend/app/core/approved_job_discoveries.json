@@ -2208,8 +2208,7 @@
     "min_percentage": 0.0,
     "state_restriction": "Uttar Pradesh",
     "topics": [],
-    "last_checked_at": "2026-12-05",
-    "allows_final_year": false
+    "last_checked_at": "2026-12-05"
   },
   {
     "id": "nscl-various-posts-2026-177",
@@ -4632,6 +4631,238 @@
       "Any"
     ],
     "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "kea-ao-aao-2026-1386",
+    "title": "Karnataka KEA Agriculture Officer & Assistant Agriculture Officer 2026 — 1,386 Group-B posts (RPC 1,082 Advt ED/KEA/08/NeVi/2026 + Kalyana-Karnataka 304 Advt ED/KEA/09/NeVi/2026; revised notification 17 Dec; B.Sc Agriculture for 85% posts, listed allied B.Tech/B.Sc degrees for 15% posts, ICAR-recognised; age 18-40 general as on 31 Dec incl. one-time 5-year relaxation; fee by 1 Jan 2027; exam 23-24 Jan 2027)",
+    "organizing_body": "Karnataka Examinations Authority (KEA), Bengaluru",
+    "post_type": "State Govt / Karnataka / Agriculture",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2026-12-17",
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-12-31",
+    "allowed_degrees": [
+      "B.Sc Agriculture",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "gujarat-hc-steno-trans-237",
+    "title": "Gujarat High Court Translator & Stenographer Grade-II 2026 — 237 posts (Translator Group-C 6 RC/1304/2026(TR), English Stenographer Group-C High Court 99 RC/1304/2026(ES2), Gujarati Stenographer Group-B subordinate courts 58 RC/1434/2026(GS2), English Stenographer Group-B subordinate courts 74 RC/1434/2026(ES2); graduate + computer knowledge, shorthand 90-120 wpm by post; age 18-35 Group-C / 21-40 Group-B as on 20 Jan 2027; detailed advertisements 21 Dec, apply 28 Dec noon to 20 Jan 23:59 on HC-OJAS)",
+    "organizing_body": "High Court of Gujarat, Ahmedabad",
+    "post_type": "State Govt / Gujarat / Court",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-28",
+    "application_deadline": "2027-01-20",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://hc-ojas.gujarat.gov.in/",
+    "source_url": "https://gujarathighcourt.nic.in/currentopenings",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-20",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Gujarat",
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "naval-dockyard-vizag-app-320",
+    "title": "Naval Dockyard Visakhapatnam Designated Trade Apprentice 2027-28 — 320 seats in 15 ITI trades (Advt DAS(V)/01/26; Class 10 with 50% + ITI in relevant trade with 65%; minimum age 14 non-hazardous / 18 hazardous as on 2 May 2027, no upper age limit; register/apply on apprenticeship portal Establishment E08152800002 then post printed profile so it reaches DAS Visakhapatnam 530014 by 25 Jan 2027; 1-year training from 2 May 2027, no job guarantee)",
+    "organizing_body": "Naval Dockyard Apprentices School, Visakhapatnam (Ministry of Defence, Navy)",
+    "post_type": "Central Govt / Defence / Apprentice",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-25",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.apprenticeshipindia.gov.in/",
+    "source_url": "https://www.indiannavy.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 14,
+    "max_age_general": 99,
+    "age_cutoff_date": "2027-05-02",
+    "allowed_degrees": [
+      "10th Pass",
+      "ITI"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 50.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "appsc-diet-scert-lect-160",
+    "title": "APPSC Senior Lecturer DIET, Lecturer SCERT & Lecturer DIET 2026 — 160 posts (Notification 30/2026 dated 7 Dec; Senior Lecturer DIET 46, Lecturer SCERT 10, Lecturer DIET 104; subject PG 55% + M.Ed 50% or MA Education 50% with B.Ed by post, SCERT also NET/APSET or PhD; age 18-44 as on 1 July 2026; apply online by 31 Dec 23:55, OTPR required)",
+    "organizing_body": "Andhra Pradesh Public Service Commission (APPSC), Vijayawada",
+    "post_type": "State Govt / Andhra Pradesh / Teaching",
+    "notification_date": "2026-12-07",
+    "application_start_date": "2026-12-07",
+    "application_deadline": "2026-12-31",
+    "exam_date": null,
+    "official_pdf_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_DetailedNotification_07122026.pdf",
+    "apply_url": "https://psc.ap.gov.in/",
+    "source_url": "https://psc.ap.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 44,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "Any Post Graduate",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 55.0,
+    "state_restriction": "Andhra Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "nit-jalandhar-faculty-2026-86",
+    "title": "NIT Jalandhar Faculty 2026 — 86 regular posts (Advt 54/2026 to 90/2026; Assistant Professor Grade-II 43, Assistant Professor 17, Associate Professor 17, Professor 9 across departments, incl. 13 PwBD; first-division UG/PG + PhD in relevant discipline, experience by grade; apply online 22 Dec to 22 Jan midnight)",
+    "organizing_body": "Dr B R Ambedkar National Institute of Technology (NIT), Jalandhar",
+    "post_type": "Central Govt / Education / Faculty",
+    "notification_date": "2026-12-19",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.nitj.ac.in/",
+    "source_url": "https://www.nitj.ac.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2027-01-22",
+    "allowed_degrees": [
+      "PhD",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "kea-sericulture-2026-57",
+    "title": "Karnataka KEA Sericulture Department Group-C (Kalyana-Karnataka) 2026 — 57 posts (Advt ED/KEA/53/Ne.Vi/2026(KK); Sericulture Demonstrator 31, Sericulture Promoter 26; PUC/12th with Biology/Botany/Zoology by post; age 18-40 general as on 30 Dec incl. one-time 5-year relaxation; fee by 31 Dec)",
+    "organizing_body": "Karnataka Examinations Authority (KEA), Bengaluru",
+    "post_type": "State Govt / Karnataka / Group C",
+    "notification_date": "2026-12-08",
+    "application_start_date": "2026-12-08",
+    "application_deadline": "2026-12-30",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-12-30",
+    "allowed_degrees": [
+      "12th Pass"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "iocl-digboi-apprentice-34",
+    "title": "IOCL Digboi Refinery Apprentice 2026-27 (2nd cycle) — 34 tentative seats (Advt AOD-DR/TA-2026-27; Attendant Operator Chemical 24 + Boiler 2 for B.Sc PCM/Industrial Chemistry, Technician Chemical 5 + Instrumentation 2 for relevant diploma, Data Entry Operator 1 for 12th + skill certificate; 50% aggregate, age 18-24 as on 30 Nov 2026; apply NAPS/NATS + Microsoft Form by 1 Jan 17:00; training only)",
+    "organizing_body": "Indian Oil Corporation Limited (IOCL), AOD Digboi Refinery, Assam",
+    "post_type": "Central PSU / Apprentice",
+    "notification_date": "2026-12-18",
+    "application_start_date": "2026-12-18",
+    "application_deadline": "2027-01-01",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.apprenticeshipindia.gov.in/",
+    "source_url": "https://iocl.com/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 24,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "B.Sc",
+      "Diploma",
+      "12th Pass"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 50.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "barc-oces-dgfs-2027",
+    "title": "BARC Scientific Officer through OCES-2027 / DGFS-2027 — posts not stated in advertisement (CBC 48103/11/0009/2627; engineering graduates and science postgraduates in listed disciplines with 60% aggregate, final-year students may apply; age 18-26 general as on 1 Aug 2027; OCES 1-year course, DGFS 2-year M.Tech fellowship at IIT Bombay/Madras for engineering graduates; apply online by 12 Jan 2027, dates tentative - check portal, opening was repeatedly postponed to 21 Dec afternoon)",
+    "organizing_body": "Bhabha Atomic Research Centre (BARC) Training Schools, Department of Atomic Energy",
+    "post_type": "Central Govt / Scientific Officer",
+    "notification_date": "2026-12-12",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-12",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.barcocesexam.in/",
+    "source_url": "https://www.barcocesexam.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 26,
+    "age_cutoff_date": "2027-08-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "Any Post Graduate",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 60.0,
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-21"
