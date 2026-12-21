@@ -1693,21 +1693,21 @@
   },
   {
     "id": "bsf-ldce-si-online-form-2026-6ff6de",
-    "title": "BSF LDCE SI Online Form 2026 (1167 Vacancy) (BSF)",
+    "title": "BSF CAPF Sub Inspector (GD) LDCE 2026 — 1,167 posts (ITBP 430, CRPF 377, BSF 235, SSB 125; serving Constable/Head Constable/ASI GD and Constable Tradesmen of BSF, CRPF, ITBP, SSB only, not open recruitment; graduate + 4 years regular service; last date extended by corrigendum dated 1 Dec 2026 from 31 Dec 2026 to 15 Jan 2027 23:59)",
     "organizing_body": "Directorate General Border Security Force",
     "post_type": "Central Govt / PSU",
     "notification_date": "2026-11-11",
     "application_start_date": null,
-    "application_deadline": "2026-12-31",
+    "application_deadline": "2027-01-15",
     "exam_date": null,
     "official_pdf_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
-    "apply_url": "https://bsf.mha.gov.in",
-    "source_url": "https://www.freejobalert.com/articles/bsf-recruitment-2026-sub-inspector-gd-3080239",
+    "apply_url": "https://rectt.bsf.gov.in",
+    "source_url": "https://bsf.mha.gov.in",
     "verified_on": null,
     "verification_status": "check_required",
     "min_age": 18,
     "max_age_general": 32,
-    "age_cutoff_date": "2026-12-31",
+    "age_cutoff_date": "2027-01-15",
     "allowed_degrees": [
       "Any Graduate"
     ],
@@ -1717,7 +1717,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-11-30"
+    "last_checked_at": "2026-12-21"
   },
   {
     "id": "esic-various-posts-online-for-a8b685",
@@ -4575,6 +4575,64 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Delhi",
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "kea-app-agp-2026-320",
+    "title": "Karnataka KEA Assistant Public Prosecutor-cum-Assistant Government Pleader 2026 — 320 Group-B posts (268 Residual Parent Cadre Advt ED/KEA/51/2026 + 52 Kalyana-Karnataka Advt ED/KEA/52/2026; LLB + at least 3 years practice as advocate in civil and criminal courts; age 25-42 general, relaxation by category; pay Rs 69,250-1,34,200; last date extended from 15 Dec to 30 Dec 2026, fee also by 30 Dec; Kannada language test 2 Jan 2027 for non-exempt candidates)",
+    "organizing_body": "Karnataka Examinations Authority (KEA) for Department of Prosecutions and Government Litigations, Karnataka",
+    "post_type": "State Govt / Karnataka / Law / Group-B",
+    "notification_date": "2026-11-17",
+    "application_start_date": "2026-11-18",
+    "application_deadline": "2026-12-30",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 25,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-12-15",
+    "allowed_degrees": [
+      "Law (LLB / LLM)"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "wii-project-posts-2026-15",
+    "title": "Wildlife Institute of India (WII) Project Posts 2026 — 15 temporary posts (Advt WII/ADVT. 2/RP-CELL/December 2026; Project Associate-I 5, Project Associate-II 4, Senior Project Associate 3, Principal Project Associate 1, Project Assistant 1, Administrative Assistant 1 across 7 research projects; graduate to Master's/PhD in Life/Natural Sciences by post, experience by post; max age 35/40/50 by post; Rs 24,000-67,000 + HRA, project period 6-18 months, not permanent; apply online only, max 2 positions with separate fee)",
+    "organizing_body": "Wildlife Institute of India (WII), Dehradun (Ministry of Environment, Forest and Climate Change)",
+    "post_type": "Central Govt / Research / Project Contract",
+    "notification_date": "2026-12-15",
+    "application_start_date": "2026-12-15",
+    "application_deadline": "2026-12-29",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://wiirp.com/application.php",
+    "source_url": "https://www.wii.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2026-12-29",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-21"
   }
