@@ -4131,6 +4131,23 @@ def _absolute_http_url(value) -> str | None:
 
 _JOB_URL_FIELDS = ("apply_url", "official_pdf_url", "source_url")
 
+# exam_notifications column limits. One overlong value makes the whole
+# startup seed transaction roll back (same failure mode as the varchar(36)
+# id guard below), so truncate with a warning instead of blocking the batch.
+_JOB_TEXT_LIMITS = {"title": 255, "organizing_body": 100, "post_type": 50}
+
+
+def _truncate_job_text(exam: dict) -> None:
+    for field, limit in _JOB_TEXT_LIMITS.items():
+        value = exam.get(field)
+        if isinstance(value, str) and len(value) > limit:
+            logger.warning(
+                "truncating approved job discovery %r %s from %d to <=%d chars",
+                exam.get("id"), field, len(value), limit,
+            )
+            cut = value[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:—-(")
+            exam[field] = cut + "…"
+
 
 def load_approved_job_discoveries() -> list[dict]:
     try:
@@ -4148,6 +4165,7 @@ def load_approved_job_discoveries() -> list[dict]:
                     exam.get("id"),
                 )
                 continue
+            _truncate_job_text(exam)
             for field in _JOB_DATE_FIELDS:
                 if isinstance(exam.get(field), str):
                     exam[field] = date.fromisoformat(exam[field])
@@ -4182,6 +4200,7 @@ def record_approved_job_seed(item: dict) -> dict:
               else sorted(value) if isinstance(value, set) else value)
         for key, value in item.items()
     }
+    _truncate_job_text(serializable)
     # Never persist a non-absolute URL (e.g. a scraped /cdn-cgi/ e-mail link)
     # into the overlay — the loader drops them, but the file should be clean.
     for field in _JOB_URL_FIELDS:
