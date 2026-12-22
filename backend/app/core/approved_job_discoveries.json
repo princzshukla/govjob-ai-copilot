@@ -495,12 +495,12 @@
   },
   {
     "id": "ssc-grade-c-stenographer-ldce-cc1e28",
-    "title": "SSC Grade C Stenographer LDCE 2026 — 320 tentative posts (serving Stenographer Grade D only, not open to general public; online last date extended to 22 Dec, printed form by 5 Jan)",
+    "title": "SSC Grade C Stenographer LDCE 2026 — 320 tentative posts (serving Stenographer Grade D only, not open to general public; online last date extended again to 31 Dec 23:00, printed form by 14 Jan)",
     "organizing_body": "Staff Selection Commission",
     "post_type": "SSC",
     "notification_date": "2026-11-17",
     "application_start_date": "2026-11-17",
-    "application_deadline": "2026-12-22",
+    "application_deadline": "2026-12-31",
     "exam_date": null,
     "official_pdf_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
     "apply_url": "https://ssc.gov.in/",
@@ -519,7 +519,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-20"
+    "last_checked_at": "2026-12-22"
   },
   {
     "id": "csir-igib-technician-online-f-1be40a",
@@ -4866,5 +4866,150 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-21"
+  },
+  {
+    "id": "jkssb-je-mech-2026-127",
+    "title": "JKSSB Junior Engineer (Mechanical) 2026 — 127 posts (Advt 10 of 2026; Public Works R&B; 3-yr diploma/degree in Mechanical or Aeronautical/Automobile/Production; J&K domicile only; last date today 22 Dec 23:59)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "State Govt / Jammu and Kashmir / Engineering",
+    "notification_date": "2026-10-21",
+    "application_start_date": "2026-11-23",
+    "application_deadline": "2026-12-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "opsc-imo-2026-58",
+    "title": "OPSC Insurance Medical Officer 2026 — 58 Group-A posts (Advt 16 of 2026-27; MBBS + permanent Odisha medical registration + internship done; Odia required; 20 posts for women; last date 24 Dec 17:00)",
+    "organizing_body": "Odisha Public Service Commission (OPSC)",
+    "post_type": "State Govt / Odisha / Medical",
+    "notification_date": "2026-12-01",
+    "application_start_date": "2026-12-09",
+    "application_deadline": "2026-12-24",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.opsc.gov.in/",
+    "source_url": "https://www.opsc.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "MBBS"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Odisha",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "jkssb-je-civil-2026-458",
+    "title": "JKSSB Junior Engineer (Civil) 2026 — 458 posts (Advt 11 of 2026; Jal Shakti 282 + Public Works R&B 176; 3-yr diploma/degree in Civil or AMIE; J&K domicile only; fee by 29 Dec 23:59)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "State Govt / Jammu and Kashmir / Engineering",
+    "notification_date": "2026-10-27",
+    "application_start_date": "2026-11-30",
+    "application_deadline": "2026-12-29",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "hppsc-allied-services-2026-52",
+    "title": "HPPSC Subordinate Allied Services (Group-C) Exam 2026 — 52 posts (Advt 3-25/2026-PSC; Asst State Taxes & Excise Officer 42 regular + Election Kanungo 10 job trainee; graduate; HP matric/10+2 or bonafide Himachali)",
+    "organizing_body": "Himachal Pradesh Public Service Commission (HPPSC)",
+    "post_type": "State Govt / Himachal Pradesh / Group-C",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-18",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://hppsc.hp.gov.in/",
+    "source_url": "https://hppsc.hp.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Himachal Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "lssssb-ladakh-2026-300",
+    "title": "Ladakh LSSSSB Graduate-Level Recruitment 2026 — 300 UT-cadre posts (Advt LSSSSB/2026/01; 40 post codes LSB2601-2640 incl Accounts Assistant 45, Junior Assistant 27; post-wise degree; Ladakh domicile only)",
+    "organizing_body": "Ladakh Subordinate Services Staff Selection Board (LSSSSB)",
+    "post_type": "UT Govt / Ladakh / Graduate Level",
+    "notification_date": "2026-12-18",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://lssssb.ladakh.gov.in/",
+    "source_url": "https://lssssb.ladakh.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Ladakh",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
   }
 ]
