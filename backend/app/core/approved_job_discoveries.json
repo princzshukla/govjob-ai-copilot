@@ -5197,5 +5197,156 @@
     "state_restriction": "Meghalaya",
     "topics": [],
     "last_checked_at": "2026-12-22"
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Andhra Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-22",
+    "id": "ap-police-si-pc-2026-1534",
+    "title": "Andhra Pradesh Police SI & Constable 2026 — 1,534 posts (SI 378: degree, age 21–<29; Constable/Fireman/Warder 1,156: Intermediate, age 18–<26, Fireman/Warder <34, as on 1 Jul 2026; extended last date 26 Dec 17:00)",
+    "organizing_body": "State Level Police Recruitment Board (SLPRB), Andhra Pradesh",
+    "post_type": "State Govt / Andhra Pradesh / Police",
+    "notification_date": "2026-09-16",
+    "application_start_date": "2026-11-27",
+    "application_deadline": "2026-12-26",
+    "apply_url": "https://slprb.ap.gov.in/",
+    "source_url": "https://slprb.ap.gov.in/",
+    "min_age": 18,
+    "max_age_general": 34,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "12th",
+      "Any Graduate"
+    ]
+  },
+  {
+    "exam_date": "2027-03-02",
+    "official_pdf_url": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-22",
+    "id": "cuet-pg-2027-nta",
+    "title": "CUET PG 2027 (NTA) — PG admission entrance, central & participating universities (apply 21 Dec–11 Jan 23:50; late fee 12–15 Jan; correction 16–18 Jan; exam from 2 Mar 2027 CBT; eligibility university-wise)",
+    "organizing_body": "National Testing Agency (NTA)",
+    "post_type": "Admission / Entrance Exam",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-11",
+    "apply_url": "https://nta.gov.in/exams/cuet-pg/",
+    "source_url": "https://nta.gov.in/exams/cuet-pg/",
+    "min_age": 18,
+    "max_age_general": 99,
+    "age_cutoff_date": "2027-01-11",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Punjab",
+    "topics": [],
+    "last_checked_at": "2026-12-22",
+    "id": "gndu-amritsar-2026-66",
+    "title": "GNDU Amritsar Teaching & Non-Teaching 2026 — 66 posts (Advt 15/2026; Clerk-cum-Jr DEO 25, Security Guard 25, Asst Professor 10, others 6 incl. Conductor walk-in 31 Dec; post-wise qualification; online by 8 Jan, hard copy 18 Jan)",
+    "organizing_body": "Guru Nanak Dev University (GNDU), Amritsar",
+    "post_type": "State Govt / Punjab / University",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-08",
+    "apply_url": "https://digital.gndu.ac.in/",
+    "source_url": "https://digital.gndu.ac.in/",
+    "min_age": 18,
+    "max_age_general": 52,
+    "age_cutoff_date": "2027-01-08",
+    "allowed_degrees": [
+      "10th",
+      "Any Graduate",
+      "Any Post Graduate",
+      "Ph.D"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-22",
+    "id": "aiims-patna-faculty-2026-42",
+    "title": "AIIMS Patna Faculty 2026 — 42 posts incl. backlog (Advt 2026/2; Professor 14, Additional Professor 11, Associate Professor 13, Assistant Professor 4; MD/MS/DM/M.Ch post-wise with teaching/research experience; apply online by 5 Feb 2027)",
+    "organizing_body": "All India Institute of Medical Sciences (AIIMS) Patna",
+    "post_type": "Central Govt / Faculty / Medical",
+    "notification_date": "2026-12-22",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-02-05",
+    "apply_url": "https://www.aiimspatna.edu.in/",
+    "source_url": "https://www.aiimspatna.edu.in/",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2027-02-05",
+    "allowed_degrees": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Kerala",
+    "topics": [],
+    "last_checked_at": "2026-12-22",
+    "id": "sha-kerala-2026-17",
+    "title": "SHA Kerala Contractual Posts 2026 — 17 posts (Advt SHA/480/2025-MGR(HR); Asst Medical Auditor 9, District Project Coordinator 5, Executives 2, Office Assistant 1; graduate/PG + 2–5 yrs exp.; max age 45; by 4 Jan)",
+    "organizing_body": "State Health Agency (SHA), Kerala",
+    "post_type": "State Govt / Kerala / Health Contractual",
+    "notification_date": "2026-12-19",
+    "application_start_date": "2026-12-19",
+    "application_deadline": "2027-01-04",
+    "apply_url": "https://arogyakeralam.gov.in/",
+    "source_url": "https://arogyakeralam.gov.in/",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate",
+      "B.Sc",
+      "MBA"
+    ]
   }
 ]
