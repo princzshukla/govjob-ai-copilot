@@ -2268,16 +2268,16 @@
   },
   {
     "id": "indian-coast-guard-ac-01-2028",
-    "title": "Indian Coast Guard Assistant Commandant (GD & Technical) 01/2028 - 170 posts",
+    "title": "Indian Coast Guard Assistant Commandant (GD & Technical) 01/2028 - 170 posts (revised window 21 Dec-3 Jan; CGCAT tentative 16 Jan 2027)",
     "organizing_body": "Indian Coast Guard (ICG)",
     "post_type": "Central Govt / Defence",
     "notification_date": "2026-12-10",
-    "application_start_date": "2026-12-14",
-    "application_deadline": "2026-12-27",
-    "exam_date": null,
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-03",
+    "exam_date": "2027-01-16",
     "official_pdf_url": null,
     "apply_url": "https://joinindiancoastguard.cdac.in/",
-    "source_url": "https://sarkariresult.com.cm/indian-coast-guard-01-2028-batch/",
+    "source_url": "https://joinindiancoastguard.cdac.in/",
     "verified_on": null,
     "verification_status": "check_required",
     "min_age": 21,
@@ -2293,7 +2293,7 @@
     "min_percentage": 60.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-12"
+    "last_checked_at": "2026-12-22"
   },
   {
     "id": "bpsc-district-arts-officer-2026",
@@ -5009,6 +5009,69 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Ladakh",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "apsc-aao-apgcl-2026-12",
+    "title": "APSC Assistant Accounts Officer (APGCL) 2026 — 12 posts (Advt 14/2026; B.Com or B.Sc/BA with Maths/Statistics, 55% + 3-month computer diploma; Assam permanent residents only; fee by 22 Jan)",
+    "organizing_body": "Assam Public Service Commission (APSC) for Assam Power Generation Corporation Ltd (APGCL)",
+    "post_type": "State Govt / Assam / Accounts",
+    "notification_date": "2026-12-18",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-20",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://apscrecruitment.in/",
+    "source_url": "https://apsc.nic.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 38,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "B.Com",
+      "B.Sc",
+      "BA",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Commerce",
+      "Mathematics",
+      "Statistics",
+      "Any"
+    ],
+    "min_percentage": 55.0,
+    "state_restriction": "Assam",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "drat-allahabad-deput-2026-37",
+    "title": "DRAT Allahabad Deputation Posts 2026 — 37 posts (Section Officer, Private Secretary, Assistant, Account Assistant, Stenographer Gr-I 13, UDC; serving govt/court/tribunal officers only, through proper channel; reach Prayagraj by 28 Dec 17:30)",
+    "organizing_body": "Debts Recovery Appellate Tribunal (DRAT) Allahabad, Dept of Financial Services",
+    "post_type": "Central Govt / Deputation",
+    "notification_date": "2026-10-19",
+    "application_start_date": "2026-10-19",
+    "application_deadline": "2026-12-28",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://drt.gov.in/",
+    "source_url": "https://drt.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 56,
+    "age_cutoff_date": "2026-12-28",
+    "allowed_degrees": [
+      "Specialist / Post-Wise",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-22"
   }
