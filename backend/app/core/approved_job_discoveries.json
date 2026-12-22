@@ -5074,5 +5074,128 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "tgpsc-technical-2026-235",
+    "title": "TGPSC Technical Posts 2026 — 235 posts (Notification 08/G/MS/2026; Technical Assistant 187, Surveyor 18, Tracer 13, Asst Architectural Draughtsman 12, Asst Driller 4, Sub-Overseer 1; ITI Draughtsman Civil / Civil diploma post-wise; apply by 20 Jan 17:00)",
+    "organizing_body": "Telangana Public Service Commission (TGPSC)",
+    "post_type": "State Govt / Telangana / Technical",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-20",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.tgpsc.gov.in/",
+    "source_url": "https://www.tgpsc.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 44,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "ITI",
+      "Diploma",
+      "10th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "nabard-grade-a-2026-158",
+    "title": "NABARD Assistant Manager Grade A 2026 — 158 posts (RDBS 150, Rajbhasha 4, Protocol & Security 4; short notice 20 Dec, detailed notification awaited on nabard.org; age/eligibility post-wise in detailed notice)",
+    "organizing_body": "National Bank for Agriculture and Rural Development (NABARD)",
+    "post_type": "Banking / Officer Grade A",
+    "notification_date": "2026-12-20",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-11",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://www.nabard.org/",
+    "source_url": "https://www.nabard.org/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "gsssb-fso-2026-90",
+    "title": "GSSSB Food Safety Officer Class-3 2026 — 90 posts (84 regular Advt 465/202627 + 6 Divyang special drive Advt 466/202627; revised science/food/agriculture/medical degree eligibility, Gujarati/Hindi knowledge; extended last date 28 Dec, fee by 31 Dec)",
+    "organizing_body": "Gujarat Subordinate Service Selection Board (GSSSB)",
+    "post_type": "State Govt / Gujarat / Food Safety",
+    "notification_date": "2026-10-27",
+    "application_start_date": "2026-10-27",
+    "application_deadline": "2026-12-28",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://ojas.gujarat.gov.in/",
+    "source_url": "https://gsssb.gujarat.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 37,
+    "age_cutoff_date": "2026-11-10",
+    "allowed_degrees": [
+      "B.Sc",
+      "M.Sc",
+      "MBBS",
+      "Specialist / Post-Wise"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-22"
+  },
+  {
+    "id": "ri-bhoi-dsc-2026-114",
+    "title": "Ri Bhoi District (Meghalaya) DSC Various Posts 2026 — 114 posts (LDA 30, Combined Grade-IV 31, Sericulture Demonstrator 10, Driver 9; Class VI to graduate post-wise; Ri Bhoi permanent residents only, Khasi language test; apply by 31 Jan 17:00)",
+    "organizing_body": "Office of the Deputy Commissioner, Ri Bhoi District, Nongpoh",
+    "post_type": "State Govt / Meghalaya / District",
+    "notification_date": "2026-12-16",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-31",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://rpa.meghalaya.gov/rpaonline/",
+    "source_url": "https://ribhoi.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "Any Graduate",
+      "ITI",
+      "Diploma",
+      "8th Pass"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Meghalaya",
+    "topics": [],
+    "last_checked_at": "2026-12-22"
   }
 ]
