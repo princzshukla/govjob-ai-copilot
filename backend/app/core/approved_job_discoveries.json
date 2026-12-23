@@ -4108,12 +4108,12 @@
   },
   {
     "id": "du-non-teaching-328-112",
-    "title": "University of Delhi Non-Teaching 2026 — 112 posts (Advt R&P/328/2026; Sr Technical Assistant 22, Technical Assistant 63, Laboratory Assistant 27; graduate/postgraduate with 2-3 years relevant experience by post; last date 23 Dec or two weeks from…",
+    "title": "University of Delhi Non-Teaching 2026 — 112 posts (Advt R&P/328/2026; Sr Technical Assistant 22, Technical Assistant 63, Laboratory Assistant 27; graduate/postgraduate with 2-3 years relevant experience by post; last date extended to 2 Jan 2027)",
     "organizing_body": "University of Delhi (DU)",
     "post_type": "Central University / Non-Teaching",
     "notification_date": "2026-12-02",
     "application_start_date": "2026-12-02",
-    "application_deadline": "2026-12-23",
+    "application_deadline": "2027-01-02",
     "exam_date": null,
     "official_pdf_url": null,
     "apply_url": "https://www.du.ac.in/?page=work-with-du",
@@ -4133,16 +4133,16 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-20"
+    "last_checked_at": "2026-12-23"
   },
   {
     "id": "du-fot-non-teaching-25",
-    "title": "University of Delhi Faculty of Technology Non-Teaching 2026 — 25 posts (Advt R&P/327/2026; Sr Technical Assistant 1, Technical Assistant 3, Laboratory Assistant 7, Laboratory Attendant 14; ITI/Diploma/BE-BTech with 2-10 years experience by post; last…",
+    "title": "University of Delhi Faculty of Technology Non-Teaching 2026 — 25 posts (Advt R&P/327/2026; Sr Tech Asst 1, Tech Asst 3, Lab Asst 7, Lab Attendant 14; ITI/Diploma/BE-BTech, experience by post; last date extended to 2 Jan 2027)",
     "organizing_body": "University of Delhi (DU), Faculty of Technology",
     "post_type": "Central University / Non-Teaching",
     "notification_date": "2026-12-01",
     "application_start_date": "2026-12-01",
-    "application_deadline": "2026-12-22",
+    "application_deadline": "2027-01-02",
     "exam_date": null,
     "official_pdf_url": null,
     "apply_url": "https://www.du.ac.in/?page=work-with-du",
@@ -4164,7 +4164,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-20"
+    "last_checked_at": "2026-12-23"
   },
   {
     "id": "ossc-chsl-specialist-132",
@@ -5502,6 +5502,95 @@
       "BE",
       "MBA",
       "Any Post Graduate"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://rcfltd.com/files/Final%20Detailed%20Advertisement%20Operator%20BACKLOG%2018_12_2026.pdf",
+    "verified_on": "2026-12-23",
+    "verification_status": "verified",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "rcf-operator-chem-trainee-50",
+    "title": "RCF Operator (Chemical) Trainee 2026 — 50 posts incl. 21 backlog (Advt 10122026; B.Sc Chemistry+Physics+NCVT AO(CP) or Diploma Chemical Engg+BOAT/sandwich, 55% (50% SC/ST); age up to 30 UR/EWS as on 1 Dec; Trombay/Thal; apply by 6 Jan 17:00)",
+    "organizing_body": "Rashtriya Chemicals and Fertilizers Limited (RCF), Trombay / Thal",
+    "post_type": "PSU / Operator Trainee",
+    "notification_date": "2026-12-18",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-06",
+    "apply_url": "https://rcfltd.com/hrrecruitment/recruitment-1",
+    "source_url": "https://rcfltd.com/hrrecruitment/recruitment-1",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "B.Sc",
+      "Diploma"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://madrasfert.co.in/wp-content/uploads/2026/12/RecruitmentNotification-Sup-23-12-26.pdf",
+    "verified_on": "2026-12-23",
+    "verification_status": "verified",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "mfl-supervisory-2026-32",
+    "title": "Madras Fertilizers (MFL) Supervisory Cadre 2026 — 32 regular posts E1-E7 (MFL-P&A/003-2026 dated 23 Dec; DGM to Sr Engineer/Officer, 26 codes; BE/BTech, CA/CMA, MBA/PG HR, Law, MA Hindi by post; 2-21 yrs exp.; age up to 26-52 by grade as on 12 Jan)",
+    "organizing_body": "Madras Fertilizers Limited (MFL), Manali, Chennai",
+    "post_type": "PSU / Supervisory Cadre",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-12",
+    "apply_url": "https://madrasfert.co.in/",
+    "source_url": "https://madrasfert.co.in/wp-content/uploads/2026/12/RecruitmentNotification-Sup-23-12-26.pdf",
+    "min_age": 18,
+    "max_age_general": 52,
+    "age_cutoff_date": "2027-01-12",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "MBA",
+      "Any Post Graduate",
+      "Any Graduate"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "kea-je-electrical-2026-14",
+    "title": "Karnataka KEA Junior Engineer (Electrical) 2026 — 14 Group-C posts (RPC 12 Advt ED/KEA/57/2026 + Kalyana-Karnataka 2 Advt 58/2026; PWD 10, KSMCL 2, Housing Board 2; Diploma Electrical/E&E; age 18-40 general as on 19 Jan; fee by 20 Jan)",
+    "organizing_body": "Karnataka Examinations Authority (KEA), Bengaluru",
+    "post_type": "State Govt / Karnataka / Group C",
+    "notification_date": "2026-12-21",
+    "application_start_date": "2026-12-21",
+    "application_deadline": "2027-01-19",
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-19",
+    "allowed_degrees": [
+      "Diploma"
     ]
   }
 ]
