@@ -5592,5 +5592,163 @@
     "allowed_degrees": [
       "Diploma"
     ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://bel-india.in/wp-content/uploads/2026/12/WEB_Advt_CBIC_25Posts_Final1.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "bel-trainee-eng-hlsscb-25",
+    "title": "BEL Trainee Engineer-I 2026 — 25 temporary posts, HLS & SCB SBU Bengaluru (Advt 383/HR/HLS&SCB/2025-26 dated 23 Dec; NE states 7, rest of India 18; BE/BTech/BSc Engg Electronics/Electrical/CS/IT etc; max age 28 as on 1 Dec)",
+    "organizing_body": "Bharat Electronics Limited (BEL)",
+    "post_type": "Central Govt / PSU / Trainee Engineer",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-06",
+    "apply_url": "https://jobapply.in/bel2026BNGHLSSCBPE/",
+    "source_url": "https://bel-india.in/job-notifications/",
+    "min_age": 18,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-for-Website.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "bel-project-eng-pk-2026-8",
+    "title": "BEL Project Engineer 2026 — 8 temporary posts, Panchkula (Advt 2026-27/12/PK/PE/007, 22 Dec; Gujarat + Rajasthan sites; BE/BTech/BSc Engg + 2 yrs experience; max age 32 UR as on 1 Dec; walk-in Ahmedabad 5 Jan 09:15)",
+    "organizing_body": "Bharat Electronics Limited (BEL)",
+    "post_type": "Central Govt / PSU / Project Engineer",
+    "notification_date": "2026-12-22",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-05",
+    "apply_url": "https://bel-india.in/job-notifications/",
+    "source_url": "https://bel-india.in/job-notifications/",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "B.Sc"
+    ]
+  },
+  {
+    "exam_date": "2027-04-11",
+    "official_pdf_url": "https://www.upsc.gov.in/exam-notification/",
+    "verified_on": "2026-12-23",
+    "verification_status": "verified",
+    "allowed_streams": [
+      "PCM (Physics, Chemistry, Maths)",
+      "PCM",
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "upsc-nda-i-2027",
+    "title": "UPSC National Defence Academy & Naval Academy Examination (I), 2027 — 394 posts (last date extended to 24 Dec 2026, 18:00)",
+    "organizing_body": "Union Public Service Commission (UPSC)",
+    "post_type": "Defense / Officer Cadet",
+    "notification_date": "2026-12-02",
+    "application_start_date": "2026-12-02",
+    "application_deadline": "2026-12-24",
+    "apply_url": "https://upsconline.nic.in",
+    "source_url": "https://www.upsc.gov.in/exam-notification/",
+    "min_age": 16,
+    "max_age_general": 19,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "12th",
+      "12th Pass",
+      "Intermediate"
+    ]
+  },
+  {
+    "exam_date": "2027-04-11",
+    "official_pdf_url": "https://www.upsc.gov.in/exam-notification/",
+    "verified_on": "2026-12-23",
+    "verification_status": "verified",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "upsc-cds-i-2027",
+    "title": "UPSC Combined Defence Services Examination (I), 2027 — 451 posts (last date extended to 24 Dec 2026, 18:00)",
+    "organizing_body": "Union Public Service Commission (UPSC)",
+    "post_type": "Defense / Officer Cadet",
+    "notification_date": "2026-12-02",
+    "application_start_date": "2026-12-02",
+    "application_deadline": "2026-12-24",
+    "apply_url": "https://upsconline.nic.in",
+    "source_url": "https://www.upsc.gov.in/exam-notification/",
+    "min_age": 19,
+    "max_age_general": 25,
+    "age_cutoff_date": "2027-04-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/notifications",
+    "verified_on": "2026-12-23",
+    "verification_status": "verified",
+    "allowed_streams": [
+      "Computer Science",
+      "Computer Applications",
+      "Information Technology",
+      "Electronics"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "kerala-hc-system-assistant",
+    "title": "Kerala High Court System Assistant 2026 — 90 contract posts, District Judiciary (Rec No. 24/2026; corrigendum 16 Dec: apply 20-29 Dec ONLY if born 2 Jan 1981-1 Jan 1985; others closed 14 Dec; BCA/BSc CS/diploma + experience)",
+    "organizing_body": "High Court of Kerala",
+    "post_type": "Technical / Specialist (Systems & Networking)",
+    "notification_date": "2026-11-10",
+    "application_start_date": "2026-12-20",
+    "application_deadline": "2026-12-29",
+    "apply_url": "https://hckrecruitment.keralacourts.in/",
+    "source_url": "https://hckrecruitment.keralacourts.in/hckrecruitment/Recruitment/notifications",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-12-29",
+    "allowed_degrees": [
+      "BCA",
+      "B.Sc",
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "MCA",
+      "M.Sc",
+      "M.Tech"
+    ]
   }
 ]
