@@ -5348,5 +5348,160 @@
       "B.Sc",
       "MBA"
     ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "crpf-paramedical-2027-502",
+    "title": "CRPF Paramedical Staff 2027 — 502 Group B & C posts (SI Staff Nurse 118, HC Physiotherapy Asst 79, Constable Safai Karamchari 71, HC X-Ray Asst 68, ASI Lab Technician 39; 10th/12th/diploma post-wise; apply 1–30 Jan 2027)",
+    "organizing_body": "Central Reserve Police Force (CRPF)",
+    "post_type": "Central Govt / Paramilitary / Paramedical",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2027-01-01",
+    "application_deadline": "2027-01-30",
+    "apply_url": "https://rect.crpf.gov.in/",
+    "source_url": "https://rect.crpf.gov.in/",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2027-01-30",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "Diploma",
+      "B.Sc",
+      "Any Graduate"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Faculty%20Advertisement%202026.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "iiit-kota-faculty-staff-2026-55",
+    "title": "IIIT Kota Faculty & Non-Faculty 2026 — 55 posts (Faculty 25 Advt 2026/01: PhD; Non-Faculty 30 Advt 2026/02: Jr Technician 9, Jr Assistant 6, others; post-wise qualification/age in Annexure-A; online by 8 Jan 2027, hard copy 15 Jan)",
+    "organizing_body": "Indian Institute of Information Technology (IIIT) Kota",
+    "post_type": "Central Govt / Institute / Faculty & Staff",
+    "notification_date": "2026-12-11",
+    "application_start_date": "2026-12-11",
+    "application_deadline": "2027-01-08",
+    "apply_url": "https://iiitkota.ac.in/recruitment",
+    "source_url": "https://iiitkota.ac.in/recruitment",
+    "min_age": 18,
+    "max_age_general": 55,
+    "age_cutoff_date": "2027-01-08",
+    "allowed_degrees": [
+      "12th",
+      "Diploma",
+      "Any Graduate",
+      "Any Post Graduate",
+      "Ph.D"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://jipmer.edu.in/sites/default/files/Rolling%20Advertisement%20DECEMBER%20-%202026.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "jipmer-senior-resident-2026-90",
+    "title": "JIPMER Senior Resident Dec 2026 — 90 posts, 3-yr tenure (Puducherry 77, Karaikal 13; Advt SR/1/3-2026/ADMN.VI; MD/MS/DNB/DM/M.Ch/MDS post-wise; max age 45 as on 28 Feb 2027; register by 4 Jan 16:30)",
+    "organizing_body": "Jawaharlal Institute of Postgraduate Medical Education & Research (JIPMER)",
+    "post_type": "Central Govt / Medical / Senior Resident",
+    "notification_date": "2026-12-22",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-04",
+    "apply_url": "https://jipmer.edu.in/announcement/rolling-advertisement-recruitment-senior-resident-regular-basis-tenure-december-2026",
+    "source_url": "https://jipmer.edu.in/",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-02-28",
+    "allowed_degrees": [
+      "MBBS",
+      "MD",
+      "MS",
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://www.osssc.gov.in/Public/CMS/Advertisement/Ophthalmic-Officer-2026-Advertisement-3282.pdf",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Odisha",
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "osssc-ophthalmic-officer-238",
+    "title": "OSSSC Ophthalmic Officer 2026 — 238 District Cadre Group-C posts, Odisha (Advt IIE-103/2026-3282; +2 Science + 2-yr COA/COSA diploma + Odisha Ophthalmic Officers' Council registration, Odia required; extended: register by 27 Dec, apply by 31 Dec)",
+    "organizing_body": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+    "post_type": "State Govt / Odisha / Ophthalmic Officer",
+    "notification_date": "2026-11-05",
+    "application_start_date": "2026-11-05",
+    "application_deadline": "2026-12-31",
+    "apply_url": "https://www.osssc.gov.in/Public/Pages/Post_detail_information.aspx",
+    "source_url": "https://www.osssc.gov.in/Public/Pages/Notification.aspx",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-11-05",
+    "allowed_degrees": [
+      "12th",
+      "Diploma"
+    ]
+  },
+  {
+    "exam_date": null,
+    "official_pdf_url": "https://sbi.bank.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-23",
+    "id": "sbi-sco-analyst-2026-4",
+    "title": "SBI Specialist Cadre Officer (Fixed Term) 2026 — 4 posts (Advt CRPD/SCO/2026-27/37; Market Research Analyst 2, Process Analyst 2; MBA/PGDM/PG or B.E./B.Tech 60% + 5 yrs exp.; age 27-35 as on 30 Nov; 5-yr contract, CTC up to Rs 25 lakh p.a.)",
+    "organizing_body": "State Bank of India (SBI)",
+    "post_type": "Bank / Specialist Cadre Officer",
+    "notification_date": "2026-12-22",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-11",
+    "apply_url": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-37/apply",
+    "source_url": "https://sbi.bank.in/web/careers/current-openings",
+    "min_age": 27,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "MBA",
+      "Any Post Graduate"
+    ]
   }
 ]
