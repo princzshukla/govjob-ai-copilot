@@ -818,37 +818,38 @@
     "last_checked_at": "2026-11-30"
   },
   {
-    "id": "nmdc-various-apprentice-walk-53164b",
-    "title": "NMDC Various Apprentice Walk-in Form 2026 (247 Vacancy) (NMDC)",
-    "organizing_body": "NMDC Limited",
-    "post_type": "Central Govt / PSU",
-    "notification_date": "2026-11-25",
-    "application_start_date": null,
-    "application_deadline": "2026-12-22",
-    "exam_date": null,
-    "official_pdf_url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/130d5f7347c2446d866105c3eeaa57b9_20261125154825855.pdf",
-    "apply_url": null,
-    "source_url": "https://www.freejobalert.com/articles/nmdc-recruitment-2026-trade-apprentice-graduate-apprentice-3084483",
     "verified_on": null,
     "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "nmdc-various-apprentice-walk-53164b",
+    "title": "NMDC Kirandul Apprentice Walk-in 2026-27 — 247 indicative seats, rescheduled (Trade ITI, Graduate, Diploma apprentices; NAPS/NATS registration first; walk-in by trade 6-14 Jan 2027, report before 13:00 at Kirandul)",
+    "organizing_body": "NMDC Limited",
+    "post_type": "Central Govt / PSU / Apprentice",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-14",
+    "apply_url": "https://www.nmdc.co.in/",
+    "source_url": "https://www.nmdc.co.in/",
     "min_age": 18,
     "max_age_general": 60,
-    "age_cutoff_date": "2026-12-22",
+    "age_cutoff_date": "2027-01-14",
     "allowed_degrees": [
       "10th",
       "12th",
       "ITI",
       "Diploma",
       "B.Tech",
-      "BE"
-    ],
-    "allowed_streams": [
-      "Any"
-    ],
-    "min_percentage": 0.0,
-    "state_restriction": null,
-    "topics": [],
-    "last_checked_at": "2026-11-30"
+      "BE",
+      "Any Graduate"
+    ]
   },
   {
     "id": "eil-associate-engineer-online-4e639f",
@@ -5879,5 +5880,156 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Kerala"
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": "2027-02-20",
+    "id": "uiic-assistant-2026-400",
+    "title": "UIIC Assistant 2026 — 400 provisional posts (Advt HO:HRM:REC:ASST:1:2026 dated 24 Dec; any graduate passed by 30 Nov + regional language of state applied for, one state only; age 21-30 as on 30 Nov; prelims 20 Feb 2027 tentative)",
+    "organizing_body": "United India Insurance Company Ltd (UIIC)",
+    "post_type": "Insurance / Assistant",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-26",
+    "application_deadline": "2027-01-14",
+    "apply_url": "https://uiic.co.in/web/recruitment/details/1624",
+    "source_url": "https://uiic.co.in/web/recruitment/details/1624",
+    "min_age": 21,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Himachal Pradesh",
+    "exam_date": null,
+    "id": "hprca-craft-instructor-105",
+    "title": "HPRCA Assistant Craft Instructor 2026 — 105 tentative posts, 23 ITI trades (Advt 21/2026 dated 23 Dec; B.Voc/degree/diploma/NTC/NAC in trade + experience + NCIC; age 21-45 as on 1 Jan 2026; Rs20,000/month fixed, temporary engagement)",
+    "organizing_body": "Himachal Pradesh Rajya Chayan Aayog (HPRCA)",
+    "post_type": "State Govt / HP / Instructor",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-23",
+    "apply_url": "https://hprca.hp.gov.in/",
+    "source_url": "https://hprca.hp.gov.in/",
+    "min_age": 21,
+    "max_age_general": 45,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Diploma",
+      "ITI",
+      "Any Graduate",
+      "B.Tech",
+      "BE"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 60.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "nlc-je-trainee-elec-2026-74",
+    "title": "NLC India Junior Engineer Trainee (Electrical) 2026 — 74 posts, Neyveli Mines (Advt 08/2026 dated 23 Dec; 3-yr diploma Electrical/EEE, 60% UR/OBC/EWS, 50% SC/ST; Tamil proficiency; max age 30 UR/EWS as on 1 Dec; register by 29 Jan, final submit 1 Feb)",
+    "organizing_body": "NLC India Limited (NLCIL)",
+    "post_type": "PSU / Junior Engineer Trainee",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-29",
+    "apply_url": "https://www.nlcindia.in/",
+    "source_url": "https://www.nlcindia.in/",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "Diploma"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "nmdc-cmdc-contract-2026-55",
+    "title": "NMDC-CMDC Contractual Posts 2026 — 55 posts, Dantewada (Notification 08/2026 dated 24 Dec; Mining Mate 12, Electrical Engg 6, Mine Foreman 6, Geologist 5; degree/diploma/competency + experience; max age 45, clerk 30, as on 13 Jan)",
+    "organizing_body": "NMDC-CMDC Limited",
+    "post_type": "PSU / Mining / Contractual",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-13",
+    "apply_url": "https://www.nmdc.co.in/",
+    "source_url": "https://www.nmdc.co.in/",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-01-13",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "Any Post Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Uttar Pradesh",
+    "exam_date": "2027-02-26",
+    "id": "uptet-feb-2027",
+    "title": "UPTET February 2027 — Teacher Eligibility Test (UPESSC Advt 10/2026; Paper-I Classes 1-5, Paper-II 6-8; graduation + D.El.Ed/BTC or B.Ed route-wise; no age limit; last date extended to 30 Dec; exam 26-27 Feb 2027)",
+    "organizing_body": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
+    "post_type": "State / UP / Teacher Eligibility Test",
+    "notification_date": "2026-11-24",
+    "application_start_date": "2026-11-24",
+    "application_deadline": "2026-12-30",
+    "apply_url": "https://upessc.up.gov.in/",
+    "source_url": "https://upessc.up.gov.in/",
+    "min_age": 18,
+    "max_age_general": 99,
+    "age_cutoff_date": "2026-12-30",
+    "allowed_degrees": [
+      "12th",
+      "12th Pass",
+      "Any Graduate",
+      "B.Ed"
+    ]
   }
 ]
