@@ -6031,5 +6031,156 @@
       "Any Graduate",
       "B.Ed"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "exam_date": null,
+    "id": "jkssb-warder-2026-288",
+    "title": "JKSSB Warder 2026 — 288 UT cadre posts, J&K Prisons (Advt 05 of 2026; Matric minimum, 10+2 maximum; J&K domicile only; age 18-40 OM as on 1 Jan 2026; forms reopened 24 Dec-22 Jan 23:59 after tribunal stay vacated)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "State Govt / Jammu and Kashmir / Warder",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-22",
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "12th Pass"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "nmdc-je-ja-2026-208",
+    "title": "NMDC Junior Engineer / Junior Associate 2026 — 208 tentative fixed-term posts (07/2026; 3-yr diploma/B.Sc Geology, some posts need competency certificate; Bastar-institute preference; age 18-30 as on 25 Jan; apply 5-25 Jan)",
+    "organizing_body": "NMDC Limited",
+    "post_type": "PSU / Mining / Junior Engineer",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2027-01-05",
+    "application_deadline": "2027-01-25",
+    "apply_url": "https://www.nmdc.co.in/careers",
+    "source_url": "https://www.nmdc.co.in/careers",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2027-01-25",
+    "allowed_degrees": [
+      "Diploma",
+      "Any Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Chhattisgarh",
+    "exam_date": null,
+    "id": "nmdc-maint-asst-2026-200",
+    "title": "NMDC Maintenance Assistant 2026 — 200 tentative fixed-term posts (06/2026; ITI Electrical/Mechanic/Fitter/Welder; ITI from Bastar Division institute only; age 18-30; apply 5-25 Jan 23:30)",
+    "organizing_body": "NMDC Limited",
+    "post_type": "PSU / Mining / Maintenance Assistant",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2027-01-05",
+    "application_deadline": "2027-01-25",
+    "apply_url": "https://www.nmdc.co.in/careers",
+    "source_url": "https://www.nmdc.co.in/careers",
+    "min_age": 18,
+    "max_age_general": 30,
+    "age_cutoff_date": "2027-01-25",
+    "allowed_degrees": [
+      "ITI"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "exam_date": null,
+    "id": "jkssb-various-12-2026-178",
+    "title": "JKSSB Various Posts Advt 12 of 2026 — 178 posts, 8 departments (Driver 46, Junior X-Ray Technician 40, Warder Driver 15; Matric to PG post-wise, driver posts need HGV/PSV licence; J&K domicile only; age 18-40 OM as on 1 Jan 2026; apply 19 Jan-17 Feb 2027)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "State Govt / Jammu and Kashmir / Various",
+    "notification_date": "2026-12-02",
+    "application_start_date": "2027-01-19",
+    "application_deadline": "2027-02-17",
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "10th",
+      "12th",
+      "ITI",
+      "Diploma",
+      "Any Graduate",
+      "Any Post Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "asrb-icar-ta-2026",
+    "title": "ASRB ICAR Technical Assistant 2026 — 1,393 posts (T-3 1,254 + Sr Technical Assistant T-4 139; relevant bachelor degree/diploma group-wise; age 21-30, eligibility cut-off stays 17 Dec; last date extended to 6 Jan 2027 23:59 by 23 Dec addendum)",
+    "organizing_body": "Agricultural Scientists Recruitment Board (ASRB) — ICAR",
+    "post_type": "Agriculture / Technical",
+    "notification_date": "2026-11-11",
+    "application_start_date": "2026-11-18",
+    "application_deadline": "2027-01-06",
+    "apply_url": "https://www.asrb.gov.in/",
+    "source_url": "https://www.asrb.gov.in/",
+    "min_age": 21,
+    "max_age_general": 30,
+    "age_cutoff_date": "2026-12-17",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ]
   }
 ]
