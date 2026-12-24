@@ -5750,5 +5750,40 @@
       "M.Sc",
       "M.Tech"
     ]
+  },
+  {
+    "id": "iit-delhi-non-academic-200",
+    "title": "IIT Delhi Non-Academic Direct Recruitment 2026 — 200 Group A/B/C posts (Advt Rectt./03/2026(DR) dated 23 Dec; Technical Assistant 70, Administrative Assistant 39, Jr Technical Officer 26; diploma/degree/PG post-wise, 55%; age 30-55 by post as on 22 Jan)",
+    "organizing_body": "Indian Institute of Technology Delhi (IIT Delhi)",
+    "post_type": "Central Govt / IIT Non-Academic",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-22",
+    "exam_date": null,
+    "official_pdf_url": null,
+    "apply_url": "https://cdn.digialm.com/EForms/configuredHtml/33192/103304/AamJuNu8JDERdVBIbc/Index.html",
+    "source_url": "https://home.iitd.ac.in/jobs-iitd/index.php",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 55,
+    "age_cutoff_date": "2027-01-22",
+    "allowed_degrees": [
+      "Diploma",
+      "Any Graduate",
+      "B.Tech",
+      "BE",
+      "B.Sc",
+      "B.Com",
+      "Any Post Graduate",
+      "MBBS"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 55.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-24"
   }
 ]
