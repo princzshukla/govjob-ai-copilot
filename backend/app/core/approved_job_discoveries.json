@@ -5785,5 +5785,99 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-24"
+  },
+  {
+    "exam_date": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "id": "rrc-wr-apprentice-2026-6473",
+    "title": "Western Railway Act Apprentice 2026-27 — 6,473 slots (Advt RRC/WR/02/2026 dated 23 Dec; 20 ITI trades, divisions/workshops; 10th 50% + NCVT/SCVT ITI, both passed by 23 Dec; age 15 to under 24 as on 23 Jan; merit on 10th+ITI, no exam)",
+    "organizing_body": "Railway Recruitment Cell, Western Railway (RRC WR)",
+    "post_type": "Railways / Apprentice",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-23",
+    "official_pdf_url": null,
+    "apply_url": "https://www.rrc-wr.com/",
+    "source_url": "https://www.rrc-wr.com/",
+    "min_age": 15,
+    "max_age_general": 24,
+    "age_cutoff_date": "2027-01-23",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass",
+      "ITI"
+    ],
+    "min_percentage": 50.0,
+    "state_restriction": null
+  },
+  {
+    "exam_date": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "id": "grse-apprentice-2026-211",
+    "title": "GRSE Apprentice & HR Trainee 2026-27 — 211 seats (Notification APP:01/26; Ex-ITI 65, Fresher 10th 40, Graduate BE/BTech 40, Technician Diploma 60, HR Trainee MBA/PG HR 6; age 14-26 by category as on 1 Dec; Kolkata/Ranchi; stipend Rs8,200-15,000)",
+    "organizing_body": "Garden Reach Shipbuilders & Engineers Ltd (GRSE)",
+    "post_type": "PSU / Apprentice",
+    "notification_date": "2026-11-30",
+    "application_start_date": "2026-12-05",
+    "application_deadline": "2026-12-26",
+    "official_pdf_url": "https://jobapply.in/grse2026app/Adv-Eng.pdf",
+    "apply_url": "https://jobapply.in/grse2026app",
+    "source_url": "https://grse.in/career/",
+    "min_age": 14,
+    "max_age_general": 26,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass",
+      "ITI",
+      "Diploma",
+      "B.Tech",
+      "BE",
+      "MBA",
+      "Any Post Graduate"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null
+  },
+  {
+    "exam_date": null,
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-24",
+    "id": "kerala-hc-esewa-2026-162",
+    "title": "Kerala HC e-Sewa Kendra Technical Person 2026 — 162 daily-wage pool posts (ECC-1/2026 dated 19 Dec; 3-yr diploma/degree + 1 yr IT helpdesk/e-Sewa/CSC experience; born on/after 1 Jan 1981; Rs840/day; apply 15 Jan-5 Feb)",
+    "organizing_body": "High Court of Kerala",
+    "post_type": "State Govt / Court / Technical",
+    "notification_date": "2026-12-19",
+    "application_start_date": "2027-01-15",
+    "application_deadline": "2027-02-05",
+    "official_pdf_url": null,
+    "apply_url": "https://hckrecruitment.keralacourts.in/",
+    "source_url": "https://hckrecruitment.keralacourts.in/",
+    "min_age": 18,
+    "max_age_general": 46,
+    "age_cutoff_date": "2027-02-05",
+    "allowed_degrees": [
+      "Diploma",
+      "Any Graduate"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Kerala"
   }
 ]
