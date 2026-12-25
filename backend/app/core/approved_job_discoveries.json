@@ -6410,5 +6410,117 @@
     "allowed_degrees": [
       "Any Graduate"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Punjab",
+    "exam_date": null,
+    "id": "pspcl-clerk-2026-450",
+    "title": "PSPCL Clerk 2026 — 450 posts (CRA 319/2026 dated 23 Dec; 439 new + 11 backlog, 159 for women; any graduate + 120-hr computer course/O Level + Punjabi to Matric; age 18-37 as on 1 Jan 2026; apply 29 Dec - 18 Jan 2027, fee by 23 Jan)",
+    "organizing_body": "Punjab State Power Corporation Limited (PSPCL)",
+    "post_type": "State Govt / Punjab / Clerk",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-29",
+    "application_deadline": "2027-01-18",
+    "apply_url": "https://www.pspcl.in",
+    "source_url": "https://www.pspcl.in",
+    "min_age": 18,
+    "max_age_general": 37,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "exam_date": null,
+    "id": "belagavi-court-2026-95",
+    "title": "Belagavi District Court 2026 — 95 posts (Notifications 01-05/2026 dated 22 Dec; Peon 72, Typist 11, Stenographer 8, Typist-Copyist 3, Process Server 1; SSLC/PUC+typing, Kannada read/write; age 18-40 General; apply to 21 Jan 2027 23:59, fee by 25 Jan)",
+    "organizing_body": "Principal District and Sessions Judge, Belagavi",
+    "post_type": "State Govt / Karnataka / Court",
+    "notification_date": "2026-12-22",
+    "application_start_date": "2026-12-22",
+    "application_deadline": "2027-01-21",
+    "apply_url": "https://belagavi.dcourts.gov.in",
+    "source_url": "https://belagavi.dcourts.gov.in",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-21",
+    "allowed_degrees": [
+      "10th"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Delhi",
+    "exam_date": null,
+    "id": "mcd-mata-gujri-2026-28",
+    "title": "MCD Mata Gujri Hospital Resident Doctors 2026 — 28 contract posts (Notice 1569/MS/MGH/2026 dated 23 Dec; Senior Resident 18, Junior Resident 10; MBBS+PG for SR, MBBS+internship for JR; age up to 45/40; walk-in 14 Jan 2027, register 9:30-11:00 Delhi)",
+    "organizing_body": "Municipal Corporation of Delhi (MCD), Mata Gujri Hospital",
+    "post_type": "State Govt / Delhi / Medical / Contract",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-14",
+    "apply_url": "https://mcdonline.nic.in",
+    "source_url": "https://mcdonline.nic.in",
+    "min_age": 18,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-01-14",
+    "allowed_degrees": [
+      "MBBS"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Andhra Pradesh",
+    "exam_date": null,
+    "id": "appsc-royalty-inspector-9",
+    "title": "APPSC Royalty Inspector 2026 — 9 posts, A.P. Mines and Geology Service (Notification 33/2026 dated 24 Dec; CZ-I 3, CZ-II 6; B.Sc Geology + 2 yrs experience, or M.Sc Geology/Applied Geology; age 18-44 as on 1 Jul 2026; apply 24 Dec - 18 Jan 2027 23:55)",
+    "organizing_body": "Andhra Pradesh Public Service Commission (APPSC)",
+    "post_type": "State Govt / Andhra Pradesh / Geology",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-18",
+    "apply_url": "https://psc.ap.gov.in",
+    "source_url": "https://psc.ap.gov.in",
+    "min_age": 18,
+    "max_age_general": 44,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "B.Sc"
+    ]
   }
 ]
