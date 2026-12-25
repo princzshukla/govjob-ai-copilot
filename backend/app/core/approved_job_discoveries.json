@@ -6242,5 +6242,61 @@
       "LLB",
       "Any Graduate"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Uttar Pradesh",
+    "exam_date": null,
+    "id": "upsrtc-conductor-2026-4087",
+    "title": "UPSRTC Contract Conductor 2026 — 4,087 posts, 18 regions (Notice 6270 dated 24 Dec; 12th pass + CCC certificate, UP Sewayojan registration required; age 18-40; contract, per-km pay; apply 25 Dec 10:00 - 8 Jan 2027 17:00)",
+    "organizing_body": "Uttar Pradesh State Road Transport Corporation (UPSRTC)",
+    "post_type": "State Govt / UP / Transport / Conductor",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-25",
+    "application_deadline": "2027-01-08",
+    "apply_url": "https://upsrtc.up.gov.in",
+    "source_url": "https://upsrtc.up.gov.in",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-08",
+    "allowed_degrees": [
+      "12th"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Madhya Pradesh",
+    "exam_date": "2027-02-07",
+    "id": "mppsc-sse-2027-361",
+    "title": "MPPSC State Service Examination 2027 — 361 posts (Advt 15/2026; Deputy Collector 13, DSP 22, Naib Tehsildar 117, Excise SI 37 etc; graduate, final-year eligible; age 21-40, uniformed 21-33, as on 1 Jan 2027; apply 26 Dec - 8 Jan 2027; Prelims 7 Feb 2027)",
+    "organizing_body": "Madhya Pradesh Public Service Commission (MPPSC)",
+    "post_type": "State Govt / MP / Civil Services",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-26",
+    "application_deadline": "2027-01-08",
+    "apply_url": "https://mppsc.mp.gov.in",
+    "source_url": "https://mppsc.mp.gov.in",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
   }
 ]
