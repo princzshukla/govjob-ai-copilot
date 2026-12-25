@@ -6298,5 +6298,117 @@
     "allowed_degrees": [
       "Any Graduate"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 55.0,
+    "state_restriction": "Karnataka",
+    "exam_date": null,
+    "id": "kea-pu-lecturer-2026-814",
+    "title": "KEA Karnataka PU Lecturer 2026 — 814 Group-B posts (RPC 778 Advt ED/KEA/49/2026 + Kalyana-Karnataka 36 Advt 50/2026; Master's 55% (50% SC/ST) + B.Ed; age 21-40 as on 25 Dec; apply 26 Nov - 31 Dec 2026 extended, fee by 31 Dec)",
+    "organizing_body": "Karnataka Examinations Authority (KEA)",
+    "post_type": "State Govt / Karnataka / Teaching",
+    "notification_date": "2026-11-26",
+    "application_start_date": "2026-11-26",
+    "application_deadline": "2026-12-31",
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-12-25",
+    "allowed_degrees": [
+      "Post Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Maharashtra",
+    "exam_date": null,
+    "id": "mh-rto-driver-2026-117",
+    "title": "Maharashtra RTO Vehicle Driver 2026 — 117 Group-C posts, 13 divisions (Advt dated 23 Dec; SSC/10th + permanent LMV/medium/heavy passenger licence + 3 yrs driving experience; Maharashtra domicile; age 21-39 as on 13 Jan; apply 24 Dec - 13 Jan 2027 23:55)",
+    "organizing_body": "Office of the Transport Commissioner, Maharashtra",
+    "post_type": "State Govt / Maharashtra / Driver",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-13",
+    "apply_url": "https://transport.maharashtra.gov.in",
+    "source_url": "https://transport.maharashtra.gov.in",
+    "min_age": 21,
+    "max_age_general": 39,
+    "age_cutoff_date": "2027-01-13",
+    "allowed_degrees": [
+      "10th"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Gujarat",
+    "exam_date": null,
+    "id": "gpssb-stat-asst-2026-79",
+    "title": "GPSSB Research & Statistical Assistant 2026 — 79 Class-III posts (Advt 09/2026-27; Statistical 73, Research 6; degree/PG, Statistics/Economics/Maths principal subject; age up to 37 as on 8 Jan; apply 25 Dec - 8 Jan 2027 on OJAS)",
+    "organizing_body": "Gujarat Panchayat Service Selection Board (GPSSB)",
+    "post_type": "State Govt / Gujarat / Statistical",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-25",
+    "application_deadline": "2027-01-08",
+    "apply_url": "https://ojas.gujarat.gov.in",
+    "source_url": "https://gpssb.gujarat.gov.in",
+    "min_age": 18,
+    "max_age_general": 37,
+    "age_cutoff_date": "2027-01-08",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-25",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "West Bengal",
+    "exam_date": null,
+    "id": "cmoh-murshidabad-2026-184",
+    "title": "CMOH Murshidabad NHM Contractual Posts 2026 — 184 posts, 12 roles (22 Dec notice; BPC-ASHA 52, CHA 31, Staff Nurse 27; post-wise ANM/GNM/D.Pharm/degree; age 21-40 as on 1 Jan 2026; register by 14 Jan, submit by 16 Jan 2027)",
+    "organizing_body": "Chief Medical Officer of Health, Murshidabad",
+    "post_type": "State Govt / West Bengal / Health / Contract",
+    "notification_date": "2026-12-22",
+    "application_start_date": "2026-12-24",
+    "application_deadline": "2027-01-14",
+    "apply_url": "https://hr.wbhealth.gov.in",
+    "source_url": "https://www.wbhealth.gov.in",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
   }
 ]
