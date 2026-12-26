@@ -3933,14 +3933,14 @@
   },
   {
     "id": "kfd-beat-forester-2026-450",
-    "title": "Karnataka Forest Beat Forester / Forest Guard 2026 — 450 posts (355 Residual Parent Cadre + 95 Kalyana Karnataka; II PUC / 12th pass or equivalent; fee by 23 Dec)",
+    "title": "Karnataka Forest Beat Forester / Forest Guard 2026 — 450 posts (355 Residual Parent Cadre + 95 Kalyana Karnataka; II PUC / 12th pass; extended: apply by 30 Dec, fee by 31 Dec, edit 23-30 Dec)",
     "organizing_body": "Karnataka Forest Department (KFD) via Karnataka Examinations Authority (KEA)",
     "post_type": "State Govt / Forest Guard",
     "notification_date": "2026-11-17",
     "application_start_date": "2026-11-23",
-    "application_deadline": "2026-12-22",
+    "application_deadline": "2026-12-30",
     "exam_date": null,
-    "official_pdf_url": null,
+    "official_pdf_url": "https://cetonline.karnataka.gov.in/keawebentry456/kfdrrpc2026/20261225135736english.pdf",
     "apply_url": "https://cetonline.karnataka.gov.in/kea/",
     "source_url": "https://aranya.gov.in/",
     "verified_on": null,
@@ -3958,7 +3958,7 @@
     "min_percentage": 0.0,
     "state_restriction": "Karnataka",
     "topics": [],
-    "last_checked_at": "2026-12-20"
+    "last_checked_at": "2026-12-26"
   },
   {
     "id": "sambhajinagar-kotwal-282",
@@ -6668,5 +6668,92 @@
       "BVSc",
       "Any Post Graduate"
     ]
+  },
+  {
+    "id": "osssc-mlt-2026-380",
+    "title": "OSSSC Medical Laboratory Technician 2026 — 380 posts (320 District Cadre + 60 State Cadre, Advt IIE-99/2026-3440; +2 Science + DMLT + Odisha council registration; age 21-42; extended: register by 4 Jan, apply by 9 Jan 2027)",
+    "organizing_body": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+    "post_type": "State Govt / Odisha / Lab Technician",
+    "notification_date": "2026-11-13",
+    "application_start_date": "2026-11-17",
+    "application_deadline": "2027-01-09",
+    "exam_date": null,
+    "official_pdf_url": "https://www.osssc.gov.in/Public/Download/Notification/20261224180639_3991.pdf",
+    "apply_url": "https://www.osssc.gov.in/Public/OSSSC/Default.aspx",
+    "source_url": "https://www.osssc.gov.in/Public/Pages/Notification.aspx",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-11-13",
+    "allowed_degrees": [
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Odisha",
+    "topics": [],
+    "last_checked_at": "2026-12-26"
+  },
+  {
+    "id": "gujarat-tet1-2027",
+    "title": "Gujarat TET-I 2027 — Teacher Eligibility Test, Classes 1-5 (SEB Gandhinagar; HSC + 2-yr PTC/D.El.Ed, 4-yr B.El.Ed or 2-yr Special Education diploma; extended: apply by 28 Dec, fee by 29 Dec; exam tentatively 14 Feb 2027)",
+    "organizing_body": "State Examination Board (SEB), Gandhinagar, Gujarat",
+    "post_type": "State / Gujarat / Teacher Eligibility Test",
+    "notification_date": "2026-12-01",
+    "application_start_date": "2026-12-15",
+    "application_deadline": "2026-12-28",
+    "exam_date": "2027-02-14",
+    "official_pdf_url": "https://www.sebexam.org/AdvertiseFiles/2026/15295-417_122026.pdf",
+    "apply_url": "https://ojas.gujarat.gov.in/",
+    "source_url": "https://www.sebexam.org/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 99,
+    "age_cutoff_date": "2026-12-28",
+    "allowed_degrees": [
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Gujarat",
+    "topics": [],
+    "last_checked_at": "2026-12-26"
+  },
+  {
+    "id": "gujarat-tet3-2027",
+    "title": "Gujarat TET-3 2027 — Physical Education Assistant eligibility test, govt primary schools (SEB Gandhinagar; HSC 50% + NCTE physical education training 45%; Gujarat domicile compulsory; apply 8-18 Jan, fee by 19 Jan; exam tentatively 28 Feb 2027)",
+    "organizing_body": "State Examination Board (SEB), Gandhinagar, Gujarat",
+    "post_type": "State / Gujarat / Teacher Eligibility Test",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2027-01-08",
+    "application_deadline": "2027-01-18",
+    "exam_date": "2027-02-28",
+    "official_pdf_url": "https://www.sebexam.org/AdvertiseFiles/2026/tet-3%20exam-2027%20notification_122026.pdf",
+    "apply_url": "https://ojas.gujarat.gov.in/",
+    "source_url": "https://www.sebexam.org/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 99,
+    "age_cutoff_date": "2027-01-18",
+    "allowed_degrees": [
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 50.0,
+    "state_restriction": "Gujarat",
+    "topics": [],
+    "last_checked_at": "2026-12-26"
   }
 ]
