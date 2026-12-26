@@ -6522,5 +6522,151 @@
     "allowed_degrees": [
       "B.Sc"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-26",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "exam_date": null,
+    "id": "jkssb-junior-asst-13-2026-409",
+    "title": "JKSSB Junior Assistant 2026 — 409 tentative posts (Advt 13 of 2026 dated 24 Dec; Junior Assistant 334 + Junior Secretariat Assistant 75; any graduate + typing 35 wpm, J&K domicile; age 18-40 OM as on 1 Jan 2026; apply 5 Jan - 3 Feb 2027)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "UT Govt / J&K / Clerical",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2027-01-05",
+    "application_deadline": "2027-02-03",
+    "apply_url": "https://jkssb.nic.in",
+    "source_url": "https://jkssb.nic.in",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-26",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Odisha",
+    "exam_date": null,
+    "id": "ossc-ctsre-2026-294",
+    "title": "OSSC CTSRE 2026 — 294 Group-B posts (Advt 4717/OSSC dated 24 Dec; JE Civil 285, Architectural Assistant 9; diploma Civil/Architectural Assistantship SCTE&VT + Odia; age 21-42 as on 1 Jan 2026; register 2 Jan - 1 Feb, submit by 4 Feb 2027)",
+    "organizing_body": "Odisha Staff Selection Commission (OSSC)",
+    "post_type": "State Govt / Odisha / Junior Engineer",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2027-01-02",
+    "application_deadline": "2027-02-04",
+    "apply_url": "https://www.ossc.gov.in",
+    "source_url": "https://www.ossc.gov.in",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Diploma"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-26",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": "Madhya Pradesh",
+    "exam_date": "2027-02-07",
+    "id": "mppsc-forest-service-2027-36",
+    "title": "MPPSC State Forest Service Exam 2027 — 36 posts (Advt 16/2026 dated 24 Dec; Assistant Conservator of Forest 2, Forest Ranger 34; Science/Engineering/Technology graduate; age 21-40 ACF, 21-33 Ranger as on 1 Jan 2027; apply 26 Dec - 8 Jan, Prelims 7 Feb)",
+    "organizing_body": "Madhya Pradesh Public Service Commission (MPPSC)",
+    "post_type": "State Govt / Madhya Pradesh / Forest",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-26",
+    "application_deadline": "2027-01-08",
+    "apply_url": "https://mppsc.mp.gov.in",
+    "source_url": "https://mppsc.mp.gov.in",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "B.Sc",
+      "B.Tech",
+      "BE"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-26",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "npcil-maps-kalpakkam-2026-68",
+    "title": "NPCIL MAPS Kalpakkam 2026 — 68 posts (Advt NPCIL/MAPS/HRM/2026/01 dated 24 Dec; Stipendiary Trainee Cat-I 14 diploma/B.Sc 60%, Cat-II 52 Plant Operator 33 + ITI trades, Assistant 1, Nurse 1; age 18-24/25 as on 18 Jan; apply 29 Dec - 18 Jan 16:00)",
+    "organizing_body": "Nuclear Power Corporation of India Ltd (NPCIL), MAPS Kalpakkam",
+    "post_type": "Central Govt / PSU / Trainee",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2026-12-29",
+    "application_deadline": "2027-01-18",
+    "apply_url": "https://www.npcilcareers.co.in",
+    "source_url": "https://www.npcilcareers.co.in",
+    "min_age": 18,
+    "max_age_general": 25,
+    "age_cutoff_date": "2027-01-18",
+    "allowed_degrees": [
+      "12th",
+      "Diploma",
+      "B.Sc",
+      "ITI"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "allowed_streams": [
+      "Any"
+    ],
+    "topics": [],
+    "last_checked_at": "2026-12-26",
+    "official_pdf_url": null,
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "exam_date": null,
+    "id": "upsc-advt-16-2026-17",
+    "title": "UPSC Advt 16/2026 — 17 posts (Veterinary Officer GNCT Delhi 14: veterinary qualification + council registration, age up to 35; JSO Psychology Railway Board 3: PG Psychology + 2 yrs experience, age up to 30; apply 14 Jan - 3 Feb 2027 18:00)",
+    "organizing_body": "Union Public Service Commission (UPSC)",
+    "post_type": "Central Govt / UPSC / Direct Recruitment",
+    "notification_date": "2026-12-26",
+    "application_start_date": "2027-01-14",
+    "application_deadline": "2027-02-03",
+    "apply_url": "https://upsconline.nic.in",
+    "source_url": "https://upsc.gov.in",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2027-02-03",
+    "allowed_degrees": [
+      "BVSc",
+      "Any Post Graduate"
+    ]
   }
 ]
