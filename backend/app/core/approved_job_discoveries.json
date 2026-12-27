@@ -6844,5 +6844,37 @@
   "state_restriction": "Ladakh",
   "topics": [],
   "last_checked_at": "2026-12-27"
+ },
+ {
+  "id": "sjvn-apprentice-2026-100",
+  "title": "SJVN Apprentice Training 2026 — 100 seats, Himachal Pradesh (Advt 128/2026; Graduate 40, Diploma 25, ITI 35; HP domicile only; age 18-30; extended last date 28 Dec 2026 23:59)",
+  "organizing_body": "SJVN Limited (Navratna CPSE, Ministry of Power)",
+  "post_type": "PSU / Apprentice",
+  "notification_date": "2026-11-16",
+  "application_start_date": "2026-11-18",
+  "application_deadline": "2026-12-28",
+  "official_pdf_url": "https://sjvn.nic.in/sites/default/files/2026-11/Detailed%20english%20advertisement-Apprenticeship.pdf",
+  "apply_url": "https://recruitment.sjvn.co.in/ErecruitLogin/Login.jsp",
+  "source_url": "https://sjvn.nic.in/en/current-job",
+  "min_age": 18,
+  "max_age_general": 30,
+  "age_cutoff_date": "2026-12-17",
+  "allowed_degrees": [
+   "10th",
+   "ITI",
+   "Diploma",
+   "B.Tech",
+   "BE"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Himachal Pradesh",
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "topics": [],
+  "last_checked_at": "2026-12-27"
  }
 ]
