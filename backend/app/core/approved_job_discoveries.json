@@ -6906,5 +6906,33 @@
   "state_restriction": "Uttar Pradesh",
   "topics": [],
   "last_checked_at": "2026-12-27"
+ },
+ {
+  "id": "lic-hfl-junior-asst-2026-16",
+  "title": "LIC HFL Junior Assistant 2026 — 16 posts, 14 locations (notice dated 23 Dec 2026; regular graduate 55% any discipline, distance/part-time not eligible; computer skills; age 21-30 as on 1 Dec 2026; online exam + interview; apply by 10 Jan 2027)",
+  "organizing_body": "LIC Housing Finance Ltd (LIC HFL)",
+  "post_type": "Banking / Housing Finance / Assistant",
+  "notification_date": "2026-12-23",
+  "application_start_date": null,
+  "application_deadline": "2027-01-10",
+  "exam_date": null,
+  "official_pdf_url": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf",
+  "apply_url": "https://online.lichousing.com/submit_resume_jr_assistant/index.php",
+  "source_url": "https://www.lichousing.com/careers",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 21,
+  "max_age_general": 30,
+  "age_cutoff_date": "2026-12-01",
+  "allowed_degrees": [
+   "Any Graduate"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 55.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2026-12-27"
  }
 ]
