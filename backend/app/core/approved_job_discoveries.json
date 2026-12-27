@@ -6783,5 +6783,66 @@
   "state_restriction": null,
   "topics": [],
   "last_checked_at": "2026-12-26"
+ },
+ {
+  "id": "jkssb-si-14-2026-274",
+  "title": "JKSSB Sub-Inspector 2026 — 274 posts (Advt 14 of 2026; SI 244 any graduate, SI Telecommunication 30 B.E./B.Tech listed streams; J&K domicile; age 18-28 as on 1 Jan 2026; apply 22 Jan - 20 Feb 2027)",
+  "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+  "post_type": "UT Govt / J&K / Police",
+  "notification_date": "2026-12-26",
+  "application_start_date": "2027-01-22",
+  "application_deadline": "2027-02-20",
+  "exam_date": null,
+  "official_pdf_url": "https://jkssb.nic.in/Pdf/Advertisement_Notification_14OF2026_26122026.pdf",
+  "apply_url": "https://jkssb.nic.in/applyonline/",
+  "source_url": "https://jkssb.nic.in/Advertisement.html",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 18,
+  "max_age_general": 28,
+  "age_cutoff_date": "2026-01-01",
+  "allowed_degrees": [
+   "Any Graduate",
+   "BE",
+   "B.Tech"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Jammu and Kashmir",
+  "topics": [],
+  "last_checked_at": "2026-12-27"
+ },
+ {
+  "id": "lssssb-ladakh-10plus2-2026-150",
+  "title": "Ladakh LSSSSB 10+2 Level Recruitment 2026 — 150 UT-cadre posts (Advt LSSSSB/2026/02; JE Civil 31, Extension Educator 26, JE Electric 19; post-wise 10+2/diploma/ITI; Ladakh domicile; apply by 22 Jan 2027 18:00)",
+  "organizing_body": "Ladakh Subordinate Services Staff Selection Board (LSSSSB)",
+  "post_type": "UT Govt / Ladakh / 10+2 Level",
+  "notification_date": "2026-12-23",
+  "application_start_date": "2026-12-23",
+  "application_deadline": "2027-01-22",
+  "exam_date": null,
+  "official_pdf_url": "https://lssssb.ladakh.gov.in/storage/uploads/advertisements/LSSSSB%20Advertisement%20Notice%20for%2010+2%20Level.pdf",
+  "apply_url": "https://lssssb.ladakh.gov.in/login",
+  "source_url": "https://lssssb.ladakh.gov.in/",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 18,
+  "max_age_general": 40,
+  "age_cutoff_date": "2026-01-01",
+  "allowed_degrees": [
+   "12th",
+   "Diploma",
+   "ITI",
+   "Specialist / Post-Wise"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Ladakh",
+  "topics": [],
+  "last_checked_at": "2026-12-27"
  }
 ]
