@@ -6876,5 +6876,35 @@
   "verification_status": "check_required",
   "topics": [],
   "last_checked_at": "2026-12-27"
+ },
+ {
+  "id": "kgbv-deoria-2026-23",
+  "title": "KGBV Deoria Contract Posts 2026 — 23 women-only posts, 13 schools (Samagra Shiksha/KGBV/14349-57/2026-27 dated 24 Dec; Teacher 15, PGT 2, Cook 5, Peon 1; age 25-45 as on 1 Apr 2026; registered post by 8 Jan 2027 17:00)",
+  "organizing_body": "District Basic Education Officer, Deoria (Samagra Shiksha, UP)",
+  "post_type": "State Govt / UP / Teaching / Contract / Women",
+  "notification_date": "2026-12-24",
+  "application_start_date": "2026-12-24",
+  "application_deadline": "2027-01-08",
+  "exam_date": null,
+  "official_pdf_url": "https://cdn.s3waas.gov.in/s39872ed9fc22fc182d371c3e9ed316094/uploads/2026/12/17982772253908.pdf",
+  "apply_url": "https://deoria.nic.in/notice/application-for-selection-of-only-female-candidate-in-kasturaba-gandhi-aawasiy-balika-vidyalay-kgbv/",
+  "source_url": "https://deoria.nic.in/notice/application-for-selection-of-only-female-candidate-in-kasturaba-gandhi-aawasiy-balika-vidyalay-kgbv/",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 25,
+  "max_age_general": 45,
+  "age_cutoff_date": "2026-04-01",
+  "allowed_degrees": [
+   "Graduate",
+   "Post Graduate",
+   "8th"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Uttar Pradesh",
+  "topics": [],
+  "last_checked_at": "2026-12-27"
  }
 ]
