@@ -3904,21 +3904,21 @@
  },
  {
   "id": "ksfes-fire-2026-490",
-  "title": "Karnataka KSFES Fire Fighter & Fire Station Officer 2026 — 490 posts (Fire Fighter 470: SSLC with Kannada, men only; Fire Station Officer 20: BSc with Chemistry; fee by 23 Dec)",
+  "title": "Karnataka KSFES Fire Fighter & Fire Station Officer 2026 — 490 posts (Fire Fighter 470: SSLC with Kannada, men only; Fire Station Officer 20: BSc with Chemistry; extended last date 28 Dec 17:00, fee by same date)",
   "organizing_body": "Karnataka State Fire and Emergency Services (KSFES) via Karnataka Examinations Authority (KEA)",
   "post_type": "State Govt / Fire Services",
   "notification_date": "2026-11-19",
   "application_start_date": "2026-11-23",
-  "application_deadline": "2026-12-22",
+  "application_deadline": "2026-12-28",
   "exam_date": null,
-  "official_pdf_url": null,
+  "official_pdf_url": "https://cetonline.karnataka.gov.in/keawebentry456/ksfedrpc2026/agni24122026kannada.pdf",
   "apply_url": "https://cetonline.karnataka.gov.in/kea/",
   "source_url": "https://cetonline.karnataka.gov.in/kea/",
   "verified_on": null,
   "verification_status": "check_required",
   "min_age": 18,
   "max_age_general": 31,
-  "age_cutoff_date": "2026-12-22",
+  "age_cutoff_date": "2026-12-28",
   "allowed_degrees": [
    "10th",
    "B.Sc"
@@ -3929,7 +3929,7 @@
   "min_percentage": 0.0,
   "state_restriction": "Karnataka",
   "topics": [],
-  "last_checked_at": "2026-12-20"
+  "last_checked_at": "2026-12-28"
  },
  {
   "id": "kfd-beat-forester-2026-450",
@@ -6984,6 +6984,38 @@
   "age_cutoff_date": "2026-10-31",
   "allowed_degrees": [
    "Any Post Graduate",
+   "Specialist / Post-Wise"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2026-12-28"
+ },
+ {
+  "id": "itpo-various-2026-46",
+  "title": "ITPO Various Posts 2026 — 46 posts (Sr Asst Civil 7/Elec 4/Arch 1, Asst Accounts 10, Jr Steno 5, Jr Asst 19; degree/diploma + experience; SSC 2024/GATE score-based, not finally recommended; age max 27-28; extended last date 29 Dec 23:59)",
+  "organizing_body": "India Trade Promotion Organisation (ITPO), Govt of India Enterprise",
+  "post_type": "Central Govt / PSU / Assistant",
+  "notification_date": "2026-10-14",
+  "application_start_date": "2026-10-17",
+  "application_deadline": "2026-12-29",
+  "exam_date": null,
+  "official_pdf_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
+  "apply_url": "https://jobapply.in/itpo2026/",
+  "source_url": "https://jobapply.in/itpo2026/",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 18,
+  "max_age_general": 28,
+  "age_cutoff_date": "2026-12-29",
+  "allowed_degrees": [
+   "Any Graduate",
+   "B.Com",
+   "B.Tech",
+   "Diploma",
    "Specialist / Post-Wise"
   ],
   "allowed_streams": [
