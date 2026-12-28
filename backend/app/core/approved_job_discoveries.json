@@ -7089,5 +7089,33 @@
   "state_restriction": null,
   "topics": [],
   "last_checked_at": "2026-12-28"
+ },
+ {
+  "id": "gurugram-court-2026-94",
+  "title": "Gurugram District Court 2026 — 94 temporary posts (Process Server 11: matriculate + Hindi/Punjabi; Peon/Addl. Peon 83: Middle standard; age 18-42 as on 1 Jan 2027; offline by hand/post by 11 Jan 2027 17:00; interview 17-23 Jan)",
+  "organizing_body": "Office of the District and Sessions Judge, Gurugram (Haryana)",
+  "post_type": "State Govt / Court / Peon",
+  "notification_date": "2026-12-28",
+  "application_start_date": "2026-12-28",
+  "application_deadline": "2027-01-11",
+  "exam_date": null,
+  "official_pdf_url": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122868.pdf",
+  "apply_url": "https://gurugram.dcourts.gov.in/notice-category/notifications/",
+  "source_url": "https://gurugram.dcourts.gov.in/notice-category/notifications/",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 18,
+  "max_age_general": 42,
+  "age_cutoff_date": "2027-01-01",
+  "allowed_degrees": [
+   "10th"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Haryana",
+  "topics": [],
+  "last_checked_at": "2026-12-28"
  }
 ]
