@@ -7025,5 +7025,69 @@
   "state_restriction": null,
   "topics": [],
   "last_checked_at": "2026-12-28"
+ },
+ {
+  "id": "iocl-gujarat-refinery-appr-252",
+  "title": "IOCL Gujarat Refinery Apprentice 2026-27 (II) — 252 tentative seats (Advt JR/02/2026-27; B.Sc/ITI/diploma/graduate/12th post-wise, 50% UR-EWS-OBC; age 18-24 as on 30 Nov; apply 28 Dec-11 Jan 2027, NAPS/NATS + MS form both mandatory)",
+  "organizing_body": "Indian Oil Corporation Limited (IOCL), Gujarat Refinery, Vadodara",
+  "post_type": "Central Govt / PSU / Apprentice",
+  "notification_date": "2026-12-28",
+  "application_start_date": "2026-12-28",
+  "application_deadline": "2027-01-11",
+  "exam_date": null,
+  "official_pdf_url": "https://iocl.com/admin/img/Apprenticeships/Files/1121f9ee26b04c3f8504ea9c9d8bf136.pdf",
+  "apply_url": "https://iocl.com/apprenticeships",
+  "source_url": "https://iocl.com/apprenticeships",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 18,
+  "max_age_general": 24,
+  "age_cutoff_date": "2026-11-30",
+  "allowed_degrees": [
+   "B.Sc",
+   "ITI",
+   "Diploma",
+   "Any Graduate",
+   "12th Pass",
+   "Specialist / Post-Wise"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 50.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2026-12-28"
+ },
+ {
+  "id": "madras-hc-various-2026-143",
+  "title": "Madras High Court Various Posts 2026 — 143 posts (Notif. 212/2026; Jr Transcriptor 113, Chauffeur 25, Photocopier Operator 4, Bearer 1; degree/10th+LMV/8th post-wise; age 18-35 UR as on 1 Jul 2026; fee Rs500/post; apply by 27 Jan 2027, fee 28 Jan)",
+  "organizing_body": "High Court of Madras, Tamil Nadu",
+  "post_type": "State Govt / High Court / Clerical",
+  "notification_date": "2026-12-27",
+  "application_start_date": "2026-12-27",
+  "application_deadline": "2027-01-27",
+  "exam_date": null,
+  "official_pdf_url": "https://mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+  "apply_url": "https://www.mhc.tn.gov.in/recruitment/login",
+  "source_url": "https://www.mhc.tn.gov.in/recruitment/login",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 18,
+  "max_age_general": 35,
+  "age_cutoff_date": "2026-07-01",
+  "allowed_degrees": [
+   "Any Graduate",
+   "10th Pass",
+   "8th Pass",
+   "Specialist / Post-Wise"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2026-12-28"
  }
 ]
