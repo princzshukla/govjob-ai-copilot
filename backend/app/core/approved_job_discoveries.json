@@ -7244,5 +7244,34 @@
   "state_restriction": "Manipur",
   "topics": [],
   "last_checked_at": "2026-12-29"
+ },
+ {
+  "id": "haryana-adj-hsjs-2026-32",
+  "title": "Haryana Additional District & Sessions Judge 2026-27 — 32 posts (HSJS Exam, direct recruitment; advocate with 7 years practice as on 31 Jan 2027; age 35-45; fee Rs1,000/Rs250; apply 5-31 Jan 2027 23:59; highcourtchd.gov.in)",
+  "organizing_body": "High Court of Punjab and Haryana, Chandigarh",
+  "post_type": "State Govt / Haryana / Judiciary",
+  "notification_date": "2026-12-28",
+  "application_start_date": "2027-01-05",
+  "application_deadline": "2027-01-31",
+  "exam_date": null,
+  "official_pdf_url": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_b0c05.pdf",
+  "apply_url": "https://highcourtchd.gov.in/?mod=recr_judicial&mtype=jo",
+  "source_url": "https://highcourtchd.gov.in/?mod=recr_judicial&mtype=jo",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 35,
+  "max_age_general": 45,
+  "age_cutoff_date": "2027-01-31",
+  "allowed_degrees": [
+   "LLB",
+   "Any Graduate"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Haryana",
+  "topics": [],
+  "last_checked_at": "2026-12-29"
  }
 ]
