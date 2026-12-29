@@ -7273,5 +7273,35 @@
   "state_restriction": "Haryana",
   "topics": [],
   "last_checked_at": "2026-12-29"
+ },
+ {
+  "id": "oicl-ao-scale1-2026-596",
+  "title": "OICL Administrative Officer Scale-I 2026-27 — 596 posts (Generalist 200, Specialist 396; graduate/PG 60% for Generalist, 55% SC/ST/PwBD; age 21-30 as on 30 Nov 2026; fee Rs1,000/Rs250; prelims 25 Jan, mains 7 Mar 2027 tentative)",
+  "organizing_body": "The Oriental Insurance Company Limited (OICL)",
+  "post_type": "PSU / Insurance / Officer Scale-I",
+  "notification_date": "2026-12-29",
+  "application_start_date": "2026-12-29",
+  "application_deadline": "2027-01-12",
+  "exam_date": "2027-01-25",
+  "official_pdf_url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
+  "apply_url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+  "source_url": "https://orientalinsurance.org.in/careers",
+  "verified_on": null,
+  "verification_status": "check_required",
+  "min_age": 21,
+  "max_age_general": 30,
+  "age_cutoff_date": "2026-11-30",
+  "allowed_degrees": [
+   "Any Graduate",
+   "Any Post Graduate",
+   "Specialist / Post-Wise"
+  ],
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 60.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2026-12-29"
  }
 ]
