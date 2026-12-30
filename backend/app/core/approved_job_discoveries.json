@@ -6758,23 +6758,24 @@
   },
   {
     "id": "dge-ncs-young-professional-140",
-    "title": "DGE NCS Young Professional 2026 — 140 tentative posts, 34 States/UTs (PG any discipline; Hindi+English+local language; age 21-35; Rs40,000/month; 1-yr contract extendable to 5; apply by 18 Jan 2027)",
+    "title": "DGE NCS Young Professional 2026 — 140 tentative posts, 34 States/UTs (PG or 4-yr bachelor's + 1-yr relevant exp; age 22-35; Rs60,000/month; 3-yr contract extendable to 5; apply by 25 Jan 2027)",
     "organizing_body": "Directorate General of Employment (DGE), Ministry of Labour & Employment",
     "post_type": "Central Govt / Contractual / Young Professional",
     "notification_date": "2026-12-26",
     "application_start_date": "2026-12-26",
-    "application_deadline": "2027-01-18",
+    "application_deadline": "2027-01-25",
     "exam_date": null,
     "official_pdf_url": "https://ncs.gov.in/assets/pdf/yp-annexure-i-state-wise-vacancies.pdf",
     "apply_url": "https://ncs.gov.in/yp-registration",
     "source_url": "https://ncs.gov.in/yp-registration",
     "verified_on": null,
     "verification_status": "check_required",
-    "min_age": 21,
+    "min_age": 22,
     "max_age_general": 35,
-    "age_cutoff_date": "2027-01-18",
+    "age_cutoff_date": "2027-01-25",
     "allowed_degrees": [
-      "Any Post Graduate"
+      "Any Post Graduate",
+      "Bachelor Degree (4 years or more)"
     ],
     "allowed_streams": [
       "Any"
@@ -6782,7 +6783,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-26"
+    "last_checked_at": "2026-12-30"
   },
   {
     "id": "jkssb-si-14-2026-274",
@@ -7444,6 +7445,38 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Jammu and Kashmir",
+    "topics": [],
+    "last_checked_at": "2026-12-30"
+  },
+  {
+    "id": "jipmer-asst-prof-2026-40",
+    "title": "JIPMER Assistant Professor 2026 — 40 regular posts (Puducherry 33, Karaikal 7; Advt JPADVI0RECT(1)/7/2026 dated 30 Dec; MD/MS/DM/M.Ch post-wise + teaching exp; max age 50 as on 30 Jan 2027; Level-12; apply by 30 Jan 2027 16:30)",
+    "organizing_body": "Jawaharlal Institute of Postgraduate Medical Education & Research (JIPMER)",
+    "post_type": "Central Govt / Medical / Faculty",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-30",
+    "exam_date": null,
+    "official_pdf_url": "https://jipmer.edu.in/sites/default/files/2026-12/Detailed_advertisement%2030122026.pdf",
+    "apply_url": "https://www.jipmer.edu.in/",
+    "source_url": "https://jipmer.edu.in/announcement",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2027-01-30",
+    "allowed_degrees": [
+      "MBBS",
+      "MD",
+      "MS",
+      "DM",
+      "M.Ch"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-30"
   }
