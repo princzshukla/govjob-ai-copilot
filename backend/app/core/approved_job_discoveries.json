@@ -4870,14 +4870,14 @@
   },
   {
     "id": "jkssb-je-mech-2026-127",
-    "title": "JKSSB Junior Engineer (Mechanical) 2026 — 127 posts (Advt 10 of 2026; Public Works R&B; 3-yr diploma/degree in Mechanical or Aeronautical/Automobile/Production; J&K domicile only; last date today 22 Dec 23:59)",
+    "title": "JKSSB Junior Engineer (Mechanical) 2026 — 127 posts (Advt 10 of 2026; Public Works R&B; 3-yr diploma/degree in Mechanical or Aeronautical/Automobile/Production; J&K domicile only; last date extended to 1 Jan 2027)",
     "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
     "post_type": "State Govt / Jammu and Kashmir / Engineering",
     "notification_date": "2026-10-21",
     "application_start_date": "2026-11-23",
-    "application_deadline": "2026-12-22",
+    "application_deadline": "2027-01-01",
     "exam_date": null,
-    "official_pdf_url": null,
+    "official_pdf_url": "https://jkssb.nic.in/Pdf/Extension_Notice_10OF2026_22122026.pdf",
     "apply_url": "https://jkssb.nic.in/",
     "source_url": "https://jkssb.nic.in/",
     "verified_on": null,
@@ -4896,7 +4896,7 @@
     "min_percentage": 0.0,
     "state_restriction": "Jammu and Kashmir",
     "topics": [],
-    "last_checked_at": "2026-12-22"
+    "last_checked_at": "2026-12-30"
   },
   {
     "id": "opsc-imo-2026-58",
@@ -4928,14 +4928,14 @@
   },
   {
     "id": "jkssb-je-civil-2026-458",
-    "title": "JKSSB Junior Engineer (Civil) 2026 — 458 posts (Advt 11 of 2026; Jal Shakti 282 + Public Works R&B 176; 3-yr diploma/degree in Civil or AMIE; J&K domicile only; fee by 29 Dec 23:59)",
+    "title": "JKSSB Junior Engineer (Civil) 2026 — 458 posts (Advt 11 of 2026; Jal Shakti 282 + Public Works R&B 176; 3-yr diploma/degree in Civil or AMIE; J&K domicile only; last date extended to 8 Jan 2027)",
     "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
     "post_type": "State Govt / Jammu and Kashmir / Engineering",
     "notification_date": "2026-10-27",
     "application_start_date": "2026-11-30",
-    "application_deadline": "2026-12-29",
+    "application_deadline": "2027-01-08",
     "exam_date": null,
-    "official_pdf_url": null,
+    "official_pdf_url": "https://jkssb.nic.in/Pdf/Extension_Notice_11OF2026_28122026.pdf",
     "apply_url": "https://jkssb.nic.in/",
     "source_url": "https://jkssb.nic.in/",
     "verified_on": null,
@@ -4954,7 +4954,7 @@
     "min_percentage": 0.0,
     "state_restriction": "Jammu and Kashmir",
     "topics": [],
-    "last_checked_at": "2026-12-22"
+    "last_checked_at": "2026-12-30"
   },
   {
     "id": "hppsc-allied-services-2026-52",
@@ -7360,6 +7360,90 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-30"
+  },
+  {
+    "id": "jkssb-constable-exec-15-2026",
+    "title": "JKSSB Constable (Executive) 2026 — 1,346 posts (Advt 15 of 2026; Jammu 1,204 + Kashmir 142; 10th pass; J&K domicile only; age 18-28 as on 1 Jan 2026; fee Rs700/Rs600; apply 8 Feb - 9 Mar 2027)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "UT Govt / J&K / Police",
+    "notification_date": "2026-12-28",
+    "application_start_date": "2027-02-08",
+    "application_deadline": "2027-03-09",
+    "exam_date": null,
+    "official_pdf_url": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/Whatsnew.html",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "10th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "topics": [],
+    "last_checked_at": "2026-12-30"
+  },
+  {
+    "id": "jkssb-constable-armed-16-2026",
+    "title": "JKSSB Constable (Armed & SDRF) 2026 — 1,111 posts (Advt 16 of 2026; Armed 998 + SDRF 113; 10th pass; J&K domicile only; age 18-28 as on 1 Jan 2026; fee Rs700/Rs600; apply 15 Feb - 16 Mar 2027)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "UT Govt / J&K / Police",
+    "notification_date": "2026-12-28",
+    "application_start_date": "2027-02-15",
+    "application_deadline": "2027-03-16",
+    "exam_date": null,
+    "official_pdf_url": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf",
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/Whatsnew.html",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "10th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
+    "topics": [],
+    "last_checked_at": "2026-12-30"
+  },
+  {
+    "id": "jkssb-constable-telecom-17-26",
+    "title": "JKSSB Constable (Telecommunication & Photographer) 2026 — 187 posts (Advt 17 of 2026; Telecom 179, Photographer 8; 12th Science, Photographer +6-month computer course & 2 yrs exp; J&K domicile; age 18-28; apply 30 Jan - 28 Feb 2027)",
+    "organizing_body": "Jammu and Kashmir Services Selection Board (JKSSB)",
+    "post_type": "UT Govt / J&K / Police",
+    "notification_date": "2026-12-28",
+    "application_start_date": "2027-01-30",
+    "application_deadline": "2027-02-28",
+    "exam_date": null,
+    "official_pdf_url": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf",
+    "apply_url": "https://jkssb.nic.in/",
+    "source_url": "https://jkssb.nic.in/Whatsnew.html",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 18,
+    "max_age_general": 28,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "12th"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Jammu and Kashmir",
     "topics": [],
     "last_checked_at": "2026-12-30"
   }
