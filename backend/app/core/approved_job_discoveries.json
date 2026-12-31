@@ -676,16 +676,16 @@
   },
   {
     "id": "bhel-various-posts-online-for-3feaea",
-    "title": "BHEL Various Posts Online Form 2026 (33 Vacancy) (BHEL)",
+    "title": "BHEL Medical Professionals 2026 — 33 posts (Advt 04/2026; Sr Medical Officer Specialist 19 + GDMO 14; MBBS/PG + 1 yr exp; max age 32/37 as on 1 Jan 2027; apply 1 Dec-15 Jan 2027, Corrigendum 01/2026)",
     "organizing_body": "Bharat Heavy Electricals Limited",
     "post_type": "Central Govt / PSU",
     "notification_date": "2026-11-28",
     "application_start_date": null,
-    "application_deadline": "2026-12-31",
+    "application_deadline": "2027-01-15",
     "exam_date": null,
-    "official_pdf_url": null,
-    "apply_url": null,
-    "source_url": "https://www.freejobalert.com/articles/bhel-recruitment-2026-medical-officer-gdmo-3085539",
+    "official_pdf_url": "https://bpl.bhel.com/bplweb_new/careers/recruitment/Corrigendum.pdf",
+    "apply_url": "https://bpl.bhel.com/bplweb_new/careers/recruitment/recruitment.html",
+    "source_url": "https://careers.bhel.in/index.jsp",
     "verified_on": null,
     "verification_status": "check_required",
     "min_age": 18,
@@ -702,7 +702,7 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-11-30"
+    "last_checked_at": "2026-12-31"
   },
   {
     "id": "gbpnihe-field-assistant-onlin-142201",
@@ -4724,14 +4724,14 @@
   },
   {
     "id": "appsc-diet-scert-lect-160",
-    "title": "APPSC Senior Lecturer DIET, Lecturer SCERT & Lecturer DIET 2026 — 160 posts (Notification 30/2026 dated 7 Dec; Senior Lecturer DIET 46, Lecturer SCERT 10, Lecturer DIET 104; subject PG 55% + M.Ed 50% or MA Education 50% with B.Ed by post, SCERT also…",
+    "title": "APPSC DIET/SCERT Lecturer 2026 — 160 posts (Notif 30/2026 dated 7 Dec; Sr Lecturer DIET 46, Lecturer SCERT 10, Lecturer DIET 104; PG+M.Ed/B.Ed by post; last date extended to 8 Jan 2027 23:55)",
     "organizing_body": "Andhra Pradesh Public Service Commission (APPSC), Vijayawada",
     "post_type": "State Govt / Andhra Pradesh / Teaching",
     "notification_date": "2026-12-07",
     "application_start_date": "2026-12-07",
-    "application_deadline": "2026-12-31",
+    "application_deadline": "2027-01-08",
     "exam_date": null,
-    "official_pdf_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_DetailedNotification_07122026.pdf",
+    "official_pdf_url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_Extension_Webnote_30122026.pdf",
     "apply_url": "https://psc.ap.gov.in/",
     "source_url": "https://psc.ap.gov.in/",
     "verified_on": null,
@@ -4749,7 +4749,7 @@
     "min_percentage": 55.0,
     "state_restriction": "Andhra Pradesh",
     "topics": [],
-    "last_checked_at": "2026-12-21"
+    "last_checked_at": "2026-12-31"
   },
   {
     "id": "nit-jalandhar-faculty-2026-86",
@@ -7920,6 +7920,180 @@
       "B.Tech",
       "BE",
       "Diploma"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "West Bengal",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "wb-police-constable-2026-11056",
+    "title": "West Bengal Police Constable 2026 — 11,056 posts (Constable men 9,281 + Lady Constable 1,775; Notice WBPRB/NOTICE-2026/38 dated 30 Dec, vacancy notice 31 Dec; Madhyamik/10th pass; age 18-35 as on 1 Jan 2026; apply 15 Jan-15 Feb 2027 23:59)",
+    "organizing_body": "West Bengal Police Recruitment Board (WBPRB)",
+    "post_type": "State Govt / West Bengal / Police Constable",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-15",
+    "application_deadline": "2027-02-15",
+    "official_pdf_url": "https://prb.wb.gov.in/uploads/recruitment/179871430076641.pdf",
+    "apply_url": "https://prb.wb.gov.in/quick/apply-online",
+    "source_url": "https://prb.wb.gov.in/recruitments/ee0d7972f5ca8bd1",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "West Bengal",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "wb-efr-rifleman-2026-985",
+    "title": "WB Police EFR Rifleman 2026 — 985 posts (Eastern Frontier Rifles Battalions, male Gorkha/Jharua only; Notice WBPRB/NOTICE-2026/37 dated 30 Dec; Madhyamik/10th pass; age 18-35 as on 1 Jan 2026; apply 10-31 Jan 2027 23:59)",
+    "organizing_body": "West Bengal Police Recruitment Board (WBPRB)",
+    "post_type": "State Govt / West Bengal / Rifleman",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-10",
+    "application_deadline": "2027-01-31",
+    "official_pdf_url": "https://prb.wb.gov.in/uploads/recruitment/179863425656807.pdf",
+    "apply_url": "https://prb.wb.gov.in/quick/apply-online",
+    "source_url": "https://prb.wb.gov.in/recruitments/e9f07be44b1e54bd",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Odisha",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "osssc-junior-asst-2026-1712",
+    "title": "OSSSC Junior Assistant 2026 — 1,712 posts (Junior Assistant 1,409 + Junior Assistant Welfare 303; Advt IIE-148/2026-4048 dated 30 Dec; degree any discipline + computer knowledge; max age 42 as on 1 Jan 2026; register 18 Jan-11 Feb, apply to 18 Feb 2027)",
+    "organizing_body": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+    "post_type": "State Govt / Odisha / Junior Assistant",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-18",
+    "application_deadline": "2027-02-18",
+    "official_pdf_url": "https://osssc.gov.in/Public/OSSSC/Default.aspx",
+    "apply_url": "https://osssc.gov.in/Public/Pages/Post_detail_information.aspx",
+    "source_url": "https://osssc.gov.in/Public/OSSSC/Default.aspx",
+    "min_age": 18,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Odisha",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "osssc-pharmacy-officer-1108",
+    "title": "OSSSC Pharmacy Officer 2026 — 1,108 posts (21 districts, Health & Family Welfare; Advt IIE-98/2026-4041 dated 30 Dec; +2 Science + D.Pharm, Odisha Pharmacy Council registration; age 21-42 as on 30 Dec 2026; register 22 Jan-15 Feb, apply to 22 Feb 2027)",
+    "organizing_body": "Odisha Sub-ordinate Staff Selection Commission (OSSSC)",
+    "post_type": "State Govt / Odisha / Pharmacy Officer",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-22",
+    "application_deadline": "2027-02-22",
+    "official_pdf_url": "https://osssc.gov.in/Public/OSSSC/Default.aspx",
+    "apply_url": "https://osssc.gov.in/Public/Pages/Post_detail_information.aspx",
+    "source_url": "https://osssc.gov.in/Public/OSSSC/Default.aspx",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-12-30",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Pharm",
+      "D.Pharm"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "ukpsc-ro-aro-2026-74",
+    "title": "UKPSC Review Officer / Assistant Review Officer 2026 — 74 posts (RO Secretariat 63 + Revenue Council 2, ARO UKPSC 9; Advt A-1/E-3/DR(RO/ARO)/2026 dated 31 Dec; graduate + Hindi computer typing; age 21-42; apply 31 Dec-20 Jan 2027 23:59)",
+    "organizing_body": "Uttarakhand Public Service Commission (UKPSC)",
+    "post_type": "State Govt / Uttarakhand / Review Officer",
+    "notification_date": "2026-12-31",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-20",
+    "official_pdf_url": "https://psc.uk.gov.in/public/uploads/recruitment/818758625.pdf",
+    "apply_url": "https://pscuk.net.in/",
+    "source_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Graduate"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "ecil-iti-apprentice-2026-108",
+    "title": "ECIL ITI Trade Apprentice 2026 — 108 seats (Advt 15/2026 dated 31 Dec; 12 trades incl Electronics Mechanic, Fitter; ITI relevant trade; age 18-25 as on 31 Dec 2026; register apprenticeshipindia.gov.in first; apply 31 Dec-17 Jan 2027 23:59)",
+    "organizing_body": "Electronics Corporation of India Limited (ECIL)",
+    "post_type": "PSU / ITI Apprentice",
+    "notification_date": "2026-12-31",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-17",
+    "official_pdf_url": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf",
+    "apply_url": "https://www.ecil.co.in/jobopenings",
+    "source_url": "https://www.ecil.co.in/jobopenings",
+    "min_age": 18,
+    "max_age_general": 25,
+    "age_cutoff_date": "2026-12-31",
+    "allowed_degrees": [
+      "ITI"
     ]
   }
 ]
