@@ -5425,9 +5425,9 @@
     "min_percentage": 0.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-23",
+    "last_checked_at": "2026-12-30",
     "id": "jipmer-senior-resident-2026-90",
-    "title": "JIPMER Senior Resident Dec 2026 — 90 posts, 3-yr tenure (Puducherry 77, Karaikal 13; Advt SR/1/3-2026/ADMN.VI; MD/MS/DNB/DM/M.Ch/MDS post-wise; max age 45 as on 28 Feb 2027; register by 4 Jan 16:30)",
+    "title": "JIPMER Senior Resident Dec 2026 — 91 regular posts, 3-yr tenure (revised by addendum 30 Dec; Advt SR/1/3-2026/ADMN.VI; MD/MS/DNB/DM/M.Ch/MDS post-wise; max age 45, crucial date 15 Mar 2027; register by 4 Jan 16:30)",
     "organizing_body": "Jawaharlal Institute of Postgraduate Medical Education & Research (JIPMER)",
     "post_type": "Central Govt / Medical / Senior Resident",
     "notification_date": "2026-12-22",
@@ -5437,7 +5437,7 @@
     "source_url": "https://jipmer.edu.in/",
     "min_age": 18,
     "max_age_general": 45,
-    "age_cutoff_date": "2027-02-28",
+    "age_cutoff_date": "2027-03-15",
     "allowed_degrees": [
       "MBBS",
       "MD",
@@ -7479,5 +7479,217 @@
     "state_restriction": null,
     "topics": [],
     "last_checked_at": "2026-12-30"
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-30",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "rrb-groupd-cen10-2026-35600",
+    "title": "RRB Group D Level-1 CEN 10/2026 — approx 35,600 posts (indicative notice 30 Dec; tentative apply 5 Jan-3 Feb 2027 23:59 on rrbapply.gov.in; qualification/age limit/fee in detailed CEN awaited; age as on 1 Jan 2027)",
+    "organizing_body": "Railway Recruitment Boards (RRB), Ministry of Railways",
+    "post_type": "Railways / Group D Level-1",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-05",
+    "application_deadline": "2027-02-03",
+    "official_pdf_url": "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments",
+    "apply_url": "https://www.rrbapply.gov.in/",
+    "source_url": "https://rrb.indianrailways.gov.in/chandigarh",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-30",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "mppgcl-phase1-2026-375",
+    "title": "MPPGCL Recruitment 2026-27 Phase-I — 375 regular posts (Advt 5074 dated 29 Dec; Plant Assistant 124, Security Sainik 41, Asst Manager HR 35, JE 88, AE Generation 20; qualification post-wise; age 18-40 as on 1 Jan 2027; tentative apply 11-31 Jan 2027)",
+    "organizing_body": "Madhya Pradesh Power Generating Company Limited (MPPGCL)",
+    "post_type": "State PSU / Madhya Pradesh / Power",
+    "notification_date": "2026-12-29",
+    "application_start_date": "2027-01-11",
+    "application_deadline": "2027-01-31",
+    "official_pdf_url": "https://www.mppgcl.mp.gov.in/CAREER/5074/Advertisement_2026-27_Phase-I_5074_29122026.pdf",
+    "apply_url": "https://chayan.mponline.gov.in/",
+    "source_url": "https://www.mppgcl.mp.gov.in/",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma",
+      "ITI",
+      "Any Graduate",
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-30",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "assam-rifles-tradesman-2026-354",
+    "title": "Assam Rifles Technical & Tradesman Rally 2026 — 354 Group-C posts, 17 trades, male only (Memo 1892 dated 3 Nov; form reopened 29 Dec-18 Jan 2027 by Memo 1975; 10th + ITI/diploma trade-wise; age mostly 18-23 as on 1 Jul 2026)",
+    "organizing_body": "Directorate General Assam Rifles, Ministry of Home Affairs",
+    "post_type": "Central Govt / Defence / Tradesman",
+    "notification_date": "2026-11-03",
+    "application_start_date": "2026-12-29",
+    "application_deadline": "2027-01-18",
+    "official_pdf_url": null,
+    "apply_url": "https://assamrifles.gov.in/OnlineForm/",
+    "source_url": "https://assamrifles.mha.gov.in/",
+    "min_age": 18,
+    "max_age_general": 23,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "10th",
+      "ITI",
+      "Diploma"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Karnataka",
+    "topics": [],
+    "last_checked_at": "2026-12-30",
+    "exam_date": "2027-03-14",
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "kea-mvi-2026-84",
+    "title": "Karnataka KEA Motor Vehicle Inspector 2026 — 84 Group-C posts (RPC 70 Advt ED/KEA/60/2026 + Kalyana-Karnataka 14 Advt 61/2026, 29 Dec; SSLC + 3-yr diploma Automobile/Mechanical + driving licence; age 18-40 general; apply by 25 Jan 2027, fee by 26 Jan)",
+    "organizing_body": "Karnataka Examinations Authority (KEA) for Transport Department",
+    "post_type": "State Govt / Karnataka / Transport",
+    "notification_date": "2026-12-29",
+    "application_start_date": "2026-12-29",
+    "application_deadline": "2027-01-25",
+    "official_pdf_url": "https://cetonline.karnataka.gov.in/keawebentry456/rtorpc2026/Notification_RPCkannada.pdf",
+    "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+    "source_url": "https://cetonline.karnataka.gov.in/kea/",
+    "min_age": 18,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-01-25",
+    "allowed_degrees": [
+      "Diploma",
+      "B.Tech",
+      "BE"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-30",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "iit-kgp-nonteaching-2026-78",
+    "title": "IIT Kharagpur Non-Teaching 2026 — 78 posts (Advt R/19/2026 dated 29 Dec; Junior Executive 43, Jr Technical Superintendent 21, Jr Accounts Officer 8, Sr Library Info Asst 6; qualification + experience post-wise; apply online by 29 Jan 2027)",
+    "organizing_body": "Indian Institute of Technology Kharagpur",
+    "post_type": "Central Govt / Non-Teaching",
+    "notification_date": "2026-12-29",
+    "application_start_date": "2026-12-29",
+    "application_deadline": "2027-01-29",
+    "official_pdf_url": "https://www.iitkgp.ac.in/assets/uploads/ntp/1798542950_Advertisement%20No%20R-19-2026%20Dated%2029-12-2026.pdf",
+    "apply_url": "https://www.iitkgp.ac.in/",
+    "source_url": "https://www.iitkgp.ac.in/",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2027-01-29",
+    "allowed_degrees": [
+      "Any Graduate",
+      "B.Com",
+      "Diploma",
+      "B.Tech",
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Kerala",
+    "topics": [],
+    "last_checked_at": "2026-12-30",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "krfb-engineer-supervisor-2026-241",
+    "title": "KRFB Kerala Project Engineer & Site Supervisor 2026 — 241 contract posts, 1 yr (Notif CMD/KRFB/002/2026 dated 30 Dec; Project Engineer Civil 75 Rs42,000/mo, Site Supervisor 166 Rs25,000/mo; max age 50 as on 30 Dec; apply by 15 Jan 2027 17:00)",
+    "organizing_body": "Kerala Road Fund Board (KRFB) via Centre for Management Development",
+    "post_type": "State Govt / Kerala / Engineering Contract",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-15",
+    "official_pdf_url": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/Notification-KRFB.pdf",
+    "apply_url": "https://cmd.kerala.gov.in/",
+    "source_url": "https://cmd.kerala.gov.in/",
+    "min_age": 18,
+    "max_age_general": 50,
+    "age_cutoff_date": "2026-12-30",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma",
+      "ITI"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Madhya Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "mp-anganwadi-2026-3125",
+    "title": "MP Anganwadi Worker & Helper 2026 Phase-II — 3,125 posts, women only (Worker 868 + Helper 2,257; Notif SAP-2/2026/6230 dated 29 Dec; 12th pass; age 18-35 as on 1 Jan 2026; same village/ward; apply 31 Dec-11 Jan 2027, correction 13 Jan)",
+    "organizing_body": "Directorate, Women and Child Development Department, Madhya Pradesh",
+    "post_type": "State Govt / Madhya Pradesh / Anganwadi",
+    "notification_date": "2026-12-29",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-11",
+    "official_pdf_url": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
+    "apply_url": "https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&Post=226",
+    "source_url": "https://chayan.mponline.gov.in/",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "12th"
+    ]
   }
 ]
