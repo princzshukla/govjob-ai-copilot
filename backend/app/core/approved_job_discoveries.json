@@ -7719,5 +7719,207 @@
     "allowed_degrees": [
       "Specialist / Post-Wise"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Delhi",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "dsssb-advt07-2026-1994",
+    "title": "DSSSB Various Posts 2026 — 1,994 posts (Advt 07/2026 dated 30 Dec; Nursing Officer 1,355, Statistical Asst 140, Librarian 96, Asst Teacher Nursery 93; post-wise qualification/age; apply 7 Jan noon-5 Feb 2027 23:59)",
+    "organizing_body": "Delhi Subordinate Services Selection Board (DSSSB)",
+    "post_type": "State Govt / Delhi / Various Posts",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-07",
+    "application_deadline": "2027-02-05",
+    "official_pdf_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advertisement_07-2026_1.pdf",
+    "apply_url": "https://dsssbonline.nic.in",
+    "source_url": "https://dsssb.delhi.gov.in/dsssb/vacancy-noticeadvertisement-no-072026-0",
+    "min_age": 18,
+    "max_age_general": 32,
+    "age_cutoff_date": "2027-02-05",
+    "allowed_degrees": [
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "rrc-ser-apprentice-2026-3565",
+    "title": "RRC South Eastern Railway Act Apprentice 2026-27 — 3,565 training slots (Notice dated 30 Dec; 10th 50% + ITI NCVT/SCVT; age 15 to below 24 as on 1 Jan 2027; merit, no exam; fee Rs100, nil SC/ST/PwD/women; apply 30 Dec-29 Jan 2027 23:59)",
+    "organizing_body": "Railway Recruitment Cell, South Eastern Railway (RRC SER)",
+    "post_type": "Railway / Act Apprentice",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-29",
+    "official_pdf_url": "https://www.rrcser.co.in/pdf/Notification%20for%20Act%20Apprentices%202026-27%20SER.pdf",
+    "apply_url": "https://www.rrcser.co.in/",
+    "source_url": "https://www.rrcser.co.in/notice.html",
+    "min_age": 15,
+    "max_age_general": 23,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "10th",
+      "10th Pass",
+      "ITI"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Chhattisgarh",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": "2027-04-04",
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "cgssb-group4-2026-5659",
+    "title": "CGSSB Group-4 Uniformed Service 2026 — 5,659 posts (Exam G40027; District Police Constable GD 4,000 + CG Armed Force 1,417 + Excise/Jail/other 242; detailed advt 29 Dec; apply 29 Dec-18 Jan 2027 17:00; exam 4 Apr 2027)",
+    "organizing_body": "Chhattisgarh Staff Selection Board (CGSSB)",
+    "post_type": "State Govt / Chhattisgarh / Police Constable",
+    "notification_date": "2026-12-29",
+    "application_start_date": "2026-12-29",
+    "application_deadline": "2027-01-18",
+    "official_pdf_url": "https://cgssb.cgstate.gov.in/uploads/posts/1798547485051-114010066.pdf",
+    "apply_url": "https://cgssb.cgstate.gov.in/Post?PostID=G40027ONLINE",
+    "source_url": "https://cgssb.cgstate.gov.in/",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Specialist / Post-Wise"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "ukpsc-ae-2026-198",
+    "title": "UKPSC Assistant Engineer 2026 — 198 posts (Combined State Engineering Services Exam; Advt A-2/E-4/A.E./2025-26 dated 30 Dec; engineering degree by discipline; apply by 19 Jan 2027 23:59, correction 24 Jan-2 Feb)",
+    "organizing_body": "Uttarakhand Public Service Commission (UKPSC)",
+    "post_type": "State Govt / Uttarakhand / Assistant Engineer",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-19",
+    "official_pdf_url": "https://psc.uk.gov.in/public/uploads/recruitment/904354661.pdf",
+    "apply_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "source_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "ukpsc-je-2026-289",
+    "title": "UKPSC Junior Engineer 2026 — 289 posts (Combined State Junior Engineer Service Exam; Advt A-1/JE/E-4/2025-26 dated 30 Dec; engineering diploma by discipline; apply by 19 Jan 2027 23:59, correction 24 Jan-2 Feb)",
+    "organizing_body": "Uttarakhand Public Service Commission (UKPSC)",
+    "post_type": "State Govt / Uttarakhand / Junior Engineer",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-19",
+    "official_pdf_url": "https://psc.uk.gov.in/public/uploads/recruitment/1261483955.pdf",
+    "apply_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "source_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "min_age": 18,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "Diploma"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Madhya Pradesh",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": "2027-07-25",
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "mppsc-mining-inspector-72",
+    "title": "MPPSC Mining Inspector 2026 — 72 posts (Advt 19/2026 dated 30 Dec; B.Sc Geology or 3-yr Mining Engg diploma; age 21 to below 40 as on 1 Jan 2027; apply 19 Mar-18 Apr 2027; exam 25 Jul 2027)",
+    "organizing_body": "Madhya Pradesh Public Service Commission (MPPSC)",
+    "post_type": "State Govt / Madhya Pradesh / Mining Inspector",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-03-19",
+    "application_deadline": "2027-04-18",
+    "official_pdf_url": "https://mppsc.mp.gov.in/uploads/files/Advt__Mining_Inspector__2027_Dated_30_12_2026.pdf",
+    "apply_url": "https://mppsc.mp.gov.in/",
+    "source_url": "https://mppsc.mp.gov.in/",
+    "min_age": 21,
+    "max_age_general": 39,
+    "age_cutoff_date": "2027-01-01",
+    "allowed_degrees": [
+      "B.Sc",
+      "Diploma"
+    ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "wapcos-consultant-2026-33",
+    "title": "WAPCOS Consultant 2026 — 33 fixed-term posts (Advt WAPCOS/HR/WR&WS/TECH/2026/1 dated 30 Dec; Civil Engineer Micro-planning 20, GIS 4, AutoCAD 4, others 5; post-wise degree/diploma + experience; max age 58; apply by 19 Jan 2027)",
+    "organizing_body": "WAPCOS Limited (Mini Ratna CPSE, Ministry of Jal Shakti)",
+    "post_type": "PSU / Consultant Contract",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-30",
+    "application_deadline": "2027-01-19",
+    "official_pdf_url": "https://rep.wapcos.co.in/careers/documents/1988dc56-8170-4a1c-9aef-e4a1b15350f1/preview/",
+    "apply_url": "https://rep.wapcos.co.in/careers/ADVERTISEMENT%20NO.%20WAPCOS/HR/WR&WS/TECH/2026/1/",
+    "source_url": "https://rep.wapcos.co.in/",
+    "min_age": 18,
+    "max_age_general": 58,
+    "age_cutoff_date": "2026-12-01",
+    "allowed_degrees": [
+      "B.Tech",
+      "BE",
+      "Diploma"
+    ]
   }
 ]
