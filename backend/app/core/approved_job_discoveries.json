@@ -7691,5 +7691,33 @@
     "allowed_degrees": [
       "12th"
     ]
+  },
+  {
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_percentage": 0.0,
+    "state_restriction": "Punjab",
+    "topics": [],
+    "last_checked_at": "2026-12-31",
+    "exam_date": null,
+    "allowed_streams": [
+      "Any"
+    ],
+    "id": "pstcl-cra14-16-2026-637",
+    "title": "PSTCL Recruitment 2026 — 637 posts (CRA 14/2026 officer 12, CRA 15/2026 JE 115, CRA 16/2026 ASSA 400 + Electrician Gr-II 10 + LDC 100; public notice listed 30 Dec; apply 5 Jan 14:00-4 Feb 2027 23:55; qualification/age/fee in detailed advt from 5 Jan)",
+    "organizing_body": "Punjab State Transmission Corporation Limited (PSTCL)",
+    "post_type": "State Govt / Punjab / Power Transmission",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-05",
+    "application_deadline": "2027-02-04",
+    "official_pdf_url": "https://www.pstcl.org/PDF/rec/2017_O/2026123011044923.pdf",
+    "apply_url": "https://www.pstcl.org/",
+    "source_url": "https://www.pstcl.org/",
+    "min_age": 18,
+    "max_age_general": 60,
+    "age_cutoff_date": "2027-01-05",
+    "allowed_degrees": [
+      "Specialist / Post-Wise"
+    ]
   }
 ]
