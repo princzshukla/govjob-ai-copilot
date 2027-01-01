@@ -6910,12 +6910,12 @@
   },
   {
     "id": "lic-hfl-junior-asst-2026-16",
-    "title": "LIC HFL Junior Assistant 2026 — 16 posts, 14 locations (notice dated 23 Dec 2026; regular graduate 55% any discipline, distance/part-time not eligible; computer skills; age 21-30 as on 1 Dec 2026; online exam + interview; apply by 10 Jan 2027)",
+    "title": "LIC HFL Junior Assistant 2026 — 16 posts, 14 locations (notice 23 Dec 2026; regular graduate 55%, distance/part-time not eligible; computer skills; age 21-30 on 1 Dec 2026; exam + interview; apply by 4 Jan 2027, revised)",
     "organizing_body": "LIC Housing Finance Ltd (LIC HFL)",
     "post_type": "Banking / Housing Finance / Assistant",
     "notification_date": "2026-12-23",
     "application_start_date": null,
-    "application_deadline": "2027-01-10",
+    "application_deadline": "2027-01-04",
     "exam_date": null,
     "official_pdf_url": "https://cdn.lichousing.com/2026/12/Junior-Assistant-Recruitment-Notification-December-2027.pdf",
     "apply_url": "https://online.lichousing.com/submit_resume_jr_assistant/index.php",
@@ -6934,7 +6934,7 @@
     "min_percentage": 55.0,
     "state_restriction": null,
     "topics": [],
-    "last_checked_at": "2026-12-27"
+    "last_checked_at": "2027-01-01"
   },
   {
     "id": "aiims-delhi-jr-jan27-220",
@@ -8294,6 +8294,64 @@
     ],
     "min_percentage": 0.0,
     "state_restriction": "Uttar Pradesh",
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "wbpsc-si-schools-2026-296",
+    "title": "WBPSC Sub-Inspector of Schools 2026 — 296 posts (Advt 09/2026, 31 Dec; School Education Dept; 2nd class Honours/Master's + B.Ed/teaching degree, Bengali essential; max age 41 on 1 Jan 2026; no fee; apply 8-28 Jan 2027 15:00)",
+    "organizing_body": "Public Service Commission, West Bengal (WBPSC)",
+    "post_type": "State Govt / West Bengal / Education",
+    "notification_date": "2026-12-31",
+    "application_start_date": "2027-01-08",
+    "application_deadline": "2027-01-28",
+    "official_pdf_url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement",
+    "apply_url": "https://psc.wb.gov.in/",
+    "source_url": "https://psc.wb.gov.in/",
+    "min_age": 18,
+    "max_age_general": 41,
+    "age_cutoff_date": "2026-01-01",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate",
+      "B.Ed"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "West Bengal",
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "ukpsc-sec-ro-2026-2",
+    "title": "UKPSC Review Officer, State Election Commission 2026 — 2 posts (Advt A-2/E-3/DR/S.E.C(RO)/2026, 31 Dec; any graduate + Hindi Devanagari + English typing 4000 kdph; age 21-42 on 1 Jul 2026; apply 31 Dec-20 Jan 2027 23:59)",
+    "organizing_body": "Uttarakhand Public Service Commission (UKPSC)",
+    "post_type": "State Govt / Uttarakhand / Review Officer",
+    "notification_date": "2026-12-31",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-20",
+    "official_pdf_url": "https://psc.uk.gov.in/public/uploads/recruitment/1786245650.pdf",
+    "apply_url": "https://pscuk.net.in",
+    "source_url": "https://psc.uk.gov.in/candidate-corner/recruitment",
+    "min_age": 21,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Uttarakhand",
     "topics": [],
     "exam_date": null,
     "last_checked_at": "2027-01-01",
