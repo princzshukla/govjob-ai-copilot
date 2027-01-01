@@ -8095,5 +8095,209 @@
     "allowed_degrees": [
       "ITI"
     ]
+  },
+  {
+    "id": "aphc-district-courts-2026-2060",
+    "title": "AP High Court District Courts 2026 — 2,060 posts (Notifs 1-10/2026-RC, 30 Dec; Office Subordinate 1,063, Junior Asst 292, Process Server 213; 7th pass to degree by post; age 18-44 on 1 Jul 2026; apply 18 Jan-8 Feb 2027)",
+    "organizing_body": "High Court of Andhra Pradesh, Amaravati (District Judiciary)",
+    "post_type": "State Govt / Andhra Pradesh / Court Staff",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2027-01-18",
+    "application_deadline": "2027-02-08",
+    "official_pdf_url": "https://aphc.gov.in",
+    "apply_url": "https://aphc.gov.in",
+    "source_url": "https://aphc.gov.in",
+    "min_age": 18,
+    "max_age_general": 44,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "7th Pass",
+      "10th",
+      "12th",
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Andhra Pradesh",
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "nabfid-analyst-2026-21",
+    "title": "NaBFID Analyst Grade 2026-27 — 21 regular posts (Advt ANA/2026-27/01, 30 Dec; 8 streams, Lending 6, IT 5; CA/CFA/CMA/MBA/MCA/B.Tech/LLB by stream; age 21-32 on 30 Nov 2026; apply 31 Dec-21 Jan 2027)",
+    "organizing_body": "National Bank for Financing Infrastructure and Development (NaBFID)",
+    "post_type": "Banking / Analyst Grade Officer",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-21",
+    "official_pdf_url": "https://nabfid.org/careers",
+    "apply_url": "https://nabfid.org/careers",
+    "source_url": "https://nabfid.org/careers",
+    "min_age": 21,
+    "max_age_general": 32,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "nabfid-sr-analyst-2026-29",
+    "title": "NaBFID Senior Analyst 2026-27 — 29 posts (regular 19 + contract 10, Advts SNA/2026-27/01-02, 30 Dec; stream qualification + 4 yrs experience; age 21-40 on 30 Nov 2026; apply 31 Dec-21 Jan 2027)",
+    "organizing_body": "National Bank for Financing Infrastructure and Development (NaBFID)",
+    "post_type": "Banking / Senior Analyst Officer",
+    "notification_date": "2026-12-30",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-21",
+    "official_pdf_url": "https://nabfid.org/careers",
+    "apply_url": "https://nabfid.org/careers",
+    "source_url": "https://nabfid.org/careers",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2026-11-30",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "du-nonteaching-2026-112",
+    "title": "Delhi University Non-Teaching 2026 — 112 posts (Advt R&P/328/2026, 2 Dec; Sr Technical Asst 22, Technical Asst 63, Lab Asst 27; degree + 2-5 yrs lab experience; max age 35/32; last date extended to 2 Jan 2027)",
+    "organizing_body": "University of Delhi",
+    "post_type": "Central University / Non-Teaching Technical",
+    "notification_date": "2026-12-02",
+    "application_start_date": "2026-12-08",
+    "application_deadline": "2027-01-02",
+    "official_pdf_url": "https://www.du.ac.in/index.php?page=work-with-du",
+    "apply_url": "https://dunt.uod.ac.in",
+    "source_url": "https://www.du.ac.in/index.php?page=work-with-du",
+    "min_age": 18,
+    "max_age_general": 35,
+    "age_cutoff_date": "2026-12-23",
+    "allowed_degrees": [
+      "Any Graduate",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": null,
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "ukmssb-xray-tech-2026-18",
+    "title": "UKMSSB X-Ray Technician 2026 — 18 posts (Advt 05/2026-27/951, 23 Dec; 12th Science + X-Ray diploma/degree + UK paramedical registration; age 18-42 on 1 Jul 2026; apply 31 Dec-20 Jan 2027 17:00)",
+    "organizing_body": "Uttarakhand Medical Service Selection Board (UKMSSB)",
+    "post_type": "State Govt / Uttarakhand / X-Ray Technician",
+    "notification_date": "2026-12-23",
+    "application_start_date": "2026-12-31",
+    "application_deadline": "2027-01-20",
+    "official_pdf_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-23-Dec-2026.pdf",
+    "apply_url": "https://ukmssb.org",
+    "source_url": "https://ukmssb.org",
+    "min_age": 18,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "12th",
+      "Diploma"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Uttarakhand",
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "ukmssb-tutor-nursing-2026-30",
+    "title": "UKMSSB Tutor (Nursing) 2026 — 30 posts (Advt 06/2026-27/933, 17 Dec; Govt Nursing Colleges; M.Sc Nursing or B.Sc Nursing + 1 yr experience; age 22-42 on 1 Jul 2026; apply 23 Dec-12 Jan 2027 17:00)",
+    "organizing_body": "Uttarakhand Medical Service Selection Board (UKMSSB)",
+    "post_type": "State Govt / Uttarakhand / Nursing Tutor",
+    "notification_date": "2026-12-17",
+    "application_start_date": "2026-12-23",
+    "application_deadline": "2027-01-12",
+    "official_pdf_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
+    "apply_url": "https://ukmssb.org",
+    "source_url": "https://ukmssb.org",
+    "min_age": 22,
+    "max_age_general": 42,
+    "age_cutoff_date": "2026-07-01",
+    "allowed_degrees": [
+      "B.Sc",
+      "Any Post Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Uttarakhand",
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
+  },
+  {
+    "id": "allahabad-hc-uphjs-2026-105",
+    "title": "Allahabad High Court UP Higher Judicial Service 2026 — 105 provisional posts (direct recruitment; advocates/judicial officers, 7 yrs practice; age 35 to below 45; apply 15 Feb-15 Mar 2027 23:59)",
+    "organizing_body": "High Court of Judicature at Allahabad",
+    "post_type": "Judiciary / UP Higher Judicial Service",
+    "notification_date": "2026-12-24",
+    "application_start_date": "2027-02-15",
+    "application_deadline": "2027-03-15",
+    "official_pdf_url": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
+    "apply_url": "https://www.allahabadhighcourt.in",
+    "source_url": "https://www.allahabadhighcourt.in",
+    "min_age": 35,
+    "max_age_general": 45,
+    "age_cutoff_date": "2027-03-15",
+    "allowed_degrees": [
+      "LLB"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Uttar Pradesh",
+    "topics": [],
+    "exam_date": null,
+    "last_checked_at": "2027-01-01",
+    "verification_status": "check_required",
+    "verified_on": null
   }
 ]
