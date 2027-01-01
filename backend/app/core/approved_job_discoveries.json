@@ -8637,7 +8637,7 @@
     "application_start_date": "2027-01-12",
     "application_deadline": "2027-02-01",
     "official_pdf_url": "https://iafrecruitment.edcil.co.in/agniveervayu/pdffiles/Final%20Advt%20Agniveervayu%2001%20of%2028.pdf",
-    "apply_url": "https://agniveer.cdac.in",
+    "apply_url": "https://iafrecruitment.edcil.co.in/agniveervayu/",
     "source_url": "https://iafrecruitment.edcil.co.in/agniveervayu/",
     "min_age": 16,
     "max_age_general": 22,
@@ -8657,68 +8657,5 @@
     "last_checked_at": "2027-01-01",
     "verification_status": "check_required",
     "verified_on": null
-  },
-  {
-    "id": "aiims-bathinda-faculty-2026-38",
-    "title": "AIIMS Bathinda Faculty (Group-A) 2026 — 38 posts (Additional Prof 3, Associate 16, Asst Prof 19; Advt AIIMS/BTI/RC/Faculty/2026/2553, 31 Dec; discipline qualification/experience in Annexure-I; max age 58/50; Google Form by 29 Jan 2027, hard copy by 2 Feb)",
-    "organizing_body": "All India Institute of Medical Sciences (AIIMS), Bathinda",
-    "post_type": "Central Govt / Medical / Faculty",
-    "notification_date": "2026-12-31",
-    "application_start_date": "2026-12-31",
-    "application_deadline": "2027-01-29",
-    "exam_date": null,
-    "official_pdf_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261231014910.pdf",
-    "apply_url": "https://aiimsbathinda.edu.in/",
-    "source_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261231014910.pdf",
-    "verified_on": null,
-    "verification_status": "check_required",
-    "min_age": 18,
-    "max_age_general": 58,
-    "age_cutoff_date": "2027-01-29",
-    "allowed_degrees": [
-      "Specialist / Post-Wise",
-      "Any Post Graduate",
-      "MBBS",
-      "MD",
-      "MS"
-    ],
-    "allowed_streams": [
-      "Any"
-    ],
-    "min_percentage": 0.0,
-    "state_restriction": null,
-    "topics": [],
-    "last_checked_at": "2027-01-01"
-  },
-  {
-    "id": "hprca-asst-lecturer-2026-40",
-    "title": "HPRCA Assistant Lecturer 2026 — 40 posts, Govt Polytechnics HP (Advt 22/2026, 30 Dec; Civil/Electrical 10 each, Mechanical 8, Computer 5, others 7; first-class engg degree 60% / Master's 55%; age 21-45 on 1 Jan 2026; HP bonafide; apply 6 Jan-3 Feb 2027)",
-    "organizing_body": "Himachal Pradesh Rajya Chayan Aayog (HPRCA)",
-    "post_type": "State Govt / HP / Teaching",
-    "notification_date": "2026-12-30",
-    "application_start_date": "2027-01-06",
-    "application_deadline": "2027-02-03",
-    "exam_date": null,
-    "official_pdf_url": "https://hprca.hp.gov.in/advertisements",
-    "apply_url": "https://hprca.hp.gov.in/",
-    "source_url": "https://hprca.hp.gov.in/advertisements",
-    "verified_on": null,
-    "verification_status": "check_required",
-    "min_age": 21,
-    "max_age_general": 45,
-    "age_cutoff_date": "2026-01-01",
-    "allowed_degrees": [
-      "BE",
-      "B.Tech",
-      "Any Post Graduate",
-      "Specialist / Post-Wise"
-    ],
-    "allowed_streams": [
-      "Any"
-    ],
-    "min_percentage": 55.0,
-    "state_restriction": "Himachal Pradesh",
-    "topics": [],
-    "last_checked_at": "2027-01-01"
   }
 ]
