@@ -8776,5 +8776,215 @@
   "state_restriction": "Uttar Pradesh",
   "topics": [],
   "last_checked_at": "2027-01-02"
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "rrc-swr-sports-2026-46",
+  "title": "RRC South Western Railway Sports Quota 2026-27 — 46 posts (Level-5/4: 5, Level-3/2: 16, Level-1: 25; sportspersons only; age 18-25 on 1 Jul 2027, no relaxation; apply 5 Jan-3 Feb 2027 23:59 by corrigendum)",
+  "organizing_body": "Railway Recruitment Cell (RRC), South Western Railway, Hubballi",
+  "post_type": "Railway / Sports Quota",
+  "notification_date": "2027-01-02",
+  "application_start_date": "2027-01-05",
+  "application_deadline": "2027-02-03",
+  "official_pdf_url": "https://www.rrchubli.in/pdf/Sports%20Quota(OA)%20Notification%202026-27%20DRAFT%20CorrectedFINAL.pdf",
+  "apply_url": "https://www.rrchubli.in/",
+  "source_url": "https://www.rrchubli.in/",
+  "min_age": 18,
+  "max_age_general": 25,
+  "age_cutoff_date": "2027-07-01",
+  "allowed_degrees": [
+   "10th",
+   "12th",
+   "ITI",
+   "Any Graduate"
+  ]
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 50.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "rrc-swr-cultural-2026-2",
+  "title": "RRC South Western Railway Cultural Quota 2026-27 — 2 Level-2 posts (Harmonium 1, Light Vocal Male 1; 12th 50% or 10th+ITI/Act Apprentice + music degree/diploma/certificate; age 18-30 on 1 Jul 2027; apply 5 Jan-3 Feb 2027)",
+  "organizing_body": "Railway Recruitment Cell (RRC), South Western Railway, Hubballi",
+  "post_type": "Railway / Cultural Quota",
+  "notification_date": "2027-01-02",
+  "application_start_date": "2027-01-05",
+  "application_deadline": "2027-02-03",
+  "official_pdf_url": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf",
+  "apply_url": "https://www.rrchubli.in/",
+  "source_url": "https://www.rrchubli.in/",
+  "min_age": 18,
+  "max_age_general": 30,
+  "age_cutoff_date": "2027-07-01",
+  "allowed_degrees": [
+   "12th",
+   "10th",
+   "ITI"
+  ]
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "aiims-bbsr-sr-2027-87",
+  "title": "AIIMS Bhubaneswar Senior Resident (Non-Academic) Jan 2027 — 87 posts (MD/MS/DNB/DM/MCh in concerned specialty, result by 28 Feb 2027; max age 45 on last date; apply 21 Dec 2026-4 Jan 2027)",
+  "organizing_body": "All India Institute of Medical Sciences (AIIMS), Bhubaneswar",
+  "post_type": "Central Govt / Medical / Senior Resident",
+  "notification_date": "2026-12-10",
+  "application_start_date": "2026-12-21",
+  "application_deadline": "2027-01-04",
+  "official_pdf_url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/SR-NON-ACAD-JANUARY-2027-ADVERTISMENT_0001.pdf",
+  "apply_url": "https://recruitment.aiimsbhubaneswar.edu.in/",
+  "source_url": "https://aiimsbhubaneswar.nic.in/",
+  "min_age": 18,
+  "max_age_general": 45,
+  "age_cutoff_date": "2027-01-04",
+  "allowed_degrees": [
+   "MD",
+   "MS",
+   "DM",
+   "M.Ch",
+   "Specialist / Post-Wise"
+  ]
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "ibps-prof-dm-ai-2027",
+  "title": "IBPS Professor + Deputy Manager AI Application Developer 2027 — regular posts, Mumbai, vacancies not stated (Advt IBPS/2026-27/07; Professor age 47-55 PhD+12 yrs, Deputy Manager age 23-30 BE/BTech/MCA/MSc + 3 yrs AI/ML; apply 1-14 Jan 2027)",
+  "organizing_body": "Institute of Banking Personnel Selection (IBPS), Mumbai",
+  "post_type": "Banking / Specialist / Regular",
+  "notification_date": "2027-01-01",
+  "application_start_date": "2027-01-01",
+  "application_deadline": "2027-01-14",
+  "official_pdf_url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
+  "apply_url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+  "source_url": "https://www.ibps.in/",
+  "min_age": 23,
+  "max_age_general": 55,
+  "age_cutoff_date": "2027-01-01",
+  "allowed_degrees": [
+   "Ph.D",
+   "BE",
+   "B.Tech",
+   "MCA",
+   "M.Sc"
+  ]
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": null,
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "ibps-exec-hindi-2027",
+  "title": "IBPS Executive Secretary + Chief Hindi Officer 2027 — contract posts, Mumbai, vacancies not stated (Advt IBPS/2026-27/08; Executive Secretary age 45-61, Chief Hindi Officer age 56-61 retired PSB Chief Manager+; apply 1-14 Jan 2027)",
+  "organizing_body": "Institute of Banking Personnel Selection (IBPS), Mumbai",
+  "post_type": "Banking / Contract",
+  "notification_date": "2027-01-01",
+  "application_start_date": "2027-01-01",
+  "application_deadline": "2027-01-14",
+  "official_pdf_url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
+  "apply_url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+  "source_url": "https://www.ibps.in/",
+  "min_age": 45,
+  "max_age_general": 61,
+  "age_cutoff_date": "2027-01-01",
+  "allowed_degrees": [
+   "Any Graduate",
+   "Any Post Graduate"
+  ]
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Uttar Pradesh",
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "up-anganwadi-worker-2027",
+  "title": "UP Anganwadi Worker (Karyakatri) district-wise 2026-27 — women only, 12th pass, age 18-35 (Ambedkar Nagar 154 posts to 10 Jan, Mahoba to 6 Jan, Shamli to 5 Jan, Lalitpur to 2 Jan 2027; district notice governs)",
+  "organizing_body": "Child Development Services and Nutrition Dept (ICDS), Uttar Pradesh",
+  "post_type": "State Govt / UP / Anganwadi Worker",
+  "notification_date": "2026-12-30",
+  "application_start_date": "2026-12-02",
+  "application_deadline": "2027-01-10",
+  "official_pdf_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1798626703_8a107fe1.pdf",
+  "apply_url": "https://upanganwadibharti.in/",
+  "source_url": "https://upanganwadibharti.in/",
+  "min_age": 18,
+  "max_age_general": 35,
+  "age_cutoff_date": "2026-07-01",
+  "allowed_degrees": [
+   "12th"
+  ]
+ },
+ {
+  "exam_date": null,
+  "verified_on": null,
+  "verification_status": "check_required",
+  "allowed_streams": [
+   "Any"
+  ],
+  "min_percentage": 0.0,
+  "state_restriction": "Uttar Pradesh",
+  "topics": [],
+  "last_checked_at": "2027-01-02",
+  "id": "up-anganwadi-helper-2027",
+  "title": "UP Anganwadi Helper (Sahayika) district-wise 2026-27 — women only, 12th pass, age 18-35 tentative cutoff (Rampur/Mau new 2 Jan, Bahraich/Prayagraj/Kaushambi to 22 Jan, Barabanki to 10 Jan, Unnao/Saharanpur to 9 Jan 2027)",
+  "organizing_body": "Child Development Services and Nutrition Dept (ICDS), Uttar Pradesh",
+  "post_type": "State Govt / UP / Anganwadi Helper",
+  "notification_date": "2027-01-02",
+  "application_start_date": "2026-11-21",
+  "application_deadline": "2027-01-22",
+  "official_pdf_url": null,
+  "apply_url": "https://upanganwadibharti.in/",
+  "source_url": "https://upanganwadibharti.in/",
+  "min_age": 18,
+  "max_age_general": 35,
+  "age_cutoff_date": "2026-07-01",
+  "allowed_degrees": [
+   "12th"
+  ]
  }
 ]
