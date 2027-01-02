@@ -8720,5 +8720,33 @@
     "state_restriction": "Himachal Pradesh",
     "topics": [],
     "last_checked_at": "2027-01-01"
+  },
+  {
+    "id": "upsssc-asst-deputy-ctrl-105",
+    "title": "UPSSSC Assistant Deputy Controller 2027 — 105 posts, Civil Defence UP (Advt 01-Exam/2027, 1 Jan; any graduate + PET-2025/2026 score only, OTR mandatory; age 21-40 on 1 Jul 2027; apply 15 Jan-5 Feb 2027)",
+    "organizing_body": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+    "post_type": "State Govt / UP / Civil Defence",
+    "notification_date": "2027-01-01",
+    "application_start_date": "2027-01-15",
+    "application_deadline": "2027-02-05",
+    "exam_date": null,
+    "official_pdf_url": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA=",
+    "apply_url": "https://upsssc.gov.in/",
+    "source_url": "https://upsssc.gov.in/",
+    "verified_on": null,
+    "verification_status": "check_required",
+    "min_age": 21,
+    "max_age_general": 40,
+    "age_cutoff_date": "2027-07-01",
+    "allowed_degrees": [
+      "Any Graduate"
+    ],
+    "allowed_streams": [
+      "Any"
+    ],
+    "min_percentage": 0.0,
+    "state_restriction": "Uttar Pradesh",
+    "topics": [],
+    "last_checked_at": "2027-01-02"
   }
 ]
